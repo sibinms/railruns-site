@@ -17,7 +17,7 @@ Each page is a plain text file written in Markdown. GitHub turns them into web p
 | `_includes/structured-data.html` | Facts about the app for search engines (free, iPhone and Android versions, screenshots). |
 | `_layouts/default.html` | The header, footer and search-engine tags shared by every page. |
 | `sitemap.xml`, `404.html` | The list of pages for search engines, and the "page not found" page. |
-| `assets/` | The app icon, screenshots, `og-image.png` (the picture shown when the link is shared) and `site.css` (colours and layout, light and dark). |
+| `assets/` | The app icon, screenshots, `og-image.png` (the picture shown when the link is shared) and `site.css` (colours and layout; the site is always light). |
 | `_config.yml` | Website settings: site title, the title shown in search results, the site address and the two store links. |
 | `README.md` | This guide. It is not shown on the website. |
 
