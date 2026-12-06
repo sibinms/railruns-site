@@ -11,17 +11,19 @@ Each page is a plain text file written in Markdown. GitHub turns them into web p
 | `privacy.md` | **Privacy policy.** Explains what the app keeps on the phone, what it sends to our server, and who else sees it. The App Store and Google Play both require a link to this page. |
 | `support.md` | **Support page.** How people get help. The App Store requires a support link. |
 | `terms.md` | **Terms of use.** A short draft. Optional for the stores, but good to have. |
-| `index.md` | **Home page.** One line about the app and links to the other pages. |
-| `_config.yml` | Website settings (site title, theme). You normally don't need to touch it. |
+| `index.html` | **Home page.** The app's landing page: what it does, screenshots, privacy summary and common questions. The words are plain HTML and can be edited like the other pages. |
+| `_layouts/default.html` | The header and footer shared by every page. |
+| `assets/` | The app icon, screenshots and `site.css` (colours and layout). |
+| `_config.yml` | Website settings: site title, tagline and the App Store link. |
 | `README.md` | This guide. It is not shown on the website. |
+
+## When the app is live on the App Store
+
+Open `_config.yml` and paste the App Store link into `app_store_url`. The home page button then changes from "Coming soon" to "Download on the App Store".
 
 ## What needs filling in
 
-Anything in `[square brackets]` is a placeholder for you to replace:
-
-- **privacy.md:** `[date]`, `[your name or company]`, `[support email address]`.
-- **support.md:** `[support email]`.
-- **terms.md:** `[date]`, `[your name or company]`, `[support email address]`, and the governing-law line.
+Nothing at the moment: the placeholders have been filled in.
 
 The privacy policy and terms start with a **"DRAFT. Not legal advice."** note. Leave it there until someone who can give legal advice has read the page, then check with the app owner before removing it.
 
@@ -45,7 +47,8 @@ If GitHub Pages is turned on, the website updates by itself a minute or two late
 
 The privacy policy must say exactly the same things as:
 
-- the **Privacy page inside the app**, and
+- the **Privacy page inside the app**,
+- the **"Private by design" section on the home page** (`index.html`), and
 - the **privacy answers given to the App Store and Google Play** (what data the app collects and why).
 
 If they disagree, the app can be rejected or removed from the stores. So:

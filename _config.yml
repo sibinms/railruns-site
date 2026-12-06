@@ -1,7 +1,23 @@
 # Site settings for GitHub Pages. You normally don't need to change this file.
 title: RailRuns
-description: Live train status, trains between stations, station boards and PNR status for Indian Railways.
-theme: jekyll-theme-primer
+tagline: Travel made easy
+description: Live train running status, platforms, coach position and your tickets for trains across India. No sign-in, no ads.
+
+# When the app is live, paste its App Store link between the quotes,
+# for example "https://apps.apple.com/app/id6843686070".
+# While it is empty, the home page shows "Coming soon to the App Store".
+app_store_url: ""
+
+markdown: kramdown
+kramdown:
+  input: GFM
+
+# Every page uses the site layout in _layouts/default.html.
+defaults:
+  - scope:
+      path: ""
+    values:
+      layout: default
 
 # Files that are for editors only and should not appear on the website.
 exclude:
