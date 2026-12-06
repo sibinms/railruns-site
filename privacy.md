@@ -4,11 +4,10 @@ title: Privacy policy
 
 # RailRuns Privacy Policy
 
-**DRAFT. Not legal advice.** Fill in the three `[bracketed]` items (date, who you are, contact address) and have this read by someone who can give legal advice for your country before the app is published. The app's own Privacy page says the same things in short form, so the two must stay in step.
+**DRAFT. Not legal advice.**
 
-**Effective date:** [date]
-**Who we are:** [your name or company], the developer of RailRuns ("we", "us").
-**Contact:** [support email address]
+**Effective date:** 6 December 2026  
+**Who we are:** RailRuns ("we", "us").
 
 RailRuns shows live train running status, trains between stations, station boards, schedules, coach positions, seat availability and the status of your ticket. It has no accounts and no adverts.
 
@@ -58,7 +57,7 @@ RailRuns is a general travel tool and is not aimed at children. We do not knowin
 
 ## Your choices and rights
 
-There is no account to delete. To remove the data on your phone, delete the app. To ask what we hold, or to ask us to remove anything, write to the contact address above. Because we do not link data to a person, we usually cannot find anything to remove, but we will tell you so. Depending on where you live, you may have further rights, for example under India's Digital Personal Data Protection Act, 2023.
+There is no account to delete. To remove the data on your phone, delete the app. Because we do not link the data we receive to a person, we cannot find, return or remove data about a particular person. Depending on where you live, you may have further rights, for example under India's Digital Personal Data Protection Act, 2023.
 
 ## Not affiliated
 
@@ -67,3 +66,5 @@ RailRuns is an independent app. It is not affiliated with Indian Railways or IRC
 ## Changes
 
 If we change how we handle data, we will update this page and its effective date, and the app's Privacy page.
+
+[Back to home](./)

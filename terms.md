@@ -4,11 +4,10 @@ title: Terms of use
 
 # RailRuns Terms of Use
 
-**DRAFT. Not legal advice.** This is a placeholder. Fill in the `[bracketed]` items and have it read by someone who can give legal advice for your country before relying on it.
+**DRAFT. Not legal advice.**
 
-**Effective date:** [date]
-**Who we are:** [your name or company], the developer of RailRuns ("we", "us").
-**Contact:** [support email address]
+**Effective date:** 6 December 2026  
+**Who we are:** RailRuns ("we", "us").
 
 By using RailRuns you agree to these terms.
 
@@ -38,6 +37,6 @@ We may update these terms. When we do, we will change the effective date above.
 
 ## Law
 
-[Governing law and place for disputes, for example "These terms are governed by the laws of India."]
+These terms are governed by the laws of India.
 
 [Back to home](./)

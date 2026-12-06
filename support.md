@@ -4,22 +4,18 @@ title: Support
 
 # RailRuns Support
 
-Need help with RailRuns, or found something wrong? Write to us at **[support email]**. We read every message.
-
-## What to include
-
-It helps us to know:
-
-- what you were doing, for example the train number and date you looked up;
-- what you expected to see and what you saw instead;
-- your phone model and the app version (you can find the version in the app's Settings).
-
-Please don't send passwords or bank details. We will never ask for them.
+Need help with RailRuns? Most questions are answered below.
 
 ## Common questions
 
-**The times or platform look wrong.**
-Train times, seats and fares come from third-party sources and can be late or wrong. Please confirm on IRCTC before you travel. If something stays wrong, write to us with the train number and date.
+**The train's position, times or platform look wrong.**
+Train times, seats and fares come from third-party sources and can be a few minutes behind or wrong. Pull down to refresh, or tap Refresh on the status card. Please confirm on IRCTC before you travel.
+
+**"Couldn't update right now" or "No internet".**
+RailRuns needs an internet connection to fetch live data. Check your connection and try again. Screens you have already opened keep their last answer.
+
+**PNR status says "not available yet".**
+Live PNR status is not available in the app yet. You can paste your ticket SMS on the PNR tab to add the ticket, or open the official enquiry page from the same screen.
 
 **Is RailRuns an official Indian Railways or IRCTC app?**
 No. RailRuns is an independent app and is not affiliated with Indian Railways or IRCTC.
