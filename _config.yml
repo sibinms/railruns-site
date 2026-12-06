@@ -1,12 +1,19 @@
 # Site settings for GitHub Pages. You normally don't need to change this file.
 title: RailRuns
 tagline: Travel made easy
-description: Live train running status, platforms, coach position and your tickets for trains across India. No sign-in, no ads.
+seo_title: "RailRuns: Live Train Running Status, Platforms & Coach Position in India"
+description: Live train running status, platforms, coach position and your tickets for trains across India. Free, no sign-in, no ads.
 
-# When the app is live, paste its App Store link between the quotes,
-# for example "https://apps.apple.com/app/id6843686070".
-# While it is empty, the home page shows "Coming soon to the App Store".
+# The site's public address (used for search engines and link previews).
+url: "https://sibinms.github.io"
+baseurl: "/railruns-site"
+
+# Store links. Paste each one between the quotes when the app is live, for example
+#   app_store_url: "https://apps.apple.com/app/id6843686070"
+#   play_store_url: "https://play.google.com/store/apps/details?id=com.railruns.app"
+# While a link is empty, its button says "Coming soon".
 app_store_url: ""
+play_store_url: ""
 
 markdown: kramdown
 kramdown:

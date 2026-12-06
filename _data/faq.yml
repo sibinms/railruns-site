@@ -1,0 +1,22 @@
+# Questions shown on the home page. The same text is given to search engines,
+# so edit it here only. Plain text: no links or formatting.
+- q: Is RailRuns free?
+  a: Yes. RailRuns is free, with no ads, no sign-in and no account to create.
+
+- q: When can I download it?
+  a: RailRuns is coming soon to the App Store for iPhone and to Google Play for Android. The buttons on this page will link to the stores as soon as the app is available.
+
+- q: Which phones does it work on?
+  a: iPhones running iOS 17 or later. The Android app needs Android 8.0 or later.
+
+- q: Is it an official Indian Railways or IRCTC app?
+  a: No. RailRuns is an independent app and is not affiliated with Indian Railways or IRCTC.
+
+- q: How accurate are train times and platforms?
+  a: Train times, seats and fares come from third-party sources and can be a few minutes behind. Please confirm on IRCTC before you travel.
+
+- q: Can I check my PNR status?
+  a: Not yet. You can add your ticket by pasting its booking SMS, and the app can open the official railway enquiry page for the latest PNR status.
+
+- q: What happens to my data?
+  a: Your saved tickets, trips, searches and alarms are stored only on your phone, and deleting the app deletes them. The trains and stations you look up are sent to our server to get the answer, and are not linked to you.
