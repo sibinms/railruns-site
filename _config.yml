@@ -1,0 +1,8 @@
+# Site settings for GitHub Pages. You normally don't need to change this file.
+title: RailRuns
+description: Live train status, trains between stations, station boards and PNR status for Indian Railways.
+theme: jekyll-theme-primer
+
+# Files that are for editors only and should not appear on the website.
+exclude:
+  - README.md
