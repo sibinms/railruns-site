@@ -1,0 +1,37 @@
+---
+layout: default
+---
+{% comment %}
+  One comparison page (compare/<app>.html): a Yes / No table of RailRuns and one other train app.
+  Every answer for the other app comes from its own store page or website, listed in sources, on the
+  checked date. "—" means its store page doesn't say: never write "No" for the other app unless its store
+  page says so. Only say Yes for RailRuns when the released app does it. Check every page again every
+  3 months and update checked.
+{% endcomment %}
+<nav class="crumbs" aria-label="Breadcrumb">
+  <a href="{{ '/' | relative_url }}">Home</a> <span aria-hidden="true">›</span>
+  <span aria-current="page">RailRuns and {{ page.other.name }}</span>
+</nav>
+
+<h1>RailRuns and {{ page.other.name }}</h1>
+
+<table class="yesno">
+  <thead><tr><th scope="col"></th><th scope="col">RailRuns</th><th scope="col">{{ page.other.name }}</th></tr></thead>
+  <tbody>
+    {% for r in page.rows %}<tr><th scope="row">{{ r[0] }}</th><td>{{ r[1] }}</td><td>{{ r[2] }}</td></tr>
+    {% endfor %}
+  </tbody>
+</table>
+
+<section class="station-cta" aria-labelledby="try-title">
+  <h2 id="try-title">Get RailRuns</h2>
+  <p>Free on iPhone and Android. No sign-in, no ads.</p>
+  {% include store-buttons.html %}
+</section>
+
+<p class="source-note">
+  Sources, checked {{ page.checked | date: "%-d %b %Y" }}: {% for s in page.sources %}<a href="{{ s.url }}" rel="noopener nofollow">{{ s.label }}</a>{% unless forloop.last %} · {% endunless %}{% endfor %}.
+  {{ page.other.name }} is made by {{ page.other.owner }}; its name is used only to say which app we mean.
+  RailRuns is independent and not connected with {{ page.other.owner_short | default: page.other.owner }}, IRCTC or Indian Railways.
+  Out of date? <a href="{{ '/support.html' | relative_url }}">Tell us</a>.
+</p>
