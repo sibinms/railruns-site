@@ -21,6 +21,7 @@ Each page is a plain text file written in Markdown. GitHub turns them into web p
 | `compare/`, `_layouts/compare.html` | **Comparison pages** (for example `compare/where-is-my-train.html` → railruns.com/compare/where-is-my-train/): a Yes / No table of RailRuns and another train app. Each answer for the other app must come from its store page or website (listed under `sources`), with the date checked in `checked`; "—" when its store page doesn't say. Check them again every 3 months. |
 | `assets/` | The app icon, screenshots, `og-image.png` (the picture shown when the link is shared) and `site.css` (colours and layout; the site is always light). |
 | `_config.yml` | Website settings: site title, the title shown in search results, the site address and the two store links. |
+| `SEO.md` | **SEO playbook:** the rules every page follows, what to do in what order, how to check it worked, and a log of changes. Not shown on the website. |
 | `README.md` | This guide. It is not shown on the website. |
 
 ## The address

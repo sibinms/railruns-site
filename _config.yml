@@ -32,6 +32,7 @@ defaults:
 # Files that are for editors only and should not appear on the website.
 exclude:
   - README.md
+  - SEO.md
   - Gemfile
   - Gemfile.lock
   - .ruby-version
