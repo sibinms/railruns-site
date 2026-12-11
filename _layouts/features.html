@@ -1,0 +1,35 @@
+---
+layout: default
+---
+{% comment %}
+  The features hub (/features/): every feature in _data/features.yml, each linking to its page.
+{% endcomment %}
+<section class="fhero fhero-hub">
+  <div class="wrap">
+    <nav class="crumbs" aria-label="Breadcrumb">
+      <a href="{{ '/' | relative_url }}">Home</a> <span aria-hidden="true">›</span>
+      <span aria-current="page">Features</span>
+    </nav>
+    <h1>Everything RailRuns does</h1>
+    <p class="fhero-lede">Live status, platforms, coach position, seat maps and alarms for trains across India. Free, with no sign-in and no ads.</p>
+  </div>
+</section>
+
+<section class="fsection">
+  <div class="wrap">
+    <ul class="hub">
+      {% for f in site.data.features %}
+      <li>
+        <a href="{{ '/' | append: f.slug | append: '/' | relative_url }}">
+          <figure class="phone"><img src="{{ '/assets/screens/' | append: f.shot | relative_url }}?v=2" alt="{{ f.alt }}" width="660" height="1434" loading="lazy" decoding="async"></figure>
+          <h2>{{ f.name }}</h2>
+          <p>{{ f.card }}</p>
+          <span class="hub-more">See how it works</span>
+        </a>
+      </li>
+      {% endfor %}
+    </ul>
+  </div>
+</section>
+
+{% include cta.html %}

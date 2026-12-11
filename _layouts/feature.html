@@ -1,0 +1,76 @@
+---
+layout: default
+---
+{% comment %}
+  One feature page, drawn from its entry in _data/features.yml (the page names it with `feature:`).
+{% endcomment %}
+{% assign f = site.data.features | where: "slug", page.feature | first %}
+
+<section class="fhero">
+  <div class="wrap fhero-inner">
+    <div class="fhero-text">
+      <nav class="crumbs" aria-label="Breadcrumb">
+        <a href="{{ '/' | relative_url }}">Home</a> <span aria-hidden="true">›</span>
+        <a href="{{ '/features/' | relative_url }}">Features</a> <span aria-hidden="true">›</span>
+        <span aria-current="page">{{ f.name }}</span>
+      </nav>
+      <h1>{{ f.h1 }}</h1>
+      <p class="fhero-lede">{{ f.lede }}</p>
+      {% include store-buttons.html %}
+      <p class="fhero-note">Free · No sign-in · No ads</p>
+    </div>
+    <figure class="phone fhero-phone">
+      <img src="{{ '/assets/screens/' | append: f.shot | relative_url }}?v=2" alt="{{ f.alt }}" width="660" height="1434" decoding="async" fetchpriority="high">
+      <div class="callout fcallout" aria-hidden="true"><span class="fdot"></span><span><b>{{ f.callout.b }}</b><small>{{ f.callout.s }}</small></span></div>
+    </figure>
+  </div>
+</section>
+
+<section class="fsection">
+  <div class="wrap fgrid">
+    <div>
+      <h2>How to use it</h2>
+      <ol class="fsteps">
+        {% for s in f.steps %}<li>{{ s }}</li>
+        {% endfor %}
+      </ol>
+    </div>
+    <div>
+      <h2>What you see</h2>
+      <ul class="fpoints">
+        {% for p in f.points %}<li><strong>{{ p.t }}</strong>{{ p.d }}</li>
+        {% endfor %}
+      </ul>
+      {% if f.note %}<p class="fnote">{{ f.note }}</p>{% endif %}
+    </div>
+  </div>
+</section>
+
+{% if f.faq %}
+<section class="fsection fsection-faq" aria-labelledby="ffaq-title">
+  <div class="wrap faq-wrap">
+    <h2 id="ffaq-title" class="section-title">Questions about {{ f.name | downcase }}</h2>
+    <div class="faq">
+      {% for item in f.faq %}
+      <details{% if forloop.first %} open{% endif %}>
+        <summary><h3>{{ item.q }}</h3></summary>
+        <p>{{ item.a }}</p>
+      </details>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+{% endif %}
+
+<section class="fsection fmore" aria-labelledby="fmore-title">
+  <div class="wrap">
+    <h2 id="fmore-title">More in RailRuns</h2>
+    <ul class="fcards">
+      {% for o in site.data.features %}{% if o.slug != f.slug %}
+      <li><a href="{{ '/' | append: o.slug | append: '/' | relative_url }}"><strong>{{ o.name }}</strong><span>{{ o.card }}</span></a></li>
+      {% endif %}{% endfor %}
+    </ul>
+  </div>
+</section>
+
+{% include cta.html %}

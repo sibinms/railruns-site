@@ -51,6 +51,7 @@ description: RailRuns shows live train running status, platforms, coach position
         <p class="moment-when">At home</p>
         <h3>Leave when the train does</h3>
         <p>Find your train by name or number, or pick two stations and see every train with fares by class. Then see where it is right now and how late it's running, before you set off for the station.</p>
+        <a class="moment-link" href="{{ '/live-train-status/' | relative_url }}">Live train status: how it works</a>
       </div>
     </article>
 
@@ -60,6 +61,7 @@ description: RailRuns shows live train running status, platforms, coach position
         <p class="moment-when">At the station</p>
         <h3>Go straight to the right platform</h3>
         <p>The live station board shows arrivals and departures with platform numbers, and which trains are late. Picking someone up? It tells you when to be there.</p>
+        <a class="moment-link" href="{{ '/platform-number/' | relative_url }}">Platform numbers: how it works</a>
       </div>
     </article>
 
@@ -69,6 +71,7 @@ description: RailRuns shows live train running status, platforms, coach position
         <p class="moment-when">On the platform</p>
         <h3>Stand where your coach stops</h3>
         <p>See the order of coaches before the train pulls in, so you're waiting at B1, not running for it with your bags.</p>
+        <a class="moment-link" href="{{ '/coach-position/' | relative_url }}">Coach position: how it works</a>
       </div>
     </article>
 
@@ -78,6 +81,7 @@ description: RailRuns shows live train running status, platforms, coach position
         <p class="moment-when">On the train</p>
         <h3>Sleep. We'll wake you before your station.</h3>
         <p>Set an alarm for 20 minutes before your stop. If the train runs late, the alarm moves with it. Paste your ticket SMS and your coach, berth and platform are all in one place.</p>
+        <a class="moment-link" href="{{ '/train-alarm/' | relative_url }}">The wake-up alarm: how it works</a>
       </div>
     </article>
 
@@ -89,6 +93,7 @@ description: RailRuns shows live train running status, platforms, coach position
           <div class="moment-text">
             <h3>Connected trains</h3>
             <p>No direct train? Pick where to change and see the trains that connect, with the time to change worked out.</p>
+        <a class="moment-link" href="{{ '/connected-trains/' | relative_url }}">Connected trains: how it works</a>
           </div>
         </article>
         <article class="extra">
@@ -96,6 +101,7 @@ description: RailRuns shows live train running status, platforms, coach position
           <div class="moment-text">
             <h3>Seat maps</h3>
             <p>See inside Sleeper, AC and Chair Car coaches: which berth is lower, upper or side, and which seat is by the window.</p>
+        <a class="moment-link" href="{{ '/seat-map/' | relative_url }}">Seat and berth maps: how it works</a>
           </div>
         </article>
       </div>
@@ -133,14 +139,7 @@ description: RailRuns shows live train running status, platforms, coach position
   </div>
 </section>
 
-<section id="download" class="cta" aria-labelledby="download-title">
-  <div class="wrap cta-inner">
-    <img src="{{ '/assets/icon-512.png' | relative_url }}" alt="RailRuns app icon" width="80" height="80" loading="lazy">
-    <h2 id="download-title">Travel made easy.</h2>
-    <p>{% if site.app_store_url == "" and site.play_store_url == "" %}RailRuns is coming soon to iPhone and Android.{% else %}On the App Store for iPhone now. Android is coming soon.{% endif %}</p>
-    {% include store-buttons.html %}
-  </div>
-</section>
+{% include cta.html %}
 
 <script>
   /* Each moment animates in once when it scrolls into view. */

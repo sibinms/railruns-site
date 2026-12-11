@@ -3,8 +3,10 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  {% if page.url == "/" %}{% assign full_title = site.seo_title %}{% else %}{% assign full_title = page.title | append: " | " | append: site.title %}{% endif %}
-  {% assign desc = page.description | default: site.description %}
+  {% if page.feature %}{% assign feat = site.data.features | where: "slug", page.feature | first %}{% endif %}
+  {% if page.url == "/" %}{% assign full_title = site.seo_title %}{% elsif feat %}{% assign full_title = feat.title | append: " | " | append: site.title %}{% else %}{% assign full_title = page.title | append: " | " | append: site.title %}{% endif %}
+  {% if feat %}{% assign desc = feat.description %}{% else %}{% assign desc = page.description | default: site.description %}{% endif %}
+  {% assign wide = false %}{% if page.url == "/" or page.layout == "feature" or page.layout == "features" %}{% assign wide = true %}{% endif %}
   <title>{{ full_title | escape }}</title>
   <meta name="description" content="{{ desc | escape }}">
   <link rel="canonical" href="{{ page.url | replace: 'index.html', '' | absolute_url }}">
@@ -37,8 +39,10 @@
   <link rel="preload" as="image" href="{{ '/assets/screens/02-live.jpg' | relative_url }}?v=2">
   {% include structured-data.html %}
   {% endif %}
+  {% if feat %}<link rel="preload" as="image" href="{{ '/assets/screens/' | append: feat.shot | relative_url }}?v=2">{% endif %}
+  {% if page.layout == "feature" or page.layout == "features" %}{% include feature-structured-data.html %}{% endif %}
 </head>
-<body class="{% if page.url == '/' %}home{% else %}doc{% endif %}">
+<body class="{% if page.url == '/' %}home{% elsif wide %}home feature-page{% else %}doc{% endif %}">
   <a class="skip" href="#main">Skip to content</a>
   <header class="topbar">
     <div class="wrap topbar-inner">
@@ -47,7 +51,7 @@
         <span>{{ site.title }}</span>
       </a>
       <nav class="topnav" aria-label="Main">
-        <a class="hide-sm" href="{{ '/#features' | relative_url }}">Features</a>
+        <a class="hide-sm" href="{{ '/features/' | relative_url }}"{% if page.url == '/features/' or page.feature %} aria-current="page"{% endif %}>Features</a>
         <a class="hide-sm" href="{{ '/stations/' | relative_url }}"{% if page.url contains '/stations/' %} aria-current="page"{% endif %}>Stations</a>
         <a href="{{ '/privacy.html' | relative_url }}"{% if page.url == '/privacy.html' %} aria-current="page"{% endif %}>Privacy</a>
         <a href="{{ '/support.html' | relative_url }}"{% if page.url == '/support.html' %} aria-current="page"{% endif %}>Support</a>
@@ -57,7 +61,7 @@
   </header>
 
   <main id="main">
-    {% if page.url == "/" %}
+    {% if wide %}
     {{ content }}
     {% else %}
     <article class="wrap prose">
@@ -84,12 +88,16 @@
         </div>
       </div>
       <nav aria-label="Footer">
-        <a href="{{ '/#features' | relative_url }}">Features</a>
+        <a href="{{ '/features/' | relative_url }}">Features</a>
         <a href="{{ '/#download' | relative_url }}">Download</a>
         <a href="{{ '/stations/' | relative_url }}">Stations</a>
         <a href="{{ '/privacy.html' | relative_url }}">Privacy policy</a>
         <a href="{{ '/support.html' | relative_url }}">Support</a>
         <a href="{{ '/terms.html' | relative_url }}">Terms of use</a>
+      </nav>
+      <nav class="footer-features" aria-label="Features">
+        {% for f in site.data.features %}<a href="{{ '/' | append: f.slug | append: '/' | relative_url }}">{{ f.name }}</a>
+        {% endfor %}
       </nav>
       <p class="footer-note">© {{ site.time | date: "%Y" }} RailRuns</p>
     </div>
