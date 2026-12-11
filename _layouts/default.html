@@ -22,17 +22,27 @@
   <meta property="og:title" content="{{ full_title | escape }}">
   <meta property="og:description" content="{{ desc | escape }}">
   <meta property="og:url" content="{{ page.url | replace: 'index.html', '' | absolute_url }}">
-  <meta property="og:image" content="{{ '/assets/og-image.png' | absolute_url }}">
+  {% comment %} Link preview picture: each feature page and the features hub have their own (assets/og, made from the app's screenshots); every other page uses the home one. {% endcomment %}
+  {% if feat %}{% assign og = '/assets/og/' | append: feat.slug | append: '.png' %}{% assign og_alt = 'RailRuns: ' | append: feat.h1 | append: '. ' | append: feat.alt %}
+  {% elsif page.url == '/features/' %}{% assign og = '/assets/og/features.png' %}{% assign og_alt = 'Everything RailRuns does, with the app home screen' %}
+  {% else %}{% assign og = '/assets/og/home.png' %}{% assign og_alt = 'RailRuns app icon and live train status screen, with the words Travel made easy' %}{% endif %}
+  <meta property="og:image" content="{{ og | absolute_url }}">
+  <meta property="og:image:type" content="image/png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
-  <meta property="og:image:alt" content="RailRuns app icon and live train status screen, with the words Travel made easy">
+  <meta property="og:image:alt" content="{{ og_alt | escape }}">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="{{ full_title | escape }}">
   <meta name="twitter:description" content="{{ desc | escape }}">
-  <meta name="twitter:image" content="{{ '/assets/og-image.png' | absolute_url }}">
+  <meta name="twitter:image" content="{{ og | absolute_url }}">
+  <meta name="twitter:image:alt" content="{{ og_alt | escape }}">
 
-  <link rel="icon" type="image/png" sizes="64x64" href="{{ '/assets/favicon.png' | relative_url }}">
-  <link rel="apple-touch-icon" href="{{ '/assets/apple-touch-icon.png' | relative_url }}">
+  <link rel="icon" href="{{ '/favicon.ico' | relative_url }}" sizes="32x32">
+  <link rel="icon" type="image/png" sizes="48x48" href="{{ '/assets/icon-48.png' | relative_url }}">
+  <link rel="icon" type="image/png" sizes="96x96" href="{{ '/assets/icon-96.png' | relative_url }}">
+  <link rel="icon" type="image/png" sizes="192x192" href="{{ '/assets/icon-192.png' | relative_url }}">
+  <link rel="apple-touch-icon" sizes="180x180" href="{{ '/apple-touch-icon.png' | relative_url }}">
+  <link rel="manifest" href="{{ '/site.webmanifest' | relative_url }}">
   <link rel="sitemap" type="application/xml" href="{{ '/sitemap.xml' | relative_url }}">
   <link rel="stylesheet" href="{{ '/assets/site.css' | relative_url }}?v={{ site.time | date: '%s' }}">
   {% if page.url == "/" %}
