@@ -1,0 +1,93 @@
+---
+layout: default
+---
+{% comment %}
+  One railway station, drawn from the facts in its page's front matter
+  (written by tools/build_station_pages.py from the open RailRuns station facts).
+{% endcomment %}
+<nav class="crumbs" aria-label="Breadcrumb">
+  <a href="{{ '/' | relative_url }}">Home</a> <span aria-hidden="true">›</span>
+  <a href="{{ '/stations/' | relative_url }}">Stations</a> <span aria-hidden="true">›</span>
+  <span aria-current="page">{{ page.station_name }}</span>
+</nav>
+
+<h1>{{ page.station_name }} railway station <span class="code-chip">{{ page.code }}</span></h1>
+<p class="lede-sm">What's at {{ page.station_name }} station, what's a short walk away, and who to call.</p>
+
+{% if page.facilities.size > 0 %}
+<h2>At the station</h2>
+<ul class="fact-list">
+  {% for f in page.facilities %}<li><strong>{{ f.label }}</strong>{% if f.where %}<span>{{ f.where }}</span>{% endif %}</li>
+  {% endfor %}
+</ul>
+{% endif %}
+
+{% if page.nearby.size > 0 %}
+<h2>A short walk away</h2>
+<p>The nearest of each, within 300 m of the station.</p>
+<ul class="fact-list">
+  {% for n in page.nearby %}<li><strong>{{ n.label }}</strong><span>{{ n.metres }} m</span></li>
+  {% endfor %}
+</ul>
+{% endif %}
+
+<h2>Phone numbers</h2>
+<ul class="fact-list">
+  {% for c in page.contacts %}<li><strong>{{ c.label }}</strong><span><a href="tel:{{ c.number | remove: ' ' | remove: '-' }}">{{ c.number }}</a></span></li>
+  {% endfor %}
+  <li><strong>Railway helpline</strong><span><a href="tel:139">139</a> · security, medical help, complaints</span></li>
+  <li><strong>Emergency</strong><span><a href="tel:112">112</a></span></li>
+</ul>
+
+<h2>On the map</h2>
+<p>
+  <a href="https://www.openstreetmap.org/?mlat={{ page.latitude }}&amp;mlon={{ page.longitude }}#map=17/{{ page.latitude }}/{{ page.longitude }}" rel="noopener">OpenStreetMap</a> ·
+  <a href="https://www.google.com/maps/search/?api=1&amp;query={{ page.latitude }},{{ page.longitude }}" rel="noopener">Google Maps</a>
+</p>
+
+<section class="station-cta" aria-labelledby="live-title">
+  <h2 id="live-title">Live trains at {{ page.station_name }}</h2>
+  <p>See arrivals, departures and platform numbers at {{ page.station_name }}, and where your train is right now, in the RailRuns app.</p>
+  {% include store-buttons.html %}
+</section>
+
+{% if page.near_stations.size > 0 %}
+<h2>Stations nearby</h2>
+<ul class="fact-list">
+  {% for s in page.near_stations %}<li><a href="{{ s.url | relative_url }}"><strong>{{ s.name }}</strong></a><span>{{ s.code }} · {{ s.km }} km</span></li>
+  {% endfor %}
+</ul>
+{% endif %}
+
+<p class="source-note">
+  Checked {{ page.checked | date: "%-d %b %Y" }}. From OpenStreetMap contributors{% assign has_wifi = page.facilities | where: "label", "Free Wi-Fi (RailWire)" %}{% if has_wifi.size > 0 %}, RailTel's list of stations with Wi-Fi{% endif %} and RailRuns users, in the open
+  <a href="https://github.com/sibinms/railruns-stations" rel="noopener">RailRuns station facts</a>
+  (<a href="https://opendatacommons.org/licenses/odbl/1-0/" rel="noopener">ODbL</a>).
+  A missing fact means nobody has added it yet, not that the station doesn't have it.
+  Something wrong or missing? <a href="https://github.com/sibinms/railruns-stations/blob/main/CONTRIBUTING.md" rel="noopener">Suggest a change</a>.
+  Not an official Indian Railways source.
+</p>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "TrainStation",
+      "name": {{ page.station_name | append: " railway station" | jsonify }},
+      "alternateName": {{ page.code | jsonify }},
+      "url": "{{ page.url | absolute_url }}",
+      "geo": { "@type": "GeoCoordinates", "latitude": {{ page.latitude }}, "longitude": {{ page.longitude }} }{% if page.facilities.size > 0 %},
+      "amenityFeature": [{% for f in page.facilities %}{ "@type": "LocationFeatureSpecification", "name": {{ f.label | jsonify }}, "value": true }{% unless forloop.last %}, {% endunless %}{% endfor %}]{% endif %}
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Home", "item": "{{ '/' | absolute_url }}" },
+        { "@type": "ListItem", "position": 2, "name": "Stations", "item": "{{ '/stations/' | absolute_url }}" },
+        { "@type": "ListItem", "position": 3, "name": {{ page.station_name | jsonify }}, "item": "{{ page.url | absolute_url }}" }
+      ]
+    }
+  ]
+}
+</script>

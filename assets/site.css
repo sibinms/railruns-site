@@ -247,3 +247,21 @@ a.store-btn:hover { transform: translateY(-1px); opacity: 1; color: #fff; }
   html { scroll-behavior: auto; }
   * { transition: none !important; }
 }
+
+/* Station pages (stations/, _layouts/station.html) */
+.crumbs { font-size: .9rem; color: var(--muted); margin-bottom: 12px; }
+.crumbs a { color: var(--muted); }
+.code-chip { display: inline-block; vertical-align: middle; font-size: .5em; font-weight: 700; letter-spacing: .04em;
+  color: var(--green-text); background: var(--lime-soft); border-radius: 999px; padding: .2em .7em; }
+.prose .fact-list { list-style: none; padding: 0; margin: 0 0 8px; border-top: 1px solid var(--line); }
+.fact-list li { display: flex; justify-content: space-between; gap: 16px; padding: 12px 0; border-bottom: 1px solid var(--line); margin: 0; }
+.fact-list li span { color: var(--muted); text-align: right; }
+.station-cta { background: var(--lime-soft); border-radius: var(--radius); padding: 24px; margin: 32px 0; }
+.station-cta h2 { margin-top: 0; }
+.station-cta .store-buttons { justify-content: flex-start; }
+.source-note { font-size: .88rem; color: var(--muted); margin-top: 32px; }
+.letters { display: flex; flex-wrap: wrap; gap: 6px; margin: 16px 0 8px; }
+.letters a { min-width: 2.2em; text-align: center; padding: 6px 8px; border-radius: 10px; background: var(--tint); text-decoration: none; font-weight: 600; }
+.prose .station-index { list-style: none; padding: 0; columns: 3 14em; column-gap: 24px; }
+.station-index li { break-inside: avoid; margin: 0 0 6px; }
+.station-index span { color: var(--muted); font-size: .85em; }

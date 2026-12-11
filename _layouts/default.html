@@ -12,6 +12,7 @@
   <meta name="theme-color" content="#2F7A12">
   <meta name="color-scheme" content="light">
   <meta name="format-detection" content="telephone=no">
+  {% if site.app_store_id and site.app_store_id != "" %}<meta name="apple-itunes-app" content="app-id={{ site.app_store_id }}">{% endif %}
 
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="{{ site.title }}">
@@ -47,6 +48,7 @@
       </a>
       <nav class="topnav" aria-label="Main">
         <a class="hide-sm" href="{{ '/#features' | relative_url }}">Features</a>
+        <a class="hide-sm" href="{{ '/stations/' | relative_url }}"{% if page.url contains '/stations/' %} aria-current="page"{% endif %}>Stations</a>
         <a href="{{ '/privacy.html' | relative_url }}"{% if page.url == '/privacy.html' %} aria-current="page"{% endif %}>Privacy</a>
         <a href="{{ '/support.html' | relative_url }}"{% if page.url == '/support.html' %} aria-current="page"{% endif %}>Support</a>
         <a class="nav-cta" href="{{ '/#download' | relative_url }}">Get the app</a>
@@ -76,6 +78,7 @@
       <nav aria-label="Footer">
         <a href="{{ '/#features' | relative_url }}">Features</a>
         <a href="{{ '/#download' | relative_url }}">Download</a>
+        <a href="{{ '/stations/' | relative_url }}">Stations</a>
         <a href="{{ '/privacy.html' | relative_url }}">Privacy policy</a>
         <a href="{{ '/support.html' | relative_url }}">Support</a>
         <a href="{{ '/terms.html' | relative_url }}">Terms of use</a>

@@ -1,0 +1,24 @@
+---
+title: Railway stations
+description: "Facilities, phone numbers and what's nearby at railway stations across India: Wi-Fi, lifts, wheelchair access, ATMs, food, parking and helplines."
+---
+{% comment %}
+  The list of station pages, from _data/stations.json (written by tools/build_station_pages.py).
+{% endcomment %}
+<h1>Railway stations</h1>
+<p class="lede-sm">What's at each station, what's a short walk away, and who to call. {{ site.data.stations.size }} stations so far, from the open RailRuns station facts.</p>
+
+{% assign groups = site.data.stations | group_by: "letter" %}
+<nav class="letters" aria-label="Jump to a letter">
+  {% for g in groups %}<a href="#{{ g.name }}">{{ g.name }}</a>{% endfor %}
+</nav>
+
+{% for g in groups %}
+<h2 id="{{ g.name }}">{{ g.name }}</h2>
+<ul class="station-index">
+  {% for s in g.items %}<li><a href="{{ s.url | relative_url }}">{{ s.name }}</a> <span>{{ s.code }}</span></li>
+  {% endfor %}
+</ul>
+{% endfor %}
+
+<p class="source-note">Stations get a page once at least three facts are known about them. Anyone can add facts to the open <a href="https://github.com/sibinms/railruns-stations" rel="noopener">RailRuns station facts</a>. Not an official Indian Railways source.</p>

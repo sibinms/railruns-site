@@ -4,15 +4,18 @@ tagline: Travel made easy
 seo_title: "RailRuns: Live Train Running Status, Platforms & Coach Position in India"
 description: Live train running status, platforms, coach position and your tickets for trains across India. Free, no sign-in, no ads.
 
-# The site's public address (used for search engines and link previews).
-url: "https://sibinms.github.io"
-baseurl: "/railruns-site"
+# The site's public address (used for search engines and link previews). The CNAME file holds
+# the same domain, so GitHub Pages serves the site there.
+url: "https://railruns.com"
+baseurl: ""
 
-# Store links. Paste each one between the quotes when the app is live, for example
-#   app_store_url: "https://apps.apple.com/app/id6843686070"
+# Store links. While a link is empty, its button says "Coming soon". The App Store link names the
+# India store (/in/): the app is only sold there, and a link without it shows "not found" in a
+# browser outside India. When Android is live, paste its link, for example
 #   play_store_url: "https://play.google.com/store/apps/details?id=com.railruns.app"
-# While a link is empty, its button says "Coming soon".
-app_store_url: ""
+app_store_url: "https://apps.apple.com/in/app/railruns/id6843686070"
+# The digits in the App Store link: Safari on iPhone then shows an "Open in App Store" banner.
+app_store_id: "6843686070"
 play_store_url: ""
 
 markdown: kramdown
@@ -29,3 +32,7 @@ defaults:
 # Files that are for editors only and should not appear on the website.
 exclude:
   - README.md
+  - Gemfile
+  - Gemfile.lock
+  - .ruby-version
+  - vendor/

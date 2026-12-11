@@ -16,18 +16,46 @@ Each page is a plain text file written in Markdown. GitHub turns them into web p
 | `_includes/store-buttons.html` | The App Store and Google Play buttons. |
 | `_includes/structured-data.html` | Facts about the app for search engines (free, iPhone and Android versions, screenshots). |
 | `_layouts/default.html` | The header, footer and search-engine tags shared by every page. |
-| `sitemap.xml`, `404.html` | The list of pages for search engines, and the "page not found" page. |
+| `sitemap.xml`, `robots.txt`, `404.html` | The list of pages for search engines, where to find it, and the "page not found" page. |
+| `stations/`, `_layouts/station.html`, `tools/build_station_pages.py` | The station pages, their design, and the script that makes them (see below). |
 | `assets/` | The app icon, screenshots, `og-image.png` (the picture shown when the link is shared) and `site.css` (colours and layout; the site is always light). |
 | `_config.yml` | Website settings: site title, the title shown in search results, the site address and the two store links. |
 | `README.md` | This guide. It is not shown on the website. |
 
-## When the app is live in a store
+## The address
 
-Open `_config.yml` and paste the store link between the quotes: `app_store_url` for the App Store, `play_store_url` for Google Play. That store's button then changes from "Coming soon" to "Download on the App Store" or "Get it on Google Play", and search engines are told about the store page too. Also update the "When can I download it?" answer in `_data/faq.yml`.
+The site lives at **https://railruns.com**. The `CNAME` file and `url` in `_config.yml` both name that domain; GitHub Pages serves the site there and sends visitors of the old address (`sibinms.github.io/railruns-site`) to it. `railruns.in` and `railruns.org` forward to railruns.com from the domain registrar.
+
+## Store links
+
+The App Store link is set (the India store, where the app is sold). When the Android app is live, open `_config.yml` and paste its link between the quotes after `play_store_url`. The Google Play button then changes from "Coming soon" to "Get it on Google Play", and search engines are told about the store page too. Also update the "When can I download it?" answer in `_data/faq.yml` and the last answer on `support.md`.
+
+## Station pages
+
+`stations/` has one page per railway station (for example `stations/ktym.html`), with what's at the station, what's a short walk away, phone numbers, a map link, nearby stations and the store buttons. They are made from the open RailRuns station facts (the `railruns-stations` repository) by a script, not written by hand:
+
+```
+python3 tools/build_station_pages.py
+```
+
+It reads `../railruns-stations/dist/stations.json` (or a path or https address you give it), writes the pages and `_data/stations.json` (the list on `stations/index.html`), and leaves pages it didn't write alone. A station gets a page once at least three facts are known about it (`MIN_FACTS` in the script): fewer would be a near-empty page, which helps nobody and makes search engines trust the site less. Run it again after the station facts change, then commit. The page design is `_layouts/station.html`.
+
+The pages use only those open facts, never the train data the app gets from its data provider.
+
+## Building the site on your computer
+
+GitHub builds the site by itself. To see a change before it goes live (needs Ruby 3.3.5, named in `.ruby-version`):
+
+```
+bundle install
+LC_ALL=en_US.UTF-8 bundle exec jekyll serve
+```
+
+then open http://127.0.0.1:4000.
 
 ## Search engines
 
-The pages already carry titles, descriptions, link-preview pictures and app facts for search engines, and `sitemap.xml` lists every page. To help Google find the site sooner, add it in [Google Search Console](https://search.google.com/search-console) as a URL-prefix property (`https://sibinms.github.io/railruns-site/`) and submit `https://sibinms.github.io/railruns-site/sitemap.xml`.
+The pages already carry titles, descriptions, link-preview pictures and app facts for search engines, and `sitemap.xml` lists every page. To help Google find the site sooner, add it in [Google Search Console](https://search.google.com/search-console) as a Domain property for `railruns.com` and submit `https://railruns.com/sitemap.xml`.
 
 ## What needs filling in
 
