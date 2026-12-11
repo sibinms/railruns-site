@@ -7,7 +7,8 @@ sitemap: false
 {%- for p in site.html_pages %}{% unless p.sitemap == false or p.noindex %}
   <url>
     <loc>{{ p.url | replace: 'index.html', '' | absolute_url }}</loc>
-    <lastmod>{{ site.time | date: "%Y-%m-%d" }}</lastmod>
+{%- assign changed = p.last_modified | default: p.checked %}{% if changed %}
+    <lastmod>{{ changed | date: "%Y-%m-%d" }}</lastmod>{% endif %}
     <priority>{% if p.url == "/" %}1.0{% else %}0.6{% endif %}</priority>
   </url>{% endunless %}
 {%- endfor %}

@@ -56,7 +56,7 @@ then open http://127.0.0.1:4000.
 
 ## Search engines
 
-The pages already carry titles, descriptions, link-preview pictures and app facts for search engines, and `sitemap.xml` lists every page. To help Google find the site sooner, add it in [Google Search Console](https://search.google.com/search-console) as a Domain property for `railruns.com` and submit `https://railruns.com/sitemap.xml`.
+The pages already carry titles, descriptions, link-preview pictures and app facts for search engines, and `sitemap.xml` lists every page with the day it last changed: `last_modified` at the top of each page. **When you change what a page says, set its `last_modified` to that day**; a design change doesn't count. The station script keeps each station page's date until its facts change. To help Google find the site sooner, add it in [Google Search Console](https://search.google.com/search-console) as a Domain property for `railruns.com` and submit `https://railruns.com/sitemap.xml`.
 
 ## What needs filling in
 

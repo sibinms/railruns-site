@@ -1,4 +1,5 @@
 ---
+last_modified: 2026-12-06
 title: Privacy policy
 description: "How RailRuns handles your data: what stays on your phone, what is sent to answer your questions, and who else sees it. No accounts, no ads, no tracking."
 ---
