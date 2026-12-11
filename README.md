@@ -25,7 +25,7 @@ Each page is a plain text file written in Markdown. GitHub turns them into web p
 
 ## The address
 
-The site lives at **https://railruns.com**. The `CNAME` file and `url` in `_config.yml` both name that domain; GitHub Pages serves the site there and sends visitors of the old address (`sibinms.github.io/railruns-site`) to it. `railruns.in` and `railruns.org` forward to railruns.com from the domain registrar.
+The site lives at **https://railruns.com**. The `CNAME` file and `url` in `_config.yml` both name that domain; GitHub Pages serves the site there and sends visitors of the old address (`sibinms.github.io/railruns-site`) to it. `railruns.in` forwards to railruns.com from the domain registrar. `railruns.org` is the home of the open station facts (the `railruns-stations` repository's GitHub Pages): https://railruns.org/ and https://railruns.org/stations.json.
 
 ## Store links
 

@@ -5,7 +5,7 @@
 
 The facts come from the railruns-stations repository (ODbL; OpenStreetMap, RailTel's Wi-Fi list and
 people's additions). By default the script reads ../railruns-stations/dist/stations.json, or pass the
-published file: https://sibinms.github.io/railruns-stations/stations.json
+published file: https://railruns.org/stations.json
 
 It writes:
   stations/<code>.html      one page per station with enough facts to be useful (see MIN_FACTS)
