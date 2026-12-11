@@ -1,22 +1,59 @@
-# Questions shown on the home page. The same text is given to search engines,
-# so edit it here only. Plain text: no links or formatting.
-- q: Is RailRuns free?
+# Questions shown on the home page. The same text is given to search engines
+# (FAQPage structured data), so edit it here only. Plain text: no links or formatting.
+# Questions are written the way people search ("How do I check live train running status?").
+# id: a short anchor so a question can be linked to (railruns.com/#faq-live-status).
+- id: free
+  q: Is RailRuns free?
   a: Yes. RailRuns is free, with no ads, no sign-in and no account to create.
 
-- q: When can I download it?
-  a: RailRuns is coming soon to the App Store for iPhone and to Google Play for Android. The buttons on this page will link to the stores as soon as the app is available.
+- id: live-status
+  q: How do I check live train running status?
+  a: Open the Live tab, type the train's name or number and pick it. You see where the train is right now in plain words, how late it is running, how far it has to go and the stations ahead. It refreshes on its own every minute while the train is moving.
 
-- q: Which phones does it work on?
+- id: platform
+  q: How do I find which platform my train will arrive on?
+  a: Open the Trains tab, choose Station board and pick your station. Every train shows its platform first, then where it is going, its time and how late it is. Platforms can change at the last minute, so listen for the station announcement too.
+
+- id: coach-position
+  q: How do I find my coach position on the platform?
+  a: Open your train and tap Coach. You see the order of the coaches from the engine, so you know where to stand before the train pulls in. Tap a coach to see its berths or seats.
+
+- id: trains-between
+  q: How do I find trains between two stations?
+  a: Open the Trains tab, choose your From and To stations and a date. You see every direct train with its timings and fares by class, and you can tap a fare to check seats.
+
+- id: connected
+  q: What if there is no direct train?
+  a: Use Connected on the Trains tab. Pick where you want to change trains and RailRuns finds trains that connect, with the time you have to change worked out. Each train needs its own ticket.
+
+- id: alarm
+  q: Can RailRuns wake me up before my station?
+  a: Yes. Open your train, tap Alarm and choose your station and how many minutes before it you want to be woken. If the train runs late, the alarm moves with it.
+
+- id: seat-map
+  q: Does it show seat and berth maps?
+  a: Yes. Sleeper, AC 3 Tier and AC 2 Tier coaches show lower, middle, upper and side berths, and chair cars show which seats are by the window, in the middle or on the aisle.
+
+- id: download
+  q: When can I download it?
+  a: RailRuns is on the App Store for iPhone now. The Android app is coming soon to Google Play.
+
+- id: phones
+  q: Which phones does it work on?
   a: iPhones running iOS 17 or later. The Android app needs Android 8.0 or later.
 
-- q: Is it an official Indian Railways or IRCTC app?
+- id: official
+  q: Is it an official Indian Railways or IRCTC app?
   a: No. RailRuns is an independent app and is not affiliated with Indian Railways or IRCTC.
 
-- q: How accurate are train times and platforms?
+- id: accuracy
+  q: How accurate are train times and platforms?
   a: Train times, seats and fares come from third-party sources and can be a few minutes behind. Please confirm on IRCTC before you travel.
 
-- q: Can I check my PNR status?
+- id: pnr
+  q: Can I check my PNR status?
   a: Not yet. You can add your ticket by pasting its booking SMS, and the app can open the official railway enquiry page for the latest PNR status.
 
-- q: What happens to my data?
+- id: data
+  q: What happens to my data?
   a: Your saved tickets, trips, searches and alarms are stored only on your phone, and deleting the app deletes them. The trains and stations you look up are sent to our server to get the answer, and are not linked to you.

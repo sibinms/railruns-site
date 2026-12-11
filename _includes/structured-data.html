@@ -24,9 +24,14 @@
         "{{ '/assets/screens/02-live.jpg' | absolute_url }}",
         "{{ '/assets/screens/03-search.jpg' | absolute_url }}",
         "{{ '/assets/screens/04-coach.jpg' | absolute_url }}",
-        "{{ '/assets/screens/05-board.jpg' | absolute_url }}"
+        "{{ '/assets/screens/05-board.jpg' | absolute_url }}",
+        "{{ '/assets/screens/06-connected.jpg' | absolute_url }}",
+        "{{ '/assets/screens/07-seats.jpg' | absolute_url }}",
+        "{{ '/assets/screens/08-between.jpg' | absolute_url }}",
+        "{{ '/assets/screens/09-alarm.jpg' | absolute_url }}",
+        "{{ '/assets/screens/10-ticket.jpg' | absolute_url }}"
       ],
-      "featureList": "Live train running status; Trains between stations with fares; Live station board with platforms; Coach position; Add a ticket from its SMS; Wake-up alarm before your station",
+      "featureList": "Live train running status; Trains between stations with fares; Live station board with platforms; Coach position; Connected trains; Seat and berth maps; Add a ticket from its SMS; Wake-up alarm before your station",
       "offers": { "@type": "Offer", "price": "0", "priceCurrency": "INR" }{% if site.app_store_url != "" or site.play_store_url != "" %},
       "sameAs": [{% if site.app_store_url != "" %}"{{ site.app_store_url }}"{% endif %}{% if site.app_store_url != "" and site.play_store_url != "" %}, {% endif %}{% if site.play_store_url != "" %}"{{ site.play_store_url }}"{% endif %}]{% endif %}
     },

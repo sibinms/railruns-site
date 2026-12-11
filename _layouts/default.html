@@ -3,15 +3,18 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  {% if page.url == "/" %}{% assign full_title = site.seo_title %}{% else %}{% assign full_title = page.title | append: " | " | append: site.title %}{% endif %}
-  {% assign desc = page.description | default: site.description %}
+  {% if page.feature %}{% assign feat = site.data.features | where: "slug", page.feature | first %}{% endif %}
+  {% if page.url == "/" %}{% assign full_title = site.seo_title %}{% elsif feat %}{% assign full_title = feat.title | append: " | " | append: site.title %}{% else %}{% assign full_title = page.title | append: " | " | append: site.title %}{% endif %}
+  {% if feat %}{% assign desc = feat.description %}{% else %}{% assign desc = page.description | default: site.description %}{% endif %}
+  {% assign wide = false %}{% if page.url == "/" or page.layout == "feature" or page.layout == "features" %}{% assign wide = true %}{% endif %}
   <title>{{ full_title | escape }}</title>
   <meta name="description" content="{{ desc | escape }}">
   <link rel="canonical" href="{{ page.url | replace: 'index.html', '' | absolute_url }}">
   <meta name="robots" content="{% if page.noindex %}noindex{% else %}index, follow, max-image-preview:large{% endif %}">
-  <meta name="theme-color" content="#2F7A12">
+  <meta name="theme-color" content="#F7F3EA">
   <meta name="color-scheme" content="light">
   <meta name="format-detection" content="telephone=no">
+  {% if site.app_store_id and site.app_store_id != "" %}<meta name="apple-itunes-app" content="app-id={{ site.app_store_id }}">{% endif %}
 
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="{{ site.title }}">
@@ -33,11 +36,13 @@
   <link rel="sitemap" type="application/xml" href="{{ '/sitemap.xml' | relative_url }}">
   <link rel="stylesheet" href="{{ '/assets/site.css' | relative_url }}?v={{ site.time | date: '%s' }}">
   {% if page.url == "/" %}
-  <link rel="preload" as="image" href="{{ '/assets/screens/02-live.jpg' | relative_url }}">
+  <link rel="preload" as="image" href="{{ '/assets/screens/02-live.jpg' | relative_url }}?v=2">
   {% include structured-data.html %}
   {% endif %}
+  {% if feat %}<link rel="preload" as="image" href="{{ '/assets/screens/' | append: feat.shot | relative_url }}?v=2">{% endif %}
+  {% if page.layout == "feature" or page.layout == "features" %}{% include feature-structured-data.html %}{% endif %}
 </head>
-<body class="{% if page.url == '/' %}home{% else %}doc{% endif %}">
+<body class="{% if page.url == '/' %}home{% elsif wide %}home feature-page{% else %}doc{% endif %}">
   <a class="skip" href="#main">Skip to content</a>
   <header class="topbar">
     <div class="wrap topbar-inner">
@@ -46,7 +51,8 @@
         <span>{{ site.title }}</span>
       </a>
       <nav class="topnav" aria-label="Main">
-        <a class="hide-sm" href="{{ '/#features' | relative_url }}">Features</a>
+        <a class="hide-sm" href="{{ '/features/' | relative_url }}"{% if page.url == '/features/' or page.feature %} aria-current="page"{% endif %}>Features</a>
+        <a class="hide-sm" href="{{ '/stations/' | relative_url }}"{% if page.url contains '/stations/' %} aria-current="page"{% endif %}>Stations</a>
         <a href="{{ '/privacy.html' | relative_url }}"{% if page.url == '/privacy.html' %} aria-current="page"{% endif %}>Privacy</a>
         <a href="{{ '/support.html' | relative_url }}"{% if page.url == '/support.html' %} aria-current="page"{% endif %}>Support</a>
         <a class="nav-cta" href="{{ '/#download' | relative_url }}">Get the app</a>
@@ -55,7 +61,7 @@
   </header>
 
   <main id="main">
-    {% if page.url == "/" %}
+    {% if wide %}
     {{ content }}
     {% else %}
     <article class="wrap prose">
@@ -65,6 +71,14 @@
   </main>
 
   <footer class="footer">
+    <div class="footer-rail" aria-hidden="true">
+      <svg class="train" viewBox="0 0 300 44" width="300" height="44">
+        <g class="coach"><rect x="2" y="6" width="80" height="28" rx="5"/><rect class="stripe" x="2" y="24" width="80" height="3"/><rect class="win" x="10" y="12" width="12" height="8" rx="2"/><rect class="win" x="26" y="12" width="12" height="8" rx="2"/><rect class="win" x="42" y="12" width="12" height="8" rx="2"/><rect class="win" x="58" y="12" width="16" height="8" rx="2"/></g>
+        <g class="coach"><rect x="86" y="6" width="80" height="28" rx="5"/><rect class="stripe" x="86" y="24" width="80" height="3"/><rect class="win" x="94" y="12" width="12" height="8" rx="2"/><rect class="win" x="110" y="12" width="12" height="8" rx="2"/><rect class="win" x="126" y="12" width="12" height="8" rx="2"/><rect class="win" x="142" y="12" width="16" height="8" rx="2"/></g>
+        <g class="coach"><path d="M170 11a5 5 0 0 1 5-5h78c16 0 30 8 38 20l3 4a3 3 0 0 1-2.5 4H175a5 5 0 0 1-5-5z"/><rect class="stripe" x="170" y="24" width="122" height="3"/><rect class="win" x="178" y="12" width="12" height="8" rx="2"/><rect class="win" x="194" y="12" width="12" height="8" rx="2"/><rect class="win" x="210" y="12" width="12" height="8" rx="2"/><path class="win" d="M256 12h6c8 0 15 4 19 10h-25z"/><circle class="lamp" cx="290" cy="29" r="2"/></g>
+        <g class="wheels"><circle cx="16" cy="37" r="4"/><circle cx="68" cy="37" r="4"/><circle cx="100" cy="37" r="4"/><circle cx="152" cy="37" r="4"/><circle cx="186" cy="37" r="4"/><circle cx="270" cy="37" r="4"/></g>
+      </svg>
+    </div>
     <div class="wrap footer-inner">
       <div class="footer-brand">
         <img src="{{ '/assets/icon-512.png' | relative_url }}" alt="" width="30" height="30" loading="lazy">
@@ -74,13 +88,18 @@
         </div>
       </div>
       <nav aria-label="Footer">
-        <a href="{{ '/#features' | relative_url }}">Features</a>
+        <a href="{{ '/features/' | relative_url }}">Features</a>
         <a href="{{ '/#download' | relative_url }}">Download</a>
+        <a href="{{ '/stations/' | relative_url }}">Stations</a>
         <a href="{{ '/privacy.html' | relative_url }}">Privacy policy</a>
         <a href="{{ '/support.html' | relative_url }}">Support</a>
         <a href="{{ '/terms.html' | relative_url }}">Terms of use</a>
       </nav>
-      <p class="footer-note">RailRuns is an independent app and is not affiliated with Indian Railways or IRCTC. Apple and the Apple logo are trademarks of Apple Inc. App Store is a service mark of Apple Inc. Google Play and the Google Play logo are trademarks of Google LLC.<br>© {{ site.time | date: "%Y" }} RailRuns</p>
+      <nav class="footer-features" aria-label="Features">
+        {% for f in site.data.features %}<a href="{{ '/' | append: f.slug | append: '/' | relative_url }}">{{ f.name }}</a>
+        {% endfor %}
+      </nav>
+      <p class="footer-note">© {{ site.time | date: "%Y" }} RailRuns</p>
     </div>
   </footer>
 </body>

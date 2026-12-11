@@ -1,0 +1,246 @@
+# One entry per feature page. Each page (for example live-train-status.html) names its
+# entry with `feature:`, and _layouts/feature.html draws the page from it. The features
+# hub (/features/), the footer and the home page link to the pages from this list too.
+#
+# Keep every sentence true to what the app does today (see the app's README).
+# Plain text only. Never name the data provider; never say the data comes from IRCTC.
+#
+# slug        the page address: railruns.com/<slug>/
+# name        short name for links and cards
+# title       the browser tab and search result title (" | RailRuns" is added)
+# description the search result snippet, under 160 characters
+# h1, lede    the page heading and the line under it
+# shot, alt   the screenshot in assets/screens and what it shows
+# callout     the small card on the phone: b (bold line), s (second line)
+# steps       how to use it, in order
+# points      what you see: t (bold), d (one sentence)
+# note        an honest limit, shown in a box
+# faq         questions for this feature only (the home page has the general ones)
+
+- slug: live-train-status
+  name: Live train status
+  card: Where your train is right now and how late it's running.
+  title: Live Train Running Status
+  description: Check the live running status of any train in India. See where it is, how late it is running and when it reaches the next station. Free app, no sign-in.
+  h1: Live train running status
+  lede: Where your train is right now, how late it's running and when it reaches the next station, in plain words.
+  shot: 02-live.jpg
+  alt: Live running status of the Kerala Express, 8 minutes late between Nellore and Vijayawada Junction
+  callout: { b: "Between Nellore and Vijayawada", s: "Late 8 min · 54 km to go" }
+  steps:
+    - Open the Live tab.
+    - Type the train's name or number, for example "Rajdhani" or 12625, and pick it.
+    - RailRuns opens the run that is on the move. Tap another day to see that day's train.
+  points:
+    - { t: "Where it is, in words", d: "\"Between Nellore and Vijayawada Junction\" instead of a dot on a map." }
+    - { t: "How late it is", d: "The delay at a glance, with the expected time at every station ahead." }
+    - { t: "What's next", d: "How far to the next station and when the train reaches it." }
+    - { t: "The whole route", d: "The journey drawn as a railway line, with stations already passed folded away." }
+    - { t: "Updates by itself", d: "Refreshes every minute while the train is moving, or tap Refresh." }
+    - { t: "Map and Share", d: "See the train on a map, or send its status to family." }
+  note: Train times come from third-party sources and can be a few minutes behind. Confirm on IRCTC before you travel.
+  faq:
+    - q: Which day's train does it show?
+      a: The run that is on the move. That is today's train if it has started, otherwise yesterday's if it is still running. Tap another day to change it.
+    - q: Does the running status update by itself?
+      a: Yes. It refreshes every minute while the train is moving. You can also tap Refresh at any time.
+    - q: Can I send a train's live status to someone?
+      a: Yes. Tap Share on the train's screen to send where the train is to family or friends.
+
+- slug: platform-number
+  name: Platform number
+  card: The live station board, with every train's platform.
+  title: Train Platform Number and Live Station Board
+  description: Find which platform your train arrives on. The live station board shows every train's platform, its time and how late it is. Free app for Indian Railways stations.
+  h1: Find your train's platform
+  lede: The live station board puts the platform first, then the train, its time and how late it is.
+  shot: 05-board.jpg
+  alt: Ernakulam station board with each train's platform, arrival and departure times and delay
+  callout: { b: "Platform 4", s: "Kerala Sampark Kranti · Leaves in 14 min" }
+  steps:
+    - Open the Trains tab and choose Station board.
+    - Search for your station, or tap one from Recent or Popular.
+    - The board opens with the trains due next. Tap a train to follow it live.
+  points:
+    - { t: "Platform first", d: "Each train leads with its platform number." }
+    - { t: "Time and delay", d: "Arrival and departure, \"in 14 min\", and how late it is, with the old time struck through." }
+    - { t: "From and to", d: "Where each train is going, or where it is coming from if it ends here." }
+    - { t: "Going to", d: "Pick your stop to see only the trains that go there." }
+    - { t: "Long distance or local", d: "Show all trains, only long-distance trains or only local trains." }
+    - { t: "Always current", d: "The board refreshes every minute while it is on screen." }
+  note: Platforms can change at the last minute. Listen for the station announcement too.
+  faq:
+    - q: Can I see only the trains going to my stop?
+      a: Yes. Set "Going to" on the station board and only the trains that stop there are shown.
+    - q: Does it help when picking someone up from the station?
+      a: Yes. Find their train on the board to see when it arrives, how late it is and on which platform.
+    - q: Does the station board refresh?
+      a: Yes, every minute while it is open on your screen.
+
+- slug: coach-position
+  name: Coach position
+  card: Where your coach stops on the platform.
+  title: Train Coach Position
+  description: See the coach position of your train before it arrives, so you wait in the right place on the platform. Tap a coach to see its berths or seats. Free app.
+  h1: Train coach position
+  lede: The order of coaches from the engine, so you're waiting at your coach before the train pulls in.
+  shot: 04-coach.jpg
+  alt: Coach position of the Kerala Express from the engine, with coach B1 open showing its berths
+  callout: { b: "Stand here", s: "B1 · 15th from the engine" }
+  steps:
+    - Open your train from the Live tab, a search or the station board.
+    - Tap Coach.
+    - Find your coach in the strip, and tap it to see inside.
+  points:
+    - { t: "From the engine", d: "Every coach in order, with its position counted from the engine." }
+    - { t: "Your coach marked", d: "Add your ticket and your coach says \"You\", with how many coaches it is from the engine." }
+    - { t: "See inside", d: "Tap a coach for its berth or seat map." }
+  note: The railway sometimes changes the coach order on the day. The coach display boards on the platform show that day's order.
+  faq:
+    - q: How do I know where my coach will stop?
+      a: Open your train and tap Coach. Coaches are shown in order from the engine, so you can tell which end of the platform to walk to.
+    - q: Can it show my own coach?
+      a: Yes. Add your ticket from its booking SMS and your coach is marked "You", for example "D2 · 12th from engine".
+
+- slug: trains-between-stations
+  name: Trains between stations
+  card: Every direct train between two stations, with fares.
+  title: Trains Between Stations with Fares and Seats
+  description: Find all trains between two stations in India, with timings, journey time and fares by class. Tap a fare to check seats. Free app, no sign-in, no ads.
+  h1: Trains between stations
+  lede: Every direct train between two stations, with its timings, journey time and fares by class.
+  shot: 08-between.jpg
+  alt: Trains from Kottayam to Ernakulam with timings and fares for Sleeper, AC 3 Economy, AC 3 Tier and AC 2 Tier
+  callout: { b: "SL ₹150 · 3A ₹520", s: "Tap a fare to check seats" }
+  steps:
+    - Open the Trains tab and choose Direct.
+    - Pick your From and To stations. Recent and popular stations are there before you type.
+    - Choose Today, Tomorrow or another date, then tap Find trains.
+  points:
+    - { t: "Every direct train", d: "Departure, arrival and journey time for each train." }
+    - { t: "Fares by class", d: "Sleeper, AC 3 Tier, AC 2 Tier, Chair Car and more, side by side." }
+    - { t: "Seats on one tap", d: "Tap a fare to check seats. The answer stays on it, so you can compare trains." }
+    - { t: "Filter and sort", d: "Show one class only, or sort the trains." }
+    - { t: "The right station", d: "Says so when a train uses another station in the same city." }
+    - { t: "Already left", d: "Today's trains that have gone are dimmed, so you see what you can still catch." }
+  note: RailRuns doesn't book tickets. Book on IRCTC or at the station.
+  faq:
+    - q: Can I book train tickets in RailRuns?
+      a: No. RailRuns helps you choose a train and check seats. Book your ticket on IRCTC or at the station.
+    - q: Can I check seat availability?
+      a: Yes. Tap a fare to check seats. The answer stays on the fare, for example "WL 51", so you can compare trains.
+    - q: What if a train uses a different station in the same city?
+      a: The train says so, for example "Arrives at Ernakulam Town (North)", so you go to the right station.
+
+- slug: connected-trains
+  name: Connected trains
+  card: Journeys with a change, with the time to change.
+  title: Connecting Trains for Journeys with a Change
+  description: No direct train? Plan a train journey with a change. Pick where to change and RailRuns finds trains that connect, with the time to change worked out.
+  h1: Connected trains
+  lede: No direct train? Pick where to change and RailRuns finds trains that connect, with the time to change worked out.
+  shot: 06-connected.jpg
+  alt: Connected trains from Kottayam to Kozhikode, changing at Ernakulam, with 1 hour 45 minutes to change
+  callout: { b: "Change at Ernakulam", s: "1 h 45 min to change" }
+  steps:
+    - Open the Trains tab and choose Connected.
+    - Pick From, the station where you'll change, and To. Tap Add stop for more changes.
+    - Choose a date and tap Find connected trains.
+  points:
+    - { t: "Time to change", d: "Every change shows how long you have, like \"1 h 45 min to change\"." }
+    - { t: "Another station?", d: "\"Go to Ernakulam Junction (South)\" when the next train leaves from another station in the city." }
+    - { t: "Total time", d: "The whole journey's time, with the fastest marked." }
+    - { t: "Up to three changes", d: "Add stops the way you add them in a maps app." }
+    - { t: "Fares and seats", d: "One tap per train to see its fares and check seats." }
+  note: You choose where to change; RailRuns doesn't suggest change stations yet. Each train needs its own ticket.
+  faq:
+    - q: How much time does it leave to change trains?
+      a: At least 30 minutes, or 90 minutes when the next train leaves from another station in the same city.
+    - q: Can I add more than one change?
+      a: Yes. Tap Add stop for up to three changes.
+    - q: Does RailRuns choose where to change?
+      a: Not yet. You pick the station where you want to change, and RailRuns finds the trains that connect there.
+
+- slug: seat-map
+  name: Seat and berth maps
+  card: Lower, middle, upper and side berths, and window seats.
+  title: Train Seat and Berth Map for Sleeper, 3A, 2A and Chair Car
+  description: See the berth and seat map of any coach. Lower, middle, upper and side berths in Sleeper, AC 3 Tier and AC 2 Tier, and window seats in chair cars.
+  h1: Seat and berth maps
+  lede: See inside a coach before you board, from lower and side berths to which seat is by the window.
+  shot: 07-seats.jpg
+  alt: Seat map of AC Chair Car C4 with window, middle and aisle seats marked
+  callout: { b: "Window seat", s: "C4 · AC Chair Car" }
+  steps:
+    - Open your train and tap Coach.
+    - Tap any coach in the strip.
+    - Its berth or seat map opens below.
+  points:
+    - { t: "Sleeper, 3A and 2A", d: "Lower, middle, upper, side lower and side upper berths, numbered." }
+    - { t: "Chair cars", d: "Rows of seats for AC Chair Car, Executive Chair Car and Second Sitting." }
+    - { t: "Window or aisle", d: "Every chair-car seat says window, middle or aisle." }
+    - { t: "On your ticket", d: "Add your ticket and your berth says Lower, Middle, Upper or Side." }
+  note: First AC, AC 3 Economy and unreserved coaches are described in words instead of a map.
+  faq:
+    - q: How do I know if my berth is lower or upper?
+      a: Add your ticket from its booking SMS and it says Lower, Middle, Upper or Side next to your berth. You can also open the coach's map.
+    - q: Which coaches have a map?
+      a: Sleeper, AC 3 Tier, AC 2 Tier, AC Chair Car, Executive Chair Car and Second Sitting. First AC, AC 3 Economy and unreserved coaches are described in words.
+
+- slug: train-alarm
+  name: Wake-up alarm
+  card: An alarm before your station that follows delays.
+  title: "Station Alarm: Wake Me Before My Station"
+  description: Set an alarm for 10, 20 or 30 minutes or an hour before your station. If the train runs late, the alarm moves with it. Free train alarm app for India.
+  h1: Wake me before my station
+  lede: Sleep on the train. RailRuns wakes you before your station, and the alarm moves if the train runs late.
+  shot: 09-alarm.jpg
+  alt: Set alarm screen with 20 minutes before chosen and a list of the stations ahead with their times
+  callout: { b: "Wake-up alarm", s: "20 min before Sevagram" }
+  steps:
+    - Open your train from the Live tab or your ticket.
+    - Tap Alarm.
+    - Choose 10, 20 or 30 minutes or an hour before, pick your station, and tap Set alarm.
+  points:
+    - { t: "Your choice of time", d: "10, 20 or 30 minutes, or an hour before you arrive." }
+    - { t: "Follows delays", d: "When the train runs late, the alarm moves to match." }
+    - { t: "Every station ahead", d: "Pick from the stations still to come, each with its expected time." }
+    - { t: "No location needed", d: "It works from the train's running status, so RailRuns never asks where you are." }
+  note: Keep the app open so the alarm can follow delays, and allow notifications for RailRuns.
+  faq:
+    - q: Will the alarm still be right if the train is late?
+      a: Yes, while RailRuns is open. The alarm follows the train's delay and moves to match. Keep the app open on the journey.
+    - q: Does the alarm use my location?
+      a: No. It works from the train's running status, so RailRuns never asks where you are.
+    - q: How early can it wake me?
+      a: Choose 10, 20 or 30 minutes, or an hour before your station.
+
+- slug: ticket-from-sms
+  name: Ticket from SMS
+  card: Paste your booking SMS; your ticket fills itself in.
+  title: Add Your Train Ticket from the Booking SMS
+  description: Paste your train ticket's booking SMS and RailRuns fills in your train, times, coach, berth and coach position. Your SMS and names are never stored.
+  h1: Your ticket, from its SMS
+  lede: Copy your booking SMS and tap Paste. Your train, times, coach and berth fill themselves in.
+  shot: 10-ticket.jpg
+  alt: Ticket for the Parasuram Express from Kottayam to Kozhikode with coach D2, seats 23 and 24, and the coach marked 12th from the engine
+  callout: { b: "D2 · 12th from engine", s: "Seats 23 and 24 · Confirmed" }
+  steps:
+    - Copy your ticket's booking SMS.
+    - Open the PNR tab and tap Paste next to "Add from ticket SMS".
+    - Your ticket appears, with Live, Coach and Schedule for that journey.
+  points:
+    - { t: "Filled in for you", d: "Train name, stations, times and each passenger's coach and berth, or RAC or waiting list place." }
+    - { t: "Platforms", d: "The platform to board from and the one at your destination." }
+    - { t: "Your coach", d: "Marked on the coach position, with how far it is from the engine." }
+    - { t: "Chart prepared?", d: "Paste the newer SMS for the same PNR and the ticket updates." }
+    - { t: "Private", d: "Passenger names and the message itself are never stored." }
+    - { t: "Kept, not deleted", d: "Old tickets are archived and can be restored." }
+  note: RailRuns can't check PNR status yet. The app opens the official railway enquiry page for the latest status.
+  faq:
+    - q: Can RailRuns check my PNR status?
+      a: Not yet. Add your ticket from its booking SMS, and the app can open the official railway enquiry page for the latest PNR status.
+    - q: Is my ticket SMS stored?
+      a: No. RailRuns reads the details it needs and never stores passenger names or the message itself.
+    - q: What if my seat changes when the chart is prepared?
+      a: Paste the new SMS for the same PNR and the ticket updates.

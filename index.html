@@ -1,145 +1,137 @@
 ---
 title: Home
-description: RailRuns shows live train running status, platforms, coach position and your tickets for trains across India. Free, no sign-in, no ads. Coming soon to the App Store and Google Play.
+description: RailRuns shows live train running status, platforms, coach position and your tickets for trains across India. Free, no sign-in, no ads. On the App Store for iPhone; Android coming soon.
 ---
 {% comment %}
   The home page. The words are plain HTML: edit them here.
   The store buttons are in _includes/store-buttons.html and turn into links
   when app_store_url / play_store_url are set in _config.yml.
   The questions near the end come from _data/faq.yml.
+
+  The yellow board in the hero is drawn in HTML and CSS, in the style of the
+  station name boards on every Indian platform: the local script on top, then
+  Hindi, then English. It cycles through a few stations (CSS only) and shows
+  only the first one for people who turn motion off.
 {% endcomment %}
 
 <section class="hero">
   <div class="wrap hero-inner">
     <div class="hero-copy">
-      <p class="eyebrow">Live train status for India</p>
-      <h1>Travel made easy.</h1>
-      <p class="lede">Where's your train right now? RailRuns shows <strong>live running status</strong>, <strong>platforms</strong>, <strong>coach position</strong> and your tickets, all in one clean app.</p>
+      <h1>Your train, your platform, your coach. <em>Before the announcement.</em></h1>
+      <p class="lede">Live running status for trains across India, in an app that's free, with no sign-in and no ads.</p>
       {% include store-buttons.html %}
-      <ul class="pills" aria-label="Highlights">
-        <li>Free</li>
-        <li>No sign-in</li>
-        <li>No ads</li>
-      </ul>
+      <p class="fine">Not an IRCTC or Indian Railways app.</p>
     </div>
-    <div class="hero-art" aria-hidden="false">
-      <figure class="phone phone-back"><img src="{{ '/assets/screens/01-home.jpg' | relative_url }}" alt="RailRuns home screen with shortcuts to find trains, running status, station board and PNR" width="660" height="1434"></figure>
-      <figure class="phone phone-front"><img src="{{ '/assets/screens/02-live.jpg' | relative_url }}" alt="Live running status of the Rajdhani Express: 20 minutes late with 123 km to go" width="660" height="1434" fetchpriority="high"></figure>
+
+    <div class="hero-art">
+      <div class="board" aria-hidden="true">
+        <div class="board-face">
+          <div class="board-name"><span lang="ml">കോട്ടയം</span><span lang="hi">कोट्टयम</span><span>KOTTAYAM</span></div>
+          <div class="board-name"><span lang="bn">হাওড়া</span><span lang="hi">हावड़ा</span><span>HOWRAH</span></div>
+          <div class="board-name"><span lang="kn">ಬೆಂಗಳೂರು</span><span lang="hi">बेंगलुरु</span><span>BENGALURU</span></div>
+          <div class="board-name"><span lang="gu">અમદાવાદ</span><span lang="hi">अहमदाबाद</span><span>AHMEDABAD</span></div>
+          <div class="board-name long"><span lang="ta">சென்னை சென்ட்ரல்</span><span lang="hi">चेन्नई सेंट्रल</span><span>CHENNAI CENTRAL</span></div>
+        </div>
+        <div class="board-posts"><i></i><i></i></div>
+      </div>
+      <figure class="phone hero-phone"><img src="{{ '/assets/screens/02-live.jpg' | relative_url }}?v=2" alt="Live running status of the Kerala Express: 8 minutes late, 54 km from Vijayawada Junction" width="660" height="1434" fetchpriority="high"></figure>
     </div>
   </div>
+  <div class="platform-edge" aria-hidden="true"></div>
 </section>
 
-<section id="features" class="section" aria-labelledby="features-title">
+<script>document.documentElement.classList.add('js')</script>
+<section id="features" class="section moments" aria-labelledby="features-title">
   <div class="wrap">
-    <div class="section-head">
-      <p class="eyebrow">What it does</p>
-      <h2 id="features-title">Everything for the journey, nothing in the way</h2>
+    <h2 id="features-title" class="section-title">Made for the four moments of every train journey</h2>
+
+    <article class="moment">
+      <figure class="phone"><img src="{{ '/assets/screens/03-search.jpg' | relative_url }}?v=2" alt="Searching for Kerala trains by name" loading="lazy" decoding="async" width="660" height="1434"><div class="callout callout-live" aria-hidden="true"><span class="pulse"></span><span><b>Kerala Express</b><small>54 km to Vijayawada</small></span><em>Late 8 min</em></div></figure>
+      <div class="moment-text">
+        <p class="moment-when">At home</p>
+        <h3>Leave when the train does</h3>
+        <p>Find your train by name or number, or pick two stations and see every train with fares by class. Then see where it is right now and how late it's running, before you set off for the station.</p>
+        <a class="moment-link" href="{{ '/live-train-status/' | relative_url }}">Live train status: how it works</a>
+      </div>
+    </article>
+
+    <article class="moment flip">
+      <figure class="phone"><img src="{{ '/assets/screens/05-board.jpg' | relative_url }}?v=2" alt="Ernakulam station board: trains with their platforms and how late they are" loading="lazy" decoding="async" width="660" height="1434"><div class="callout callout-pf" aria-hidden="true"><span class="pf">Platform 4</span><span><b>Kerala Sampark Kranti</b><small class="soon">Leaves in 14 min</small></span></div></figure>
+      <div class="moment-text">
+        <p class="moment-when">At the station</p>
+        <h3>Go straight to the right platform</h3>
+        <p>The live station board shows arrivals and departures with platform numbers, and which trains are late. Picking someone up? It tells you when to be there.</p>
+        <a class="moment-link" href="{{ '/platform-number/' | relative_url }}">Platform numbers: how it works</a>
+      </div>
+    </article>
+
+    <article class="moment">
+      <figure class="phone"><img src="{{ '/assets/screens/04-coach.jpg' | relative_url }}?v=2" alt="Coach order of the Kerala Express with coach B1 open, showing its berths" loading="lazy" decoding="async" width="660" height="1434"><div class="callout callout-coach" aria-hidden="true"><span class="pin">Stand here</span><span class="strip"><i>S6</i><i>M1</i><i>M2</i><i class="mine">B1</i><i>B2</i></span></div></figure>
+      <div class="moment-text">
+        <p class="moment-when">On the platform</p>
+        <h3>Stand where your coach stops</h3>
+        <p>See the order of coaches before the train pulls in, so you're waiting at B1, not running for it with your bags.</p>
+        <a class="moment-link" href="{{ '/coach-position/' | relative_url }}">Coach position: how it works</a>
+      </div>
+    </article>
+
+    <article class="moment flip">
+      <figure class="phone"><img src="{{ '/assets/screens/01-home.jpg' | relative_url }}?v=2" alt="Home screen with shortcuts and a button to add a ticket" loading="lazy" decoding="async" width="660" height="1434"><div class="callout callout-alarm" aria-hidden="true"><span class="bell"><svg viewBox="0 0 24 24" width="20" height="20"><circle cx="12" cy="13" r="7"/><path d="M12 9.5V13l2.5 2M5 4 3 6M19 4l2 2"/></svg></span><span><b>Wake-up alarm</b><small>20 min before Kozhikode</small></span></div></figure>
+      <div class="moment-text">
+        <p class="moment-when">On the train</p>
+        <h3>Sleep. We'll wake you before your station.</h3>
+        <p>Set an alarm for 20 minutes before your stop. If the train runs late, the alarm moves with it. Paste your ticket SMS and your coach, berth and platform are all in one place.</p>
+        <a class="moment-link" href="{{ '/train-alarm/' | relative_url }}">The wake-up alarm: how it works</a>
+      </div>
+    </article>
+
+    <div class="extras">
+      <h3 class="extras-title">Also in the app</h3>
+      <div class="extras-grid">
+        <article class="extra">
+          <figure class="phone"><img src="{{ '/assets/screens/06-connected.jpg' | relative_url }}?v=2" alt="Connected trains from Kottayam to Kozhikode, changing at Ernakulam, with 1 h 45 min to change" loading="lazy" decoding="async" width="660" height="1434"><div class="callout callout-change" aria-hidden="true"><span class="swap"><svg viewBox="0 0 24 24" width="18" height="18"><path d="M7 4v13M3 13l4 4 4-4M17 20V7M13 11l4-4 4 4"/></svg></span><span><b>Change at Ernakulam</b><small class="soon">1 h 45 min to change</small></span></div></figure>
+          <div class="moment-text">
+            <h3>Connected trains</h3>
+            <p>No direct train? Pick where to change and see the trains that connect, with the time to change worked out.</p>
+        <a class="moment-link" href="{{ '/connected-trains/' | relative_url }}">Connected trains: how it works</a>
+          </div>
+        </article>
+        <article class="extra">
+          <figure class="phone"><img src="{{ '/assets/screens/07-seats.jpg' | relative_url }}?v=2" alt="Seat map of AC Chair Car C4 on the Vande Bharat Express, showing window, middle and aisle seats" loading="lazy" decoding="async" width="660" height="1434"><div class="callout callout-seat" aria-hidden="true"><span class="seat">15</span><span><b>Window seat</b><small>C4 · AC Chair Car</small></span></div></figure>
+          <div class="moment-text">
+            <h3>Seat maps</h3>
+            <p>See inside Sleeper, AC and Chair Car coaches: which berth is lower, upper or side, and which seat is by the window.</p>
+        <a class="moment-link" href="{{ '/seat-map/' | relative_url }}">Seat and berth maps: how it works</a>
+          </div>
+        </article>
+      </div>
     </div>
-    <div class="features">
-      <article class="feature">
-        <span class="feature-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="2.2"/><path d="M7.8 7.8a6 6 0 0 0 0 8.4M16.2 16.2a6 6 0 0 0 0-8.4M5 5a10 10 0 0 0 0 14M19 19a10 10 0 0 0 0-14"/></svg></span>
-        <h3>Live running status</h3>
-        <p>Where the train is, how late it is and how far it has to go, in plain words. It refreshes by itself while the train is moving.</p>
-      </article>
-      <article class="feature">
-        <span class="feature-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 8h14l-3-3M20 16H6l3 3"/></svg></span>
-        <h3>Trains between stations</h3>
-        <p>Pick two stations and see every train, with fares by class. Tap a fare to check seats.</p>
-      </article>
-      <article class="feature">
-        <span class="feature-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2.5"/><path d="M7 10h10M7 14h6"/></svg></span>
-        <h3>Live station board</h3>
-        <p>Arrivals and departures with platform numbers, and which trains are on time and which are running late.</p>
-      </article>
-      <article class="feature">
-        <span class="feature-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="13" rx="3"/><path d="M4 11h16M8 17l-2 3M16 17l2 3"/></svg></span>
-        <h3>Coach position</h3>
-        <p>See where your coach stops along the platform before the train pulls in.</p>
-      </article>
-      <article class="feature">
-        <span class="feature-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 5h14v10H9l-4 4z"/><path d="M9 9h6M9 12h3"/></svg></span>
-        <h3>Your ticket from its SMS</h3>
-        <p>Paste your ticket SMS and RailRuns builds your trip: train, coach, berth and platform. No forms to fill in.</p>
-      </article>
-      <article class="feature">
-        <span class="feature-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="13" r="7"/><path d="M12 9.5V13l2.5 2M5 4 3 6M19 4l2 2"/></svg></span>
-        <h3>Wake-up alarm</h3>
-        <p>"Wake me 20 minutes before my station." The alarm moves with the train's latest delay.</p>
-      </article>
-    </div>
-    <p class="note">On iPhone you also get <strong>connected trains</strong> (plan a journey with a change, with the time to change worked out) and <strong>seat maps</strong> for Sleeper, AC 3 Tier, AC 2 Tier and Chair Car. They are coming to Android later.</p>
   </div>
 </section>
 
-<section class="section section-tint" aria-labelledby="how-title">
-  <div class="wrap">
-    <div class="section-head">
-      <p class="eyebrow">How it works</p>
-      <h2 id="how-title">From booking SMS to the right platform</h2>
-    </div>
-    <ol class="steps">
-      <li>
-        <span class="step-num" aria-hidden="true">1</span>
-        <h3>Find your train</h3>
-        <p>Search by train name or number, pick two stations, or paste your ticket SMS.</p>
-      </li>
-      <li>
-        <span class="step-num" aria-hidden="true">2</span>
-        <h3>Follow it live</h3>
-        <p>See where it is, how late it is, and when it reaches your station.</p>
-      </li>
-      <li>
-        <span class="step-num" aria-hidden="true">3</span>
-        <h3>Board and relax</h3>
-        <p>Know where your coach stops, and set an alarm for before your station.</p>
-      </li>
-    </ol>
-  </div>
-</section>
-
-<section class="section" aria-labelledby="screens-title">
-  <div class="wrap section-head">
-    <p class="eyebrow">Take a look</p>
-    <h2 id="screens-title">Made for a quick glance on the platform</h2>
-  </div>
-  <div class="screens" tabindex="0" role="region" aria-label="App screenshots. Scroll sideways for more.">
-    <figure><div class="phone"><img src="{{ '/assets/screens/01-home.jpg' | relative_url }}" alt="Home screen with shortcuts to find trains, running status, station board and PNR" loading="lazy" decoding="async" width="660" height="1434"></div><figcaption>Every train, in your pocket</figcaption></figure>
-    <figure><div class="phone"><img src="{{ '/assets/screens/02-live.jpg' | relative_url }}" alt="Live running status for a train, with its delay and distance to go" loading="lazy" decoding="async" width="660" height="1434"></div><figcaption>Live, to the minute</figcaption></figure>
-    <figure><div class="phone"><img src="{{ '/assets/screens/03-search.jpg' | relative_url }}" alt="Searching for a train by name or number" loading="lazy" decoding="async" width="660" height="1434"></div><figcaption>Find any train by name or number</figcaption></figure>
-    <figure><div class="phone"><img src="{{ '/assets/screens/04-coach.jpg' | relative_url }}" alt="Coach position along the platform and a seat map" loading="lazy" decoding="async" width="660" height="1434"></div><figcaption>Know your coach and your berth</figcaption></figure>
-    <figure><div class="phone"><img src="{{ '/assets/screens/05-board.jpg' | relative_url }}" alt="Station board with arrivals, departures and platform numbers" loading="lazy" decoding="async" width="660" height="1434"></div><figcaption>Live station board with platforms</figcaption></figure>
-  </div>
-  <p class="wrap screens-hint" aria-hidden="true">Swipe to see more →</p>
-</section>
-
-<section id="privacy" class="section section-tint" aria-labelledby="privacy-title">
-  <div class="wrap privacy">
-    <div>
-      <p class="eyebrow">Private by design</p>
-      <h2 id="privacy-title">Your trips are your business</h2>
-      <p class="lede-sm">RailRuns works without an account, and what you save is stored on your phone.</p>
-      <a class="text-link" href="{{ '/privacy.html' | relative_url }}">Read the privacy policy <span aria-hidden="true">→</span></a>
-    </div>
-    <ul class="checks">
-      <li><strong>No account, no sign-in.</strong> Open the app and start.</li>
-      <li><strong>Your tickets are stored on your phone.</strong> Saved tickets, trips, searches and alarms are kept only there. Delete the app and they are gone.</li>
-      <li><strong>No ads and no tracking.</strong> No advertising or analytics tools, and nothing we receive is linked to you.</li>
+<section id="privacy" class="promise" aria-labelledby="privacy-title">
+  <div class="wrap promise-inner">
+    <h2 id="privacy-title">Our promise</h2>
+    <ol class="promise-list">
+      <li><strong>No sign-in.</strong> Open the app and start. There's no account to make.</li>
+      <li><strong>No ads, no tracking.</strong> No advertising or analytics tools, and nothing we receive is linked to you.</li>
+      <li><strong>Your tickets stay on your phone.</strong> Saved tickets, trips, searches and alarms are kept only there.</li>
       <li><strong>No location access.</strong> RailRuns never asks where you are.</li>
-    </ul>
+    </ol>
+    <a class="promise-link" href="{{ '/privacy.html' | relative_url }}">Read the privacy policy</a>
   </div>
 </section>
 
 <section id="faq" class="section" aria-labelledby="faq-title">
   <div class="wrap faq-wrap">
-    <div class="section-head">
-      <p class="eyebrow">Questions</p>
-      <h2 id="faq-title">Good to know</h2>
+    <div>
+      <h2 id="faq-title" class="section-title">Frequently asked questions</h2>
       <p class="more">More answers on the <a href="{{ '/support.html' | relative_url }}">support page</a>.</p>
     </div>
     <div class="faq">
       {% for item in site.data.faq %}
-      <details{% if forloop.first %} open{% endif %}>
-        <summary>{{ item.q }}</summary>
+      <details id="faq-{{ item.id }}"{% if forloop.first %} open{% endif %}>
+        <summary><h3>{{ item.q }}</h3></summary>
         <p>{{ item.a }}</p>
       </details>
       {% endfor %}
@@ -147,11 +139,29 @@ description: RailRuns shows live train running status, platforms, coach position
   </div>
 </section>
 
-<section id="download" class="cta" aria-labelledby="download-title">
-  <div class="wrap cta-inner">
-    <img src="{{ '/assets/icon-512.png' | relative_url }}" alt="RailRuns app icon" width="96" height="96" loading="lazy">
-    <h2 id="download-title">Travel made easy.</h2>
-    <p>{% if site.app_store_url == "" and site.play_store_url == "" %}RailRuns is coming soon to iPhone and Android.{% else %}Get RailRuns on your phone.{% endif %} Live train status, platforms and your tickets, in one clean app.</p>
-    {% include store-buttons.html %}
-  </div>
-</section>
+{% include cta.html %}
+
+<script>
+  /* Each moment animates in once when it scrolls into view. */
+  (function () {
+    var els = document.querySelectorAll('.moment, .extra');
+    if (!('IntersectionObserver' in window) || matchMedia('(prefers-reduced-motion: reduce)').matches) {
+      els.forEach(function (el) { el.classList.add('is-in'); });
+      return;
+    }
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (e) {
+        if (e.isIntersecting) { e.target.classList.add('is-in'); io.unobserve(e.target); }
+      });
+    }, { threshold: 0.35 });
+    els.forEach(function (el) { io.observe(el); });
+  })();
+</script>
+
+<script>
+  /* A link to one question (#faq-alarm) opens it. */
+  (function () {
+    var d = location.hash && document.getElementById(location.hash.slice(1));
+    if (d && d.tagName === 'DETAILS') d.open = true;
+  })();
+</script>

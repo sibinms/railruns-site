@@ -1,0 +1,9 @@
+{% comment %} The dark download band at the end of the home page and the feature pages. {% endcomment %}
+<section id="download" class="cta" aria-labelledby="download-title">
+  <div class="wrap cta-inner">
+    <img src="{{ '/assets/icon-512.png' | relative_url }}" alt="RailRuns app icon" width="80" height="80" loading="lazy">
+    <h2 id="download-title">Travel made easy.</h2>
+    <p>{% if site.app_store_url == "" and site.play_store_url == "" %}RailRuns is coming soon to iPhone and Android.{% else %}On the App Store for iPhone now. Android is coming soon.{% endif %}</p>
+    {% include store-buttons.html %}
+  </div>
+</section>

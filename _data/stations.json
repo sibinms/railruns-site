@@ -1,0 +1,3440 @@
+[
+{
+"code": "ADB",
+"name": "Adilabad",
+"url": "/stations/adb.html",
+"letter": "A"
+},
+{
+"code": "AGTL",
+"name": "Agartala",
+"url": "/stations/agtl.html",
+"letter": "A"
+},
+{
+"code": "AGC",
+"name": "Agra Cantonment",
+"url": "/stations/agc.html",
+"letter": "A"
+},
+{
+"code": "ADI",
+"name": "Ahmedabad Junction",
+"url": "/stations/adi.html",
+"letter": "A"
+},
+{
+"code": "AII",
+"name": "Ajmer Junction",
+"url": "/stations/aii.html",
+"letter": "A"
+},
+{
+"code": "AKRD",
+"name": "Akurdi",
+"url": "/stations/akrd.html",
+"letter": "A"
+},
+{
+"code": "ALLP",
+"name": "Alappuzha",
+"url": "/stations/allp.html",
+"letter": "A"
+},
+{
+"code": "ALER",
+"name": "Aler",
+"url": "/stations/aler.html",
+"letter": "A"
+},
+{
+"code": "ALJN",
+"name": "Aligarh Junction",
+"url": "/stations/aljn.html",
+"letter": "A"
+},
+{
+"code": "AWY",
+"name": "Aluva",
+"url": "/stations/awy.html",
+"letter": "A"
+},
+{
+"code": "AMLR",
+"name": "Amalanagar",
+"url": "/stations/amlr.html",
+"letter": "A"
+},
+{
+"code": "AADR",
+"name": "Amb Andaura",
+"url": "/stations/aadr.html",
+"letter": "A"
+},
+{
+"code": "UMB",
+"name": "Ambala Cantonment Junction",
+"url": "/stations/umb.html",
+"letter": "A"
+},
+{
+"code": "ABH",
+"name": "Ambarnath",
+"url": "/stations/abh.html",
+"letter": "A"
+},
+{
+"code": "ABU",
+"name": "Ambattur",
+"url": "/stations/abu.html",
+"letter": "A"
+},
+{
+"code": "AB",
+"name": "Ambur",
+"url": "/stations/ab.html",
+"letter": "A"
+},
+{
+"code": "AMI",
+"name": "Amravati",
+"url": "/stations/ami.html",
+"letter": "A"
+},
+{
+"code": "ASR",
+"name": "Amritsar Junction",
+"url": "/stations/asr.html",
+"letter": "A"
+},
+{
+"code": "AKP",
+"name": "Anakapalle",
+"url": "/stations/akp.html",
+"letter": "A"
+},
+{
+"code": "ANND",
+"name": "Anand Junction",
+"url": "/stations/annd.html",
+"letter": "A"
+},
+{
+"code": "ANVR",
+"name": "Anand Vihar",
+"url": "/stations/anvr.html",
+"letter": "A"
+},
+{
+"code": "ANVT",
+"name": "Anand Vihar Terminal",
+"url": "/stations/anvt.html",
+"letter": "A"
+},
+{
+"code": "ADH",
+"name": "Andheri",
+"url": "/stations/adh.html",
+"letter": "A"
+},
+{
+"code": "AAM",
+"name": "Angadipuram",
+"url": "/stations/aam.html",
+"letter": "A"
+},
+{
+"code": "AFK",
+"name": "Angamali (Kaladi)",
+"url": "/stations/afk.html",
+"letter": "A"
+},
+{
+"code": "AKV",
+"name": "Ankleshwar Junction",
+"url": "/stations/akv.html",
+"letter": "A"
+},
+{
+"code": "APR",
+"name": "Anuppur Junction",
+"url": "/stations/apr.html",
+"letter": "A"
+},
+{
+"code": "ASK",
+"name": "Arsikere Junction",
+"url": "/stations/ask.html",
+"letter": "A"
+},
+{
+"code": "ATC",
+"name": "Arts College",
+"url": "/stations/atc.html",
+"letter": "A"
+},
+{
+"code": "AVS",
+"name": "Auvaneeswaram",
+"url": "/stations/avs.html",
+"letter": "A"
+},
+{
+"code": "AVD",
+"name": "Avadi",
+"url": "/stations/avd.html",
+"letter": "A"
+},
+{
+"code": "BUD",
+"name": "Badlapur",
+"url": "/stations/bud.html",
+"letter": "B"
+},
+{
+"code": "BHD",
+"name": "Badli",
+"url": "/stations/bhd.html",
+"letter": "B"
+},
+{
+"code": "BGK",
+"name": "Bagalkot",
+"url": "/stations/bgk.html",
+"letter": "B"
+},
+{
+"code": "BSGD",
+"name": "Bais Godam",
+"url": "/stations/bsgd.html",
+"letter": "B"
+},
+{
+"code": "BLS",
+"name": "Balasore",
+"url": "/stations/bls.html",
+"letter": "B"
+},
+{
+"code": "BALU",
+"name": "Balugaon",
+"url": "/stations/balu.html",
+"letter": "B"
+},
+{
+"code": "BPF",
+"name": "Banapura",
+"url": "/stations/bpf.html",
+"letter": "B"
+},
+{
+"code": "BSBS",
+"name": "Banaras (Manduadih)",
+"url": "/stations/bsbs.html",
+"letter": "B"
+},
+{
+"code": "BAND",
+"name": "Banaswadi",
+"url": "/stations/band.html",
+"letter": "B"
+},
+{
+"code": "BNDA",
+"name": "Banda",
+"url": "/stations/bnda.html",
+"letter": "B"
+},
+{
+"code": "BA",
+"name": "Bandra",
+"url": "/stations/ba.html",
+"letter": "B"
+},
+{
+"code": "BNC",
+"name": "Bangalore Cantonment",
+"url": "/stations/bnc.html",
+"letter": "B"
+},
+{
+"code": "BWT",
+"name": "Bangarpet Junction",
+"url": "/stations/bwt.html",
+"letter": "B"
+},
+{
+"code": "BPP",
+"name": "Bapatla",
+"url": "/stations/bpp.html",
+"letter": "B"
+},
+{
+"code": "BAZ",
+"name": "Baran",
+"url": "/stations/baz.html",
+"letter": "B"
+},
+{
+"code": "BRZ",
+"name": "Bareta",
+"url": "/stations/brz.html",
+"letter": "B"
+},
+{
+"code": "BNN",
+"name": "Barnala",
+"url": "/stations/bnn.html",
+"letter": "B"
+},
+{
+"code": "BTI",
+"name": "Bathinda Junction",
+"url": "/stations/bti.html",
+"letter": "B"
+},
+{
+"code": "BXN",
+"name": "Bayana Junction",
+"url": "/stations/bxn.html",
+"letter": "B"
+},
+{
+"code": "BPZ",
+"name": "Bazpur",
+"url": "/stations/bpz.html",
+"letter": "B"
+},
+{
+"code": "BGS",
+"name": "Begu Sarai",
+"url": "/stations/bgs.html",
+"letter": "B"
+},
+{
+"code": "BMT",
+"name": "Begumpet",
+"url": "/stations/bmt.html",
+"letter": "B"
+},
+{
+"code": "BFR",
+"name": "Bekal Fort",
+"url": "/stations/bfr.html",
+"letter": "B"
+},
+{
+"code": "BGM",
+"name": "Belagavi",
+"url": "/stations/bgm.html",
+"letter": "B"
+},
+{
+"code": "BAP",
+"name": "Belapur",
+"url": "/stations/bap.html",
+"letter": "B"
+},
+{
+"code": "BNCE",
+"name": "Bengaluru East",
+"url": "/stations/bnce.html",
+"letter": "B"
+},
+{
+"code": "BDCR",
+"name": "Bhadrachalam Road",
+"url": "/stations/bdcr.html",
+"letter": "B"
+},
+{
+"code": "BDVT",
+"name": "Bhadravati",
+"url": "/stations/bdvt.html",
+"letter": "B"
+},
+{
+"code": "BGP",
+"name": "Bhagalpur Junction",
+"url": "/stations/bgp.html",
+"letter": "B"
+},
+{
+"code": "BHLK",
+"name": "Bhalki",
+"url": "/stations/bhlk.html",
+"letter": "B"
+},
+{
+"code": "BND",
+"name": "Bhandup",
+"url": "/stations/bnd.html",
+"letter": "B"
+},
+{
+"code": "BTNR",
+"name": "Bharath Nagar",
+"url": "/stations/btnr.html",
+"letter": "B"
+},
+{
+"code": "BTE",
+"name": "Bharatpur Junction",
+"url": "/stations/bte.html",
+"letter": "B"
+},
+{
+"code": "BH",
+"name": "Bharuch Junction",
+"url": "/stations/bh.html",
+"letter": "B"
+},
+{
+"code": "BHTA",
+"name": "Bhatiya",
+"url": "/stations/bhta.html",
+"letter": "B"
+},
+{
+"code": "BYR",
+"name": "Bhayandar",
+"url": "/stations/byr.html",
+"letter": "B"
+},
+{
+"code": "BPHB",
+"name": "Bhilai Power House",
+"url": "/stations/bphb.html",
+"letter": "B"
+},
+{
+"code": "BHL",
+"name": "Bhilwara",
+"url": "/stations/bhl.html",
+"letter": "B"
+},
+{
+"code": "BVRT",
+"name": "Bhimavaram Town",
+"url": "/stations/bvrt.html",
+"letter": "B"
+},
+{
+"code": "BPL",
+"name": "Bhopal Junction",
+"url": "/stations/bpl.html",
+"letter": "B"
+},
+{
+"code": "BBS",
+"name": "Bhubaneswar",
+"url": "/stations/bbs.html",
+"letter": "B"
+},
+{
+"code": "BSL",
+"name": "Bhusaval Junction",
+"url": "/stations/bsl.html",
+"letter": "B"
+},
+{
+"code": "BTSR",
+"name": "Bhuteshwar",
+"url": "/stations/btsr.html",
+"letter": "B"
+},
+{
+"code": "BID",
+"name": "Bidadi",
+"url": "/stations/bid.html",
+"letter": "B"
+},
+{
+"code": "BIDR",
+"name": "Bidar",
+"url": "/stations/bidr.html",
+"letter": "B"
+},
+{
+"code": "BJF",
+"name": "Bijni",
+"url": "/stations/bjf.html",
+"letter": "B"
+},
+{
+"code": "BJO",
+"name": "Bijnor",
+"url": "/stations/bjo.html",
+"letter": "B"
+},
+{
+"code": "BKN",
+"name": "Bikaner Junction",
+"url": "/stations/bkn.html",
+"letter": "B"
+},
+{
+"code": "BSP",
+"name": "Bilaspur Junction",
+"url": "/stations/bsp.html",
+"letter": "B"
+},
+{
+"code": "BOR",
+"name": "Boisar",
+"url": "/stations/bor.html",
+"letter": "B"
+},
+{
+"code": "BKSC",
+"name": "Bokaro Steel City",
+"url": "/stations/bksc.html",
+"letter": "B"
+},
+{
+"code": "BVI",
+"name": "Borivali",
+"url": "/stations/bvi.html",
+"letter": "B"
+},
+{
+"code": "BUDI",
+"name": "Bundi",
+"url": "/stations/budi.html",
+"letter": "B"
+},
+{
+"code": "BY",
+"name": "Byculla",
+"url": "/stations/by.html",
+"letter": "B"
+},
+{
+"code": "TCR",
+"name": "Canara Bank",
+"url": "/stations/tcr.html",
+"letter": "C"
+},
+{
+"code": "CSM",
+"name": "Cansaulim",
+"url": "/stations/csm.html",
+"letter": "C"
+},
+{
+"code": "BEPR",
+"name": "CBD Belapur",
+"url": "/stations/bepr.html",
+"letter": "C"
+},
+{
+"code": "CKI",
+"name": "Chalakudi",
+"url": "/stations/cki.html",
+"letter": "C"
+},
+{
+"code": "CMJ",
+"name": "Chamarajapuram",
+"url": "/stations/cmj.html",
+"letter": "C"
+},
+{
+"code": "CDNR",
+"name": "Chandanagar",
+"url": "/stations/cdnr.html",
+"letter": "C"
+},
+{
+"code": "CDG",
+"name": "Chandigarh",
+"url": "/stations/cdg.html",
+"letter": "C"
+},
+{
+"code": "CD",
+"name": "Chandrapur",
+"url": "/stations/cd.html",
+"letter": "C"
+},
+{
+"code": "CSDR",
+"name": "Channasandra",
+"url": "/stations/csdr.html",
+"letter": "C"
+},
+{
+"code": "CHZ",
+"name": "Charlapalli",
+"url": "/stations/chz.html",
+"letter": "C"
+},
+{
+"code": "CYR",
+"name": "Charni Road",
+"url": "/stations/cyr.html",
+"letter": "C"
+},
+{
+"code": "CAP",
+"name": "Chatrapur",
+"url": "/stations/cap.html",
+"letter": "C"
+},
+{
+"code": "CAPC",
+"name": "Chatrapur Court",
+"url": "/stations/capc.html",
+"letter": "C"
+},
+{
+"code": "CMBR",
+"name": "Chembur",
+"url": "/stations/cmbr.html",
+"letter": "C"
+},
+{
+"code": "CGL",
+"name": "Chengalpatttu Junction",
+"url": "/stations/cgl.html",
+"letter": "C"
+},
+{
+"code": "CNGR",
+"name": "Chengannur",
+"url": "/stations/cngr.html",
+"letter": "C"
+},
+{
+"code": "MAS",
+"name": "Chennai Central",
+"url": "/stations/mas.html",
+"letter": "C"
+},
+{
+"code": "MS",
+"name": "Chennai Egmore",
+"url": "/stations/ms.html",
+"letter": "C"
+},
+{
+"code": "MSF",
+"name": "Chennai Fort",
+"url": "/stations/msf.html",
+"letter": "C"
+},
+{
+"code": "MPK",
+"name": "Chennai Park",
+"url": "/stations/mpk.html",
+"letter": "C"
+},
+{
+"code": "MPKT",
+"name": "Chennai Park Town",
+"url": "/stations/mpkt.html",
+"letter": "C"
+},
+{
+"code": "SRTL",
+"name": "Cherthala",
+"url": "/stations/srtl.html",
+"letter": "C"
+},
+{
+"code": "CHV",
+"name": "Cheruvattur",
+"url": "/stations/chv.html",
+"letter": "C"
+},
+{
+"code": "MSC",
+"name": "Chetpet",
+"url": "/stations/msc.html",
+"letter": "C"
+},
+{
+"code": "CI",
+"name": "Chhapra Kacheri",
+"url": "/stations/ci.html",
+"letter": "C"
+},
+{
+"code": "CPSN",
+"name": "Chhatrapati Sambhajinagar",
+"url": "/stations/cpsn.html",
+"letter": "C"
+},
+{
+"code": "MCPT",
+"name": "Chintadaripet",
+"url": "/stations/mcpt.html",
+"letter": "C"
+},
+{
+"code": "CPP",
+"name": "Chipurupalle",
+"url": "/stations/cpp.html",
+"letter": "C"
+},
+{
+"code": "CLX",
+"name": "Chirala",
+"url": "/stations/clx.html",
+"letter": "C"
+},
+{
+"code": "CRY",
+"name": "Chirayinkeezh",
+"url": "/stations/cry.html",
+"letter": "C"
+},
+{
+"code": "COR",
+"name": "Chittaurgarh Junction",
+"url": "/stations/cor.html",
+"letter": "C"
+},
+{
+"code": "CMP",
+"name": "Chromepet",
+"url": "/stations/cmp.html",
+"letter": "C"
+},
+{
+"code": "CHF",
+"name": "Chuna Bhatti",
+"url": "/stations/chf.html",
+"letter": "C"
+},
+{
+"code": "CCG",
+"name": "Churchgate",
+"url": "/stations/ccg.html",
+"letter": "C"
+},
+{
+"code": "CUR",
+"name": "Churu Junction",
+"url": "/stations/cur.html",
+"letter": "C"
+},
+{
+"code": "CHTS",
+"name": "Cochin Harbour Terminus",
+"url": "/stations/chts.html",
+"letter": "C"
+},
+{
+"code": "CBF",
+"name": "Coimbatore North",
+"url": "/stations/cbf.html",
+"letter": "C"
+},
+{
+"code": "ONR",
+"name": "Coonoor",
+"url": "/stations/onr.html",
+"letter": "C"
+},
+{
+"code": "CTGN",
+"name": "Cotton Green",
+"url": "/stations/ctgn.html",
+"letter": "C"
+},
+{
+"code": "CUPJ",
+"name": "Cuddalore Port Junction",
+"url": "/stations/cupj.html",
+"letter": "C"
+},
+{
+"code": "CRD",
+"name": "Currey Road",
+"url": "/stations/crd.html",
+"letter": "C"
+},
+{
+"code": "DDR",
+"name": "Dadar",
+"url": "/stations/ddr.html",
+"letter": "D"
+},
+{
+"code": "DR",
+"name": "Dadar",
+"url": "/stations/dr.html",
+"letter": "D"
+},
+{
+"code": "DTO",
+"name": "Daltonganj",
+"url": "/stations/dto.html",
+"letter": "D"
+},
+{
+"code": "DMO",
+"name": "Damoh",
+"url": "/stations/dmo.html",
+"letter": "D"
+},
+{
+"code": "DNR",
+"name": "Danapur",
+"url": "/stations/dnr.html",
+"letter": "D"
+},
+{
+"code": "DBG",
+"name": "Darbhanga Junction",
+"url": "/stations/dbg.html",
+"letter": "D"
+},
+{
+"code": "DD",
+"name": "Daund Junction",
+"url": "/stations/dd.html",
+"letter": "D"
+},
+{
+"code": "DO",
+"name": "Dausa",
+"url": "/stations/do.html",
+"letter": "D"
+},
+{
+"code": "DVG",
+"name": "Davanagere",
+"url": "/stations/dvg.html",
+"letter": "D"
+},
+{
+"code": "DRB",
+"name": "Debari",
+"url": "/stations/drb.html",
+"letter": "D"
+},
+{
+"code": "DDU",
+"name": "Deen Dayal Upadhyaya Junction",
+"url": "/stations/ddu.html",
+"letter": "D"
+},
+{
+"code": "DDN",
+"name": "Dehradun",
+"url": "/stations/ddn.html",
+"letter": "D"
+},
+{
+"code": "DOS",
+"name": "Dehri on Sone",
+"url": "/stations/dos.html",
+"letter": "D"
+},
+{
+"code": "DLI",
+"name": "Delhi Junction",
+"url": "/stations/dli.html",
+"letter": "D"
+},
+{
+"code": "DEE",
+"name": "Delhi Sarai Rohilla",
+"url": "/stations/dee.html",
+"letter": "D"
+},
+{
+"code": "DSA",
+"name": "Delhi Shahdara Junction",
+"url": "/stations/dsa.html",
+"letter": "D"
+},
+{
+"code": "DHN",
+"name": "Dhanbad Junction",
+"url": "/stations/dhn.html",
+"letter": "D"
+},
+{
+"code": "DHW",
+"name": "Dhariwal",
+"url": "/stations/dhw.html",
+"letter": "D"
+},
+{
+"code": "DOL",
+"name": "Dholi",
+"url": "/stations/dol.html",
+"letter": "D"
+},
+{
+"code": "DBRT",
+"name": "Dibrugarh Town",
+"url": "/stations/dbrt.html",
+"letter": "D"
+},
+{
+"code": "DMV",
+"name": "Dimapur",
+"url": "/stations/dmv.html",
+"letter": "D"
+},
+{
+"code": "DG",
+"name": "Dindigul Junction",
+"url": "/stations/dg.html",
+"letter": "D"
+},
+{
+"code": "DI",
+"name": "Dombivli",
+"url": "/stations/di.html",
+"letter": "D"
+},
+{
+"code": "DKJ",
+"name": "Dornakal Junction",
+"url": "/stations/dkj.html",
+"letter": "D"
+},
+{
+"code": "DIG",
+"name": "Duggirala",
+"url": "/stations/dig.html",
+"letter": "D"
+},
+{
+"code": "DVD",
+"name": "Duvvada",
+"url": "/stations/dvd.html",
+"letter": "D"
+},
+{
+"code": "DWK",
+"name": "Dwarka",
+"url": "/stations/dwk.html",
+"letter": "D"
+},
+{
+"code": "EDV",
+"name": "Edavai",
+"url": "/stations/edv.html",
+"letter": "E"
+},
+{
+"code": "EVA",
+"name": "Edavai",
+"url": "/stations/eva.html",
+"letter": "E"
+},
+{
+"code": "EKMA",
+"name": "Ekma",
+"url": "/stations/ekma.html",
+"letter": "E"
+},
+{
+"code": "IRP",
+"name": "Eravipuram",
+"url": "/stations/irp.html",
+"letter": "E"
+},
+{
+"code": "ERS",
+"name": "Ernakulam Junction",
+"url": "/stations/ers.html",
+"letter": "E"
+},
+{
+"code": "ERN",
+"name": "Ernakulam Town",
+"url": "/stations/ern.html",
+"letter": "E"
+},
+{
+"code": "ED",
+"name": "Erode Junction",
+"url": "/stations/ed.html",
+"letter": "E"
+},
+{
+"code": "FNB",
+"name": "Fateh Nagar",
+"url": "/stations/fnb.html",
+"letter": "F"
+},
+{
+"code": "FGR",
+"name": "Fatehgarh",
+"url": "/stations/fgr.html",
+"letter": "F"
+},
+{
+"code": "FKA",
+"name": "Fazilka Junction",
+"url": "/stations/fka.html",
+"letter": "F"
+},
+{
+"code": "FK",
+"name": "Ferok",
+"url": "/stations/fk.html",
+"letter": "F"
+},
+{
+"code": "GGC",
+"name": "Gangapur City",
+"url": "/stations/ggc.html",
+"letter": "G"
+},
+{
+"code": "GAYA",
+"name": "Gaya Junction",
+"url": "/stations/gaya.html",
+"letter": "G"
+},
+{
+"code": "GTJT",
+"name": "Getor Jagatpura",
+"url": "/stations/gtjt.html",
+"letter": "G"
+},
+{
+"code": "GNP",
+"name": "Ghanpur",
+"url": "/stations/gnp.html",
+"letter": "G"
+},
+{
+"code": "GC",
+"name": "Ghatkopar",
+"url": "/stations/gc.html",
+"letter": "G"
+},
+{
+"code": "GZB",
+"name": "Ghaziabad Junction",
+"url": "/stations/gzb.html",
+"letter": "G"
+},
+{
+"code": "GID",
+"name": "Giddalur",
+"url": "/stations/gid.html",
+"letter": "G"
+},
+{
+"code": "GVN",
+"name": "Godavari",
+"url": "/stations/gvn.html",
+"letter": "G"
+},
+{
+"code": "G",
+"name": "Gondia Junction",
+"url": "/stations/g.html",
+"letter": "G"
+},
+{
+"code": "GKP",
+"name": "Gorakhpur Junction",
+"url": "/stations/gkp.html",
+"letter": "G"
+},
+{
+"code": "GMN",
+"name": "Goregaon",
+"url": "/stations/gmn.html",
+"letter": "G"
+},
+{
+"code": "GV",
+"name": "Govandi",
+"url": "/stations/gv.html",
+"letter": "G"
+},
+{
+"code": "GTR",
+"name": "Grant Road",
+"url": "/stations/gtr.html",
+"letter": "G"
+},
+{
+"code": "GDY",
+"name": "Guindy",
+"url": "/stations/gdy.html",
+"letter": "G"
+},
+{
+"code": "GZH",
+"name": "Gulzarbagh",
+"url": "/stations/gzh.html",
+"letter": "G"
+},
+{
+"code": "GTL",
+"name": "Guntakal Junction",
+"url": "/stations/gtl.html",
+"letter": "G"
+},
+{
+"code": "GNT",
+"name": "Guntur Junction",
+"url": "/stations/gnt.html",
+"letter": "G"
+},
+{
+"code": "GUV",
+"name": "Guruvayur",
+"url": "/stations/guv.html",
+"letter": "G"
+},
+{
+"code": "GHY",
+"name": "Guwahati",
+"url": "/stations/ghy.html",
+"letter": "G"
+},
+{
+"code": "GWL",
+"name": "Gwalior Junction",
+"url": "/stations/gwl.html",
+"letter": "G"
+},
+{
+"code": "HJP",
+"name": "Hajipur Junction",
+"url": "/stations/hjp.html",
+"letter": "H"
+},
+{
+"code": "HDW",
+"name": "Haldwani",
+"url": "/stations/hdw.html",
+"letter": "H"
+},
+{
+"code": "HMH",
+"name": "Hanumangarh Junction",
+"url": "/stations/hmh.html",
+"letter": "H"
+},
+{
+"code": "HPU",
+"name": "Hapur Junction",
+"url": "/stations/hpu.html",
+"letter": "H"
+},
+{
+"code": "HW",
+"name": "Haridwar",
+"url": "/stations/hw.html",
+"letter": "H"
+},
+{
+"code": "HAS",
+"name": "Hassan Junction",
+"url": "/stations/has.html",
+"letter": "H"
+},
+{
+"code": "NZM",
+"name": "Hazrat Nizamuddin Junction",
+"url": "/stations/nzm.html",
+"letter": "H"
+},
+{
+"code": "HLE",
+"name": "Heelalige",
+"url": "/stations/hle.html",
+"letter": "H"
+},
+{
+"code": "HMT",
+"name": "Himmatnagar Junction",
+"url": "/stations/hmt.html",
+"letter": "H"
+},
+{
+"code": "HUP",
+"name": "Hindupur",
+"url": "/stations/hup.html",
+"letter": "H"
+},
+{
+"code": "HSR",
+"name": "Hisar Junction",
+"url": "/stations/hsr.html",
+"letter": "H"
+},
+{
+"code": "HTCY",
+"name": "HITEC City",
+"url": "/stations/htcy.html",
+"letter": "H"
+},
+{
+"code": "HLN",
+"name": "Hole Narsipur",
+"url": "/stations/hln.html",
+"letter": "H"
+},
+{
+"code": "HPT",
+"name": "Hosapete Junction",
+"url": "/stations/hpt.html",
+"letter": "H"
+},
+{
+"code": "HSRA",
+"name": "Hosur",
+"url": "/stations/hsra.html",
+"letter": "H"
+},
+{
+"code": "UBL",
+"name": "Hubballi",
+"url": "/stations/ubl.html",
+"letter": "H"
+},
+{
+"code": "HYB",
+"name": "Hyderabad Deccan Nampally",
+"url": "/stations/hyb.html",
+"letter": "H"
+},
+{
+"code": "INDR",
+"name": "Indira Nagar",
+"url": "/stations/indr.html",
+"letter": "I"
+},
+{
+"code": "INDB",
+"name": "Indore Junction",
+"url": "/stations/indb.html",
+"letter": "I"
+},
+{
+"code": "IJK",
+"name": "Irinjalakuda",
+"url": "/stations/ijk.html",
+"letter": "I"
+},
+{
+"code": "JP",
+"name": "Jaipur Junction",
+"url": "/stations/jp.html",
+"letter": "J"
+},
+{
+"code": "JL",
+"name": "Jalgaon Junction",
+"url": "/stations/jl.html",
+"letter": "J"
+},
+{
+"code": "JMP",
+"name": "Jamalpur",
+"url": "/stations/jmp.html",
+"letter": "J"
+},
+{
+"code": "JET",
+"name": "James Street",
+"url": "/stations/jet.html",
+"letter": "J"
+},
+{
+"code": "JMKT",
+"name": "Jammikunta",
+"url": "/stations/jmkt.html",
+"letter": "J"
+},
+{
+"code": "JAT",
+"name": "Jammu Tawi",
+"url": "/stations/jat.html",
+"letter": "J"
+},
+{
+"code": "JAM",
+"name": "Jamnagar",
+"url": "/stations/jam.html",
+"letter": "J"
+},
+{
+"code": "JHD",
+"name": "Jehanabad",
+"url": "/stations/jhd.html",
+"letter": "J"
+},
+{
+"code": "JSGR",
+"name": "Jharsuguda Road",
+"url": "/stations/jsgr.html",
+"letter": "J"
+},
+{
+"code": "JI",
+"name": "Jhusi",
+"url": "/stations/ji.html",
+"letter": "J"
+},
+{
+"code": "JCY",
+"name": "Jind City",
+"url": "/stations/jcy.html",
+"letter": "J"
+},
+{
+"code": "GNB",
+"name": "Jnanabharati",
+"url": "/stations/gnb.html",
+"letter": "J"
+},
+{
+"code": "JU",
+"name": "Jodhpur",
+"url": "/stations/ju.html",
+"letter": "J"
+},
+{
+"code": "JUCT",
+"name": "Jodhpur Cantt.",
+"url": "/stations/juct.html",
+"letter": "J"
+},
+{
+"code": "JOS",
+"name": "Jogeshwari (Western Line)",
+"url": "/stations/jos.html",
+"letter": "J"
+},
+{
+"code": "JDNX",
+"name": "Joginder Nagar",
+"url": "/stations/jdnx.html",
+"letter": "J"
+},
+{
+"code": "JTO",
+"name": "Jutogh",
+"url": "/stations/jto.html",
+"letter": "J"
+},
+{
+"code": "KBPR",
+"name": "Kabaka Puttur",
+"url": "/stations/kbpr.html",
+"letter": "K"
+},
+{
+"code": "KCG",
+"name": "Kacheguda",
+"url": "/stations/kcg.html",
+"letter": "K"
+},
+{
+"code": "KVU",
+"name": "Kadakavur",
+"url": "/stations/kvu.html",
+"letter": "K"
+},
+{
+"code": "HX",
+"name": "Kadapa",
+"url": "/stations/hx.html",
+"letter": "K"
+},
+{
+"code": "DRU",
+"name": "Kadur Junction",
+"url": "/stations/dru.html",
+"letter": "K"
+},
+{
+"code": "CCT",
+"name": "Kakinada Town Junction",
+"url": "/stations/cct.html",
+"letter": "K"
+},
+{
+"code": "KLBG",
+"name": "Kalaburagi Junction",
+"url": "/stations/klbg.html",
+"letter": "K"
+},
+{
+"code": "KAP",
+"name": "Kalianpur",
+"url": "/stations/kap.html",
+"letter": "K"
+},
+{
+"code": "KUL",
+"name": "Kallayi",
+"url": "/stations/kul.html",
+"letter": "K"
+},
+{
+"code": "KYN",
+"name": "Kalyan Junction",
+"url": "/stations/kyn.html",
+"letter": "K"
+},
+{
+"code": "KMC",
+"name": "Kamareddi",
+"url": "/stations/kmc.html",
+"letter": "K"
+},
+{
+"code": "KILE",
+"name": "Kandivali",
+"url": "/stations/kile.html",
+"letter": "K"
+},
+{
+"code": "KZE",
+"name": "Kanhangad",
+"url": "/stations/kze.html",
+"letter": "K"
+},
+{
+"code": "KXP",
+"name": "Kaniyapuram",
+"url": "/stations/kxp.html",
+"letter": "K"
+},
+{
+"code": "KJKD",
+"name": "Kanjikode",
+"url": "/stations/kjkd.html",
+"letter": "K"
+},
+{
+"code": "KJRD",
+"name": "Kanjur Marg",
+"url": "/stations/kjrd.html",
+"letter": "K"
+},
+{
+"code": "KKW",
+"name": "Kankavali",
+"url": "/stations/kkw.html",
+"letter": "K"
+},
+{
+"code": "KDL",
+"name": "Kankroli",
+"url": "/stations/kdl.html",
+"letter": "K"
+},
+{
+"code": "KPQ",
+"name": "Kannapuram",
+"url": "/stations/kpq.html",
+"letter": "K"
+},
+{
+"code": "CAPE",
+"name": "Kanniyakumari",
+"url": "/stations/cape.html",
+"letter": "K"
+},
+{
+"code": "CAN",
+"name": "Kannur",
+"url": "/stations/can.html",
+"letter": "K"
+},
+{
+"code": "CNB",
+"name": "Kanpur Central",
+"url": "/stations/cnb.html",
+"letter": "K"
+},
+{
+"code": "KKDI",
+"name": "Karaikkudi Junction",
+"url": "/stations/kkdi.html",
+"letter": "K"
+},
+{
+"code": "KAY",
+"name": "Karaimadai",
+"url": "/stations/kay.html",
+"letter": "K"
+},
+{
+"code": "KJT",
+"name": "Karjat",
+"url": "/stations/kjt.html",
+"letter": "K"
+},
+{
+"code": "KRMI",
+"name": "Karmali",
+"url": "/stations/krmi.html",
+"letter": "K"
+},
+{
+"code": "KPGM",
+"name": "Karpurigram",
+"url": "/stations/kpgm.html",
+"letter": "K"
+},
+{
+"code": "KUC",
+"name": "Karukkutty",
+"url": "/stations/kuc.html",
+"letter": "K"
+},
+{
+"code": "KPY",
+"name": "Karunagapalli",
+"url": "/stations/kpy.html",
+"letter": "K"
+},
+{
+"code": "KAWR",
+"name": "Karwar",
+"url": "/stations/kawr.html",
+"letter": "K"
+},
+{
+"code": "KGQ",
+"name": "Kasaragod",
+"url": "/stations/kgq.html",
+"letter": "K"
+},
+{
+"code": "KGF",
+"name": "Kathghar",
+"url": "/stations/kgf.html",
+"letter": "K"
+},
+{
+"code": "KYJ",
+"name": "Kayamkulam Junction",
+"url": "/stations/kyj.html",
+"letter": "K"
+},
+{
+"code": "KZK",
+"name": "Kazhakuttam",
+"url": "/stations/kzk.html",
+"letter": "K"
+},
+{
+"code": "KZJ",
+"name": "Kazipet Junction",
+"url": "/stations/kzj.html",
+"letter": "K"
+},
+{
+"code": "KLV",
+"name": "Kelve Road",
+"url": "/stations/klv.html",
+"letter": "K"
+},
+{
+"code": "KGI",
+"name": "Kengeri",
+"url": "/stations/kgi.html",
+"letter": "K"
+},
+{
+"code": "KSD",
+"name": "Keshod",
+"url": "/stations/ksd.html",
+"letter": "K"
+},
+{
+"code": "KQD",
+"name": "Khairatabad",
+"url": "/stations/kqd.html",
+"letter": "K"
+},
+{
+"code": "KURJ",
+"name": "Khajuraho",
+"url": "/stations/kurj.html",
+"letter": "K"
+},
+{
+"code": "KMN",
+"name": "Khamgaon",
+"url": "/stations/kmn.html",
+"letter": "K"
+},
+{
+"code": "KMT",
+"name": "Khammam",
+"url": "/stations/kmt.html",
+"letter": "K"
+},
+{
+"code": "KHAR",
+"name": "Khar Road",
+"url": "/stations/khar.html",
+"letter": "K"
+},
+{
+"code": "KHAG",
+"name": "Kharghar",
+"url": "/stations/khag.html",
+"letter": "K"
+},
+{
+"code": "KHPI",
+"name": "Khopoli",
+"url": "/stations/khpi.html",
+"letter": "K"
+},
+{
+"code": "KKNA",
+"name": "Khunkhuna",
+"url": "/stations/kkna.html",
+"letter": "K"
+},
+{
+"code": "KYE",
+"name": "Khurai",
+"url": "/stations/kye.html",
+"letter": "K"
+},
+{
+"code": "KUR",
+"name": "Khurda Road Junction",
+"url": "/stations/kur.html",
+"letter": "K"
+},
+{
+"code": "KKBT",
+"name": "Kilambakkam",
+"url": "/stations/kkbt.html",
+"letter": "K"
+},
+{
+"code": "KLQ",
+"name": "Kilikollur",
+"url": "/stations/klq.html",
+"letter": "K"
+},
+{
+"code": "KCE",
+"name": "King's Circle",
+"url": "/stations/kce.html",
+"letter": "K"
+},
+{
+"code": "KNE",
+"name": "Kishanganj",
+"url": "/stations/kne.html",
+"letter": "K"
+},
+{
+"code": "MKK",
+"name": "Kodambakkam",
+"url": "/stations/mkk.html",
+"letter": "K"
+},
+{
+"code": "KDGH",
+"name": "Kodigehalli",
+"url": "/stations/kdgh.html",
+"letter": "K"
+},
+{
+"code": "KODR",
+"name": "Kodinar",
+"url": "/stations/kodr.html",
+"letter": "K"
+},
+{
+"code": "KMD",
+"name": "Kodumudi",
+"url": "/stations/kmd.html",
+"letter": "K"
+},
+{
+"code": "QLN",
+"name": "Kollam Junction",
+"url": "/stations/qln.html",
+"letter": "K"
+},
+{
+"code": "KOPR",
+"name": "Kopar",
+"url": "/stations/kopr.html",
+"letter": "K"
+},
+{
+"code": "KSB",
+"name": "Kosamba Junction",
+"url": "/stations/ksb.html",
+"letter": "K"
+},
+{
+"code": "KOTA",
+"name": "Kota Junction",
+"url": "/stations/kota.html",
+"letter": "K"
+},
+{
+"code": "KOLA",
+"name": "Kotla",
+"url": "/stations/kola.html",
+"letter": "K"
+},
+{
+"code": "KKZ",
+"name": "Kottarakara",
+"url": "/stations/kkz.html",
+"letter": "K"
+},
+{
+"code": "KTYM",
+"name": "Kottayam",
+"url": "/stations/ktym.html",
+"letter": "K"
+},
+{
+"code": "KQK",
+"name": "Kottikkulam",
+"url": "/stations/kqk.html",
+"letter": "K"
+},
+{
+"code": "CLT",
+"name": "Kozhikode",
+"url": "/stations/clt.html",
+"letter": "K"
+},
+{
+"code": "SBC",
+"name": "Krantivira Sangolli Rayanna (Bengaluru)",
+"url": "/stations/sbc.html",
+"letter": "K"
+},
+{
+"code": "KJM",
+"name": "Krishnarajapuram",
+"url": "/stations/kjm.html",
+"letter": "K"
+},
+{
+"code": "KTQ",
+"name": "Kudra",
+"url": "/stations/ktq.html",
+"letter": "K"
+},
+{
+"code": "KFQ",
+"name": "Kumaranalloor",
+"url": "/stations/kfq.html",
+"letter": "K"
+},
+{
+"code": "KMU",
+"name": "Kumbakonam",
+"url": "/stations/kmu.html",
+"letter": "K"
+},
+{
+"code": "KUV",
+"name": "Kundara",
+"url": "/stations/kuv.html",
+"letter": "K"
+},
+{
+"code": "KFV",
+"name": "Kundara East",
+"url": "/stations/kfv.html",
+"letter": "K"
+},
+{
+"code": "CLA",
+"name": "Kurla",
+"url": "/stations/cla.html",
+"letter": "K"
+},
+{
+"code": "KRNT",
+"name": "Kurnool City",
+"url": "/stations/krnt.html",
+"letter": "K"
+},
+{
+"code": "KTU",
+"name": "Kuttippuram",
+"url": "/stations/ktu.html",
+"letter": "K"
+},
+{
+"code": "LPNR",
+"name": "Lajpat Nagar",
+"url": "/stations/lpnr.html",
+"letter": "L"
+},
+{
+"code": "LKPL",
+"name": "Lakdi-ka-pul",
+"url": "/stations/lkpl.html",
+"letter": "L"
+},
+{
+"code": "LKU",
+"name": "Lalkuan Junction",
+"url": "/stations/lku.html",
+"letter": "L"
+},
+{
+"code": "LKA",
+"name": "Lanka",
+"url": "/stations/lka.html",
+"letter": "L"
+},
+{
+"code": "LKK",
+"name": "Layalpur Khalsa College",
+"url": "/stations/lkk.html",
+"letter": "L"
+},
+{
+"code": "LPI",
+"name": "Lingampalli",
+"url": "/stations/lpi.html",
+"letter": "L"
+},
+{
+"code": "LNL",
+"name": "Lonavala",
+"url": "/stations/lnl.html",
+"letter": "L"
+},
+{
+"code": "LONI",
+"name": "Loni",
+"url": "/stations/loni.html",
+"letter": "L"
+},
+{
+"code": "LOGH",
+"name": "Lottegollahalli",
+"url": "/stations/logh.html",
+"letter": "L"
+},
+{
+"code": "LKO",
+"name": "Lucknow Charbagh",
+"url": "/stations/lko.html",
+"letter": "L"
+},
+{
+"code": "LJN",
+"name": "Lucknow Junction",
+"url": "/stations/ljn.html",
+"letter": "L"
+},
+{
+"code": "LDH",
+"name": "Ludhiana",
+"url": "/stations/ldh.html",
+"letter": "L"
+},
+{
+"code": "MML",
+"name": "Madan Mahal",
+"url": "/stations/mml.html",
+"letter": "M"
+},
+{
+"code": "MDR",
+"name": "Madhira",
+"url": "/stations/mdr.html",
+"letter": "M"
+},
+{
+"code": "MBI",
+"name": "Madhubani",
+"url": "/stations/mbi.html",
+"letter": "M"
+},
+{
+"code": "MDP",
+"name": "Madhupur Junction",
+"url": "/stations/mdp.html",
+"letter": "M"
+},
+{
+"code": "MDUN",
+"name": "Madhura Nagar",
+"url": "/stations/mdun.html",
+"letter": "M"
+},
+{
+"code": "MDU",
+"name": "Madurai Junction",
+"url": "/stations/mdu.html",
+"letter": "M"
+},
+{
+"code": "MABD",
+"name": "Mahabubabad",
+"url": "/stations/mabd.html",
+"letter": "M"
+},
+{
+"code": "MX",
+"name": "Mahalaxmi",
+"url": "/stations/mx.html",
+"letter": "M"
+},
+{
+"code": "MSH",
+"name": "Mahesana Junction",
+"url": "/stations/msh.html",
+"letter": "M"
+},
+{
+"code": "MM",
+"name": "Mahim Junction",
+"url": "/stations/mm.html",
+"letter": "M"
+},
+{
+"code": "MDD",
+"name": "Malad",
+"url": "/stations/mdd.html",
+"letter": "M"
+},
+{
+"code": "MXT",
+"name": "Malakpet",
+"url": "/stations/mxt.html",
+"letter": "M"
+},
+{
+"code": "MLZ",
+"name": "Malarna",
+"url": "/stations/mlz.html",
+"letter": "M"
+},
+{
+"code": "MWM",
+"name": "Malleswaram",
+"url": "/stations/mwm.html",
+"letter": "M"
+},
+{
+"code": "MLO",
+"name": "Malur",
+"url": "/stations/mlo.html",
+"letter": "M"
+},
+{
+"code": "MBM",
+"name": "Mambalam",
+"url": "/stations/mbm.html",
+"letter": "M"
+},
+{
+"code": "MPA",
+"name": "Manaparai",
+"url": "/stations/mpa.html",
+"letter": "M"
+},
+{
+"code": "MNDY",
+"name": "Mandaveli",
+"url": "/stations/mndy.html",
+"letter": "M"
+},
+{
+"code": "MWC",
+"name": "Mandawli Chandra Vihar",
+"url": "/stations/mwc.html",
+"letter": "M"
+},
+{
+"code": "MYA",
+"name": "Mandya",
+"url": "/stations/mya.html",
+"letter": "M"
+},
+{
+"code": "MAQ",
+"name": "Mangaluru Central",
+"url": "/stations/maq.html",
+"letter": "M"
+},
+{
+"code": "MAJN",
+"name": "Mangaluru Junction",
+"url": "/stations/majn.html",
+"letter": "M"
+},
+{
+"code": "MJS",
+"name": "Manjeshwar",
+"url": "/stations/mjs.html",
+"letter": "M"
+},
+{
+"code": "MNKD",
+"name": "Mankhurd",
+"url": "/stations/mnkd.html",
+"letter": "M"
+},
+{
+"code": "MSZ",
+"name": "Mansa",
+"url": "/stations/msz.html",
+"letter": "M"
+},
+{
+"code": "MALM",
+"name": "Mantralayam Road",
+"url": "/stations/malm.html",
+"letter": "M"
+},
+{
+"code": "MSD",
+"name": "Masjid",
+"url": "/stations/msd.html",
+"letter": "M"
+},
+{
+"code": "MRT",
+"name": "Mathura Cantonment",
+"url": "/stations/mrt.html",
+"letter": "M"
+},
+{
+"code": "MTJ",
+"name": "Mathura Junction",
+"url": "/stations/mtj.html",
+"letter": "M"
+},
+{
+"code": "MYY",
+"name": "Mayyanad",
+"url": "/stations/myy.html",
+"letter": "M"
+},
+{
+"code": "MN",
+"name": "Meenambakkam",
+"url": "/stations/mn.html",
+"letter": "M"
+},
+{
+"code": "MTC",
+"name": "Meerut City Junction",
+"url": "/stations/mtc.html",
+"letter": "M"
+},
+{
+"code": "MGN",
+"name": "Meghnagar",
+"url": "/stations/mgn.html",
+"letter": "M"
+},
+{
+"code": "MTP",
+"name": "Mettupalayam",
+"url": "/stations/mtp.html",
+"letter": "M"
+},
+{
+"code": "MIRA",
+"name": "Mira Road",
+"url": "/stations/mira.html",
+"letter": "M"
+},
+{
+"code": "MRJ",
+"name": "Miraj Junction",
+"url": "/stations/mrj.html",
+"letter": "M"
+},
+{
+"code": "MTHP",
+"name": "Mithapur",
+"url": "/stations/mthp.html",
+"letter": "M"
+},
+{
+"code": "MDNR",
+"name": "Modi Nagar",
+"url": "/stations/mdnr.html",
+"letter": "M"
+},
+{
+"code": "MKX",
+"name": "Morak",
+"url": "/stations/mkx.html",
+"letter": "M"
+},
+{
+"code": "MGK",
+"name": "Mulagunnathukavu",
+"url": "/stations/mgk.html",
+"letter": "M"
+},
+{
+"code": "MLND",
+"name": "Mulund",
+"url": "/stations/mlnd.html",
+"letter": "M"
+},
+{
+"code": "MMCT",
+"name": "Mumbai Central",
+"url": "/stations/mmct.html",
+"letter": "M"
+},
+{
+"code": "CSMT",
+"name": "Mumbai CSMT",
+"url": "/stations/csmt.html",
+"letter": "M"
+},
+{
+"code": "MFP",
+"name": "Muzaffarpur Junction",
+"url": "/stations/mfp.html",
+"letter": "M"
+},
+{
+"code": "ND",
+"name": "Nadiad Junction",
+"url": "/stations/nd.html",
+"letter": "N"
+},
+{
+"code": "NGT",
+"name": "Nagappattinam Junction",
+"url": "/stations/ngt.html",
+"letter": "N"
+},
+{
+"code": "NGO",
+"name": "Nagaur",
+"url": "/stations/ngo.html",
+"letter": "N"
+},
+{
+"code": "NGP",
+"name": "Nagpur Junction",
+"url": "/stations/ngp.html",
+"letter": "N"
+},
+{
+"code": "NYN",
+"name": "Naini Junction",
+"url": "/stations/nyn.html",
+"letter": "N"
+},
+{
+"code": "NLDA",
+"name": "Nalgonda",
+"url": "/stations/nlda.html",
+"letter": "N"
+},
+{
+"code": "NSP",
+"name": "Nalla Sopara",
+"url": "/stations/nsp.html",
+"letter": "N"
+},
+{
+"code": "NNN",
+"name": "Nanguneri",
+"url": "/stations/nnn.html",
+"letter": "N"
+},
+{
+"code": "NK",
+"name": "Nashik Road",
+"url": "/stations/nk.html",
+"letter": "N"
+},
+{
+"code": "NYP",
+"name": "Nayudupeta",
+"url": "/stations/nyp.html",
+"letter": "N"
+},
+{
+"code": "NLRD",
+"name": "Necklace Road",
+"url": "/stations/nlrd.html",
+"letter": "N"
+},
+{
+"code": "NKD",
+"name": "Nekkonda",
+"url": "/stations/nkd.html",
+"letter": "N"
+},
+{
+"code": "NPR",
+"name": "Nepalganj Road",
+"url": "/stations/npr.html",
+"letter": "N"
+},
+{
+"code": "NDLS",
+"name": "New Delhi",
+"url": "/stations/ndls.html",
+"letter": "N"
+},
+{
+"code": "NZB",
+"name": "Nizamabad Junction",
+"url": "/stations/nzb.html",
+"letter": "N"
+},
+{
+"code": "NOK",
+"name": "Nokha",
+"url": "/stations/nok.html",
+"letter": "N"
+},
+{
+"code": "NBK",
+"name": "Nungambakkam",
+"url": "/stations/nbk.html",
+"letter": "N"
+},
+{
+"code": "OGL",
+"name": "Ongole",
+"url": "/stations/ogl.html",
+"letter": "O"
+},
+{
+"code": "OTP",
+"name": "Ottappalam",
+"url": "/stations/otp.html",
+"letter": "O"
+},
+{
+"code": "PAK",
+"name": "Pakala Junction",
+"url": "/stations/pak.html",
+"letter": "P"
+},
+{
+"code": "PGT",
+"name": "Palakkad Junction",
+"url": "/stations/pgt.html",
+"letter": "P"
+},
+{
+"code": "PLNI",
+"name": "Palani",
+"url": "/stations/plni.html",
+"letter": "P"
+},
+{
+"code": "PNU",
+"name": "Palanpur Junction",
+"url": "/stations/pnu.html",
+"letter": "P"
+},
+{
+"code": "PLG",
+"name": "Palghar",
+"url": "/stations/plg.html",
+"letter": "P"
+},
+{
+"code": "PMY",
+"name": "Pali Marwar",
+"url": "/stations/pmy.html",
+"letter": "P"
+},
+{
+"code": "PIT",
+"name": "Palitana",
+"url": "/stations/pit.html",
+"letter": "P"
+},
+{
+"code": "PNP",
+"name": "Panipat Junction",
+"url": "/stations/pnp.html",
+"letter": "P"
+},
+{
+"code": "PRT",
+"name": "Panruti",
+"url": "/stations/prt.html",
+"letter": "P"
+},
+{
+"code": "PNVL",
+"name": "Panvel (Suburban)",
+"url": "/stations/pnvl.html",
+"letter": "P"
+},
+{
+"code": "PMK",
+"name": "Paramakkudi",
+"url": "/stations/pmk.html",
+"letter": "P"
+},
+{
+"code": "PWU",
+"name": "Paranur",
+"url": "/stations/pwu.html",
+"letter": "P"
+},
+{
+"code": "PGI",
+"name": "Parappanangadi",
+"url": "/stations/pgi.html",
+"letter": "P"
+},
+{
+"code": "PVU",
+"name": "Paravur",
+"url": "/stations/pvu.html",
+"letter": "P"
+},
+{
+"code": "PBN",
+"name": "Parbhani Junction",
+"url": "/stations/pbn.html",
+"letter": "P"
+},
+{
+"code": "PR",
+"name": "Parel",
+"url": "/stations/pr.html",
+"letter": "P"
+},
+{
+"code": "PTN",
+"name": "Patan",
+"url": "/stations/ptn.html",
+"letter": "P"
+},
+{
+"code": "PTK",
+"name": "Pathankot Junction",
+"url": "/stations/ptk.html",
+"letter": "P"
+},
+{
+"code": "PTKN",
+"name": "Pathankot Junction (NG)",
+"url": "/stations/ptkn.html",
+"letter": "P"
+},
+{
+"code": "PTA",
+"name": "Patiala",
+"url": "/stations/pta.html",
+"letter": "P"
+},
+{
+"code": "PNBE",
+"name": "Patna Junction",
+"url": "/stations/pnbe.html",
+"letter": "P"
+},
+{
+"code": "PTB",
+"name": "Pattambi",
+"url": "/stations/ptb.html",
+"letter": "P"
+},
+{
+"code": "PAZ",
+"name": "Payangadi",
+"url": "/stations/paz.html",
+"letter": "P"
+},
+{
+"code": "PYOL",
+"name": "Payyoli",
+"url": "/stations/pyol.html",
+"letter": "P"
+},
+{
+"code": "PER",
+"name": "Perambur",
+"url": "/stations/per.html",
+"letter": "P"
+},
+{
+"code": "PEW",
+"name": "Perambur Loco Works",
+"url": "/stations/pew.html",
+"letter": "P"
+},
+{
+"code": "PERN",
+"name": "Pernem",
+"url": "/stations/pern.html",
+"letter": "P"
+},
+{
+"code": "PRGL",
+"name": "Perungalattur",
+"url": "/stations/prgl.html",
+"letter": "P"
+},
+{
+"code": "FL",
+"name": "Phulera Junction",
+"url": "/stations/fl.html",
+"letter": "P"
+},
+{
+"code": "PMP",
+"name": "Pimpri",
+"url": "/stations/pmp.html",
+"letter": "P"
+},
+{
+"code": "PPI",
+"name": "Pipariya",
+"url": "/stations/ppi.html",
+"letter": "P"
+},
+{
+"code": "PVRD",
+"name": "Piravam Road",
+"url": "/stations/pvrd.html",
+"letter": "P"
+},
+{
+"code": "PTJ",
+"name": "Podanur Junction",
+"url": "/stations/ptj.html",
+"letter": "P"
+},
+{
+"code": "PRG",
+"name": "Prayag Junction",
+"url": "/stations/prg.html",
+"letter": "P"
+},
+{
+"code": "PRYJ",
+"name": "Prayagraj Junction",
+"url": "/stations/pryj.html",
+"letter": "P"
+},
+{
+"code": "PDY",
+"name": "Puducherry",
+"url": "/stations/pdy.html",
+"letter": "P"
+},
+{
+"code": "PUU",
+"name": "Punalur",
+"url": "/stations/puu.html",
+"letter": "P"
+},
+{
+"code": "PUNE",
+"name": "Pune Junction",
+"url": "/stations/pune.html",
+"letter": "P"
+},
+{
+"code": "PNQ",
+"name": "Punkunnam",
+"url": "/stations/pnq.html",
+"letter": "P"
+},
+{
+"code": "PURI",
+"name": "Puri",
+"url": "/stations/puri.html",
+"letter": "P"
+},
+{
+"code": "PUT",
+"name": "Puttur",
+"url": "/stations/put.html",
+"letter": "P"
+},
+{
+"code": "RC",
+"name": "Raichur",
+"url": "/stations/rc.html",
+"letter": "R"
+},
+{
+"code": "RKB",
+"name": "Raikabagh Palace Junction",
+"url": "/stations/rkb.html",
+"letter": "R"
+},
+{
+"code": "R",
+"name": "Raipur Junction",
+"url": "/stations/r.html",
+"letter": "R"
+},
+{
+"code": "RKM",
+"name": "Raja Ki Mandi",
+"url": "/stations/rkm.html",
+"letter": "R"
+},
+{
+"code": "RJY",
+"name": "Rajahmundry",
+"url": "/stations/rjy.html",
+"letter": "R"
+},
+{
+"code": "RJPM",
+"name": "Rajapalaiyam",
+"url": "/stations/rjpm.html",
+"letter": "R"
+},
+{
+"code": "RJQ",
+"name": "Rajendra Nagar",
+"url": "/stations/rjq.html",
+"letter": "R"
+},
+{
+"code": "RJPB",
+"name": "Rajendra Nagar Terminal (Patna)",
+"url": "/stations/rjpb.html",
+"letter": "R"
+},
+{
+"code": "GP",
+"name": "Rajgangpur",
+"url": "/stations/gp.html",
+"letter": "R"
+},
+{
+"code": "RJN",
+"name": "Rajnandgaon",
+"url": "/stations/rjn.html",
+"letter": "R"
+},
+{
+"code": "RPJ",
+"name": "Rajpura Junction",
+"url": "/stations/rpj.html",
+"letter": "R"
+},
+{
+"code": "RMD",
+"name": "Ramanathapuram",
+"url": "/stations/rmd.html",
+"letter": "R"
+},
+{
+"code": "RMM",
+"name": "Rameswaram",
+"url": "/stations/rmm.html",
+"letter": "R"
+},
+{
+"code": "PUL",
+"name": "Rampura Phul",
+"url": "/stations/pul.html",
+"letter": "R"
+},
+{
+"code": "RNC",
+"name": "Ranchi",
+"url": "/stations/rnc.html",
+"letter": "R"
+},
+{
+"code": "RKMP",
+"name": "Rani Kamlapati",
+"url": "/stations/rkmp.html",
+"letter": "R"
+},
+{
+"code": "RSR",
+"name": "Rasra",
+"url": "/stations/rsr.html",
+"letter": "R"
+},
+{
+"code": "RTM",
+"name": "Ratlam Junction",
+"url": "/stations/rtm.html",
+"letter": "R"
+},
+{
+"code": "RTMN",
+"name": "Ratlam New",
+"url": "/stations/rtmn.html",
+"letter": "R"
+},
+{
+"code": "RN",
+"name": "Ratnagiri",
+"url": "/stations/rn.html",
+"letter": "R"
+},
+{
+"code": "RGDA",
+"name": "Rayagada",
+"url": "/stations/rgda.html",
+"letter": "R"
+},
+{
+"code": "RU",
+"name": "Renigunta Junction",
+"url": "/stations/ru.html",
+"letter": "R"
+},
+{
+"code": "RAL",
+"name": "Repalle",
+"url": "/stations/ral.html",
+"letter": "R"
+},
+{
+"code": "RTN",
+"name": "Retang",
+"url": "/stations/rtn.html",
+"letter": "R"
+},
+{
+"code": "ROK",
+"name": "Rohtak Junction",
+"url": "/stations/rok.html",
+"letter": "R"
+},
+{
+"code": "RK",
+"name": "Roorkee",
+"url": "/stations/rk.html",
+"letter": "R"
+},
+{
+"code": "ROU",
+"name": "Rourkela Junction",
+"url": "/stations/rou.html",
+"letter": "R"
+},
+{
+"code": "RBS",
+"name": "Rupbas",
+"url": "/stations/rbs.html",
+"letter": "R"
+},
+{
+"code": "DSB",
+"name": "Sadar Bazar",
+"url": "/stations/dsb.html",
+"letter": "S"
+},
+{
+"code": "SRF",
+"name": "Sagar Jambagaru",
+"url": "/stations/srf.html",
+"letter": "S"
+},
+{
+"code": "SGL",
+"name": "Sagauli Junction",
+"url": "/stations/sgl.html",
+"letter": "S"
+},
+{
+"code": "SRE",
+"name": "Saharanpur Junction",
+"url": "/stations/sre.html",
+"letter": "S"
+},
+{
+"code": "SBG",
+"name": "Sahibganj",
+"url": "/stations/sbg.html",
+"letter": "S"
+},
+{
+"code": "SP",
+"name": "Saidapet",
+"url": "/stations/sp.html",
+"letter": "S"
+},
+{
+"code": "SFNR",
+"name": "Saifee Nagar",
+"url": "/stations/sfnr.html",
+"letter": "S"
+},
+{
+"code": "STM",
+"name": "Saint Thomas Mount",
+"url": "/stations/stm.html",
+"letter": "S"
+},
+{
+"code": "SA",
+"name": "Salem Junction",
+"url": "/stations/sa.html",
+"letter": "S"
+},
+{
+"code": "SXT",
+"name": "Salem Town",
+"url": "/stations/sxt.html",
+"letter": "S"
+},
+{
+"code": "SLO",
+"name": "Samalkot Junction",
+"url": "/stations/slo.html",
+"letter": "S"
+},
+{
+"code": "SBP",
+"name": "Sambalpur Junction",
+"url": "/stations/sbp.html",
+"letter": "S"
+},
+{
+"code": "SNRD",
+"name": "Sandhurst Road",
+"url": "/stations/snrd.html",
+"letter": "S"
+},
+{
+"code": "SNKL",
+"name": "Sankarankovil",
+"url": "/stations/snkl.html",
+"letter": "S"
+},
+{
+"code": "STC",
+"name": "Santa Cruz",
+"url": "/stations/stc.html",
+"letter": "S"
+},
+{
+"code": "SVM",
+"name": "Sanvordem Curchorem",
+"url": "/stations/svm.html",
+"letter": "S"
+},
+{
+"code": "SAH",
+"name": "Saphale",
+"url": "/stations/sah.html",
+"letter": "S"
+},
+{
+"code": "SOJ",
+"name": "Sarojini Nagar",
+"url": "/stations/soj.html",
+"letter": "S"
+},
+{
+"code": "SGO",
+"name": "Saugor",
+"url": "/stations/sgo.html",
+"letter": "S"
+},
+{
+"code": "SWM",
+"name": "Sawai Madhopur Junction",
+"url": "/stations/swm.html",
+"letter": "S"
+},
+{
+"code": "SWDV",
+"name": "Seawoods",
+"url": "/stations/swdv.html",
+"letter": "S"
+},
+{
+"code": "SC",
+"name": "Secunderabad Junction",
+"url": "/stations/sc.html",
+"letter": "S"
+},
+{
+"code": "SEM",
+"name": "Sedam",
+"url": "/stations/sem.html",
+"letter": "S"
+},
+{
+"code": "SDB",
+"name": "Shahabad",
+"url": "/stations/sdb.html",
+"letter": "S"
+},
+{
+"code": "SICY",
+"name": "Shaheed Ishwar Chowdhary Halt",
+"url": "/stations/sicy.html",
+"letter": "S"
+},
+{
+"code": "SSB",
+"name": "Shakurbasti",
+"url": "/stations/ssb.html",
+"letter": "S"
+},
+{
+"code": "CSB",
+"name": "Shivaji Bridge",
+"url": "/stations/csb.html",
+"letter": "S"
+},
+{
+"code": "SVJR",
+"name": "Shivajinagar",
+"url": "/stations/svjr.html",
+"letter": "S"
+},
+{
+"code": "SDN",
+"name": "Sholavandan",
+"url": "/stations/sdn.html",
+"letter": "S"
+},
+{
+"code": "SRR",
+"name": "Shoranur Junction",
+"url": "/stations/srr.html",
+"letter": "S"
+},
+{
+"code": "KOP",
+"name": "Shri Chatrapati Shahu Maharaj Terminus",
+"url": "/stations/kop.html",
+"letter": "S"
+},
+{
+"code": "SMBJ",
+"name": "Shri Mahaveer Ji",
+"url": "/stations/smbj.html",
+"letter": "S"
+},
+{
+"code": "SRTN",
+"name": "Sibsagar Town",
+"url": "/stations/srtn.html",
+"letter": "S"
+},
+{
+"code": "IDT",
+"name": "Sidlagatta",
+"url": "/stations/idt.html",
+"letter": "S"
+},
+{
+"code": "SIKR",
+"name": "Sikar Junction",
+"url": "/stations/sikr.html",
+"letter": "S"
+},
+{
+"code": "SCM",
+"name": "Simhachalam",
+"url": "/stations/scm.html",
+"letter": "S"
+},
+{
+"code": "SIN",
+"name": "Sion",
+"url": "/stations/sin.html",
+"letter": "S"
+},
+{
+"code": "SOL",
+"name": "Solan",
+"url": "/stations/sol.html",
+"letter": "S"
+},
+{
+"code": "SUR",
+"name": "Solapur",
+"url": "/stations/sur.html",
+"letter": "S"
+},
+{
+"code": "SEE",
+"name": "Sonpur Junction",
+"url": "/stations/see.html",
+"letter": "S"
+},
+{
+"code": "SGNR",
+"name": "Sriganganagar Junction",
+"url": "/stations/sgnr.html",
+"letter": "S"
+},
+{
+"code": "CHE",
+"name": "Srikakulam Road",
+"url": "/stations/che.html",
+"letter": "S"
+},
+{
+"code": "SVPR",
+"name": "Srivilliputtur",
+"url": "/stations/svpr.html",
+"letter": "S"
+},
+{
+"code": "SFG",
+"name": "Subedarganj",
+"url": "/stations/sfg.html",
+"letter": "S"
+},
+{
+"code": "SFMU",
+"name": "Sunam Udham Singh Wala",
+"url": "/stations/sfmu.html",
+"letter": "S"
+},
+{
+"code": "ST",
+"name": "Surat",
+"url": "/stations/st.html",
+"letter": "S"
+},
+{
+"code": "SL",
+"name": "Surathkal",
+"url": "/stations/sl.html",
+"letter": "S"
+},
+{
+"code": "SRPJ",
+"name": "Swarupganj",
+"url": "/stations/srpj.html",
+"letter": "S"
+},
+{
+"code": "TDD",
+"name": "Tadepalligudem",
+"url": "/stations/tdd.html",
+"letter": "T"
+},
+{
+"code": "TGN",
+"name": "Talegaon",
+"url": "/stations/tgn.html",
+"letter": "T"
+},
+{
+"code": "TOD",
+"name": "Talod",
+"url": "/stations/tod.html",
+"letter": "T"
+},
+{
+"code": "TBM",
+"name": "Tambaram",
+"url": "/stations/tbm.html",
+"letter": "T"
+},
+{
+"code": "TBMS",
+"name": "Tambaram Sanatorium",
+"url": "/stations/tbms.html",
+"letter": "T"
+},
+{
+"code": "TNR",
+"name": "Tanguturu",
+"url": "/stations/tnr.html",
+"letter": "T"
+},
+{
+"code": "TNKU",
+"name": "Tanuku",
+"url": "/stations/tnku.html",
+"letter": "T"
+},
+{
+"code": "TA",
+"name": "Tanur",
+"url": "/stations/ta.html",
+"letter": "T"
+},
+{
+"code": "TATA",
+"name": "Tatanagar",
+"url": "/stations/tata.html",
+"letter": "T"
+},
+{
+"code": "TBD",
+"name": "Telibandha",
+"url": "/stations/tbd.html",
+"letter": "T"
+},
+{
+"code": "TML",
+"name": "Tenmalai",
+"url": "/stations/tml.html",
+"letter": "T"
+},
+{
+"code": "TLY",
+"name": "Thalassery",
+"url": "/stations/tly.html",
+"letter": "T"
+},
+{
+"code": "TNA",
+"name": "Thane",
+"url": "/stations/tna.html",
+"letter": "T"
+},
+{
+"code": "TJ",
+"name": "Thanjavur Junction",
+"url": "/stations/tj.html",
+"letter": "T"
+},
+{
+"code": "MTMY",
+"name": "Thirumayilai",
+"url": "/stations/mtmy.html",
+"letter": "T"
+},
+{
+"code": "TRVL",
+"name": "Thiruvalla",
+"url": "/stations/trvl.html",
+"letter": "T"
+},
+{
+"code": "MTCN",
+"name": "Thiruvallikeni",
+"url": "/stations/mtcn.html",
+"letter": "T"
+},
+{
+"code": "TVC",
+"name": "Thiruvananthapuram Central",
+"url": "/stations/tvc.html",
+"letter": "T"
+},
+{
+"code": "TVCN",
+"name": "Thiruvananthapuram North",
+"url": "/stations/tvcn.html",
+"letter": "T"
+},
+{
+"code": "TVP",
+"name": "Thiruvananthapuram Pettah",
+"url": "/stations/tvp.html",
+"letter": "T"
+},
+{
+"code": "TVR",
+"name": "Thiruvarur Junction",
+"url": "/stations/tvr.html",
+"letter": "T"
+},
+{
+"code": "THVM",
+"name": "Thivim",
+"url": "/stations/thvm.html",
+"letter": "T"
+},
+{
+"code": "TKJ",
+"name": "Tilak Bridge",
+"url": "/stations/tkj.html",
+"letter": "T"
+},
+{
+"code": "TKNG",
+"name": "Tilak Nagar",
+"url": "/stations/tkng.html",
+"letter": "T"
+},
+{
+"code": "TSK",
+"name": "Tinsukia Junction",
+"url": "/stations/tsk.html",
+"letter": "T"
+},
+{
+"code": "TTR",
+"name": "Tiptur",
+"url": "/stations/ttr.html",
+"letter": "T"
+},
+{
+"code": "TPJ",
+"name": "Tiruchchirappalli Junction",
+"url": "/stations/tpj.html",
+"letter": "T"
+},
+{
+"code": "TRK",
+"name": "Tirukkovilur",
+"url": "/stations/trk.html",
+"letter": "T"
+},
+{
+"code": "TMQ",
+"name": "Tirumangalam",
+"url": "/stations/tmq.html",
+"letter": "T"
+},
+{
+"code": "TEN",
+"name": "Tirunelveli Junction",
+"url": "/stations/ten.html",
+"letter": "T"
+},
+{
+"code": "TI",
+"name": "Tiruninravur",
+"url": "/stations/ti.html",
+"letter": "T"
+},
+{
+"code": "TDN",
+"name": "Tiruparankundram",
+"url": "/stations/tdn.html",
+"letter": "T"
+},
+{
+"code": "TPTY",
+"name": "Tirupati",
+"url": "/stations/tpty.html",
+"letter": "T"
+},
+{
+"code": "TDPR",
+"name": "Tiruppadirippuliyur",
+"url": "/stations/tdpr.html",
+"letter": "T"
+},
+{
+"code": "TUP",
+"name": "Tiruppur",
+"url": "/stations/tup.html",
+"letter": "T"
+},
+{
+"code": "TIR",
+"name": "Tirur",
+"url": "/stations/tir.html",
+"letter": "T"
+},
+{
+"code": "TLM",
+"name": "Tirusulam",
+"url": "/stations/tlm.html",
+"letter": "T"
+},
+{
+"code": "TRL",
+"name": "Tiruvallur",
+"url": "/stations/trl.html",
+"letter": "T"
+},
+{
+"code": "TRB",
+"name": "Tiruverumbur",
+"url": "/stations/trb.html",
+"letter": "T"
+},
+{
+"code": "TKQ",
+"name": "Trikaripur",
+"url": "/stations/tkq.html",
+"letter": "T"
+},
+{
+"code": "TRTR",
+"name": "Tripunittura",
+"url": "/stations/trtr.html",
+"letter": "T"
+},
+{
+"code": "TK",
+"name": "Tumakuru",
+"url": "/stations/tk.html",
+"letter": "T"
+},
+{
+"code": "TUNI",
+"name": "Tuni",
+"url": "/stations/tuni.html",
+"letter": "T"
+},
+{
+"code": "TN",
+"name": "Tuticorin",
+"url": "/stations/tn.html",
+"letter": "T"
+},
+{
+"code": "UDZ",
+"name": "Udaipur City",
+"url": "/stations/udz.html",
+"letter": "U"
+},
+{
+"code": "UAM",
+"name": "Udhagamandalam",
+"url": "/stations/uam.html",
+"letter": "U"
+},
+{
+"code": "UDT",
+"name": "Udumalaippettai",
+"url": "/stations/udt.html",
+"letter": "U"
+},
+{
+"code": "UD",
+"name": "Udupi",
+"url": "/stations/ud.html",
+"letter": "U"
+},
+{
+"code": "UJN",
+"name": "Ujjain Junction",
+"url": "/stations/ujn.html",
+"letter": "U"
+},
+{
+"code": "URI",
+"name": "Uruli",
+"url": "/stations/uri.html",
+"letter": "U"
+},
+{
+"code": "BRC",
+"name": "Vadodara Junction",
+"url": "/stations/brc.html",
+"letter": "V"
+},
+{
+"code": "VLY",
+"name": "Valliyur",
+"url": "/stations/vly.html",
+"letter": "V"
+},
+{
+"code": "BL",
+"name": "Valsad",
+"url": "/stations/bl.html",
+"letter": "V"
+},
+{
+"code": "VDR",
+"name": "Vandalur",
+"url": "/stations/vdr.html",
+"letter": "V"
+},
+{
+"code": "VN",
+"name": "Vaniyambadi",
+"url": "/stations/vn.html",
+"letter": "V"
+},
+{
+"code": "VNB",
+"name": "Vaniyambalam",
+"url": "/stations/vnb.html",
+"letter": "V"
+},
+{
+"code": "VAPI",
+"name": "Vapi",
+"url": "/stations/vapi.html",
+"letter": "V"
+},
+{
+"code": "VAK",
+"name": "Varkala Sivagiri",
+"url": "/stations/vak.html",
+"letter": "V"
+},
+{
+"code": "BSR",
+"name": "Vasai Road",
+"url": "/stations/bsr.html",
+"letter": "V"
+},
+{
+"code": "VLCY",
+"name": "Velachery",
+"url": "/stations/vlcy.html",
+"letter": "V"
+},
+{
+"code": "VLL",
+"name": "Vellayil",
+"url": "/stations/vll.html",
+"letter": "V"
+},
+{
+"code": "BHS",
+"name": "Vidisha",
+"url": "/stations/bhs.html",
+"letter": "V"
+},
+{
+"code": "VAR",
+"name": "Vidyanagar",
+"url": "/stations/var.html",
+"letter": "V"
+},
+{
+"code": "VVH",
+"name": "Vidyavihar",
+"url": "/stations/vvh.html",
+"letter": "V"
+},
+{
+"code": "BZA",
+"name": "Vijayawada Junction",
+"url": "/stations/bza.html",
+"letter": "V"
+},
+{
+"code": "VKB",
+"name": "Vikarabad Junction",
+"url": "/stations/vkb.html",
+"letter": "V"
+},
+{
+"code": "VK",
+"name": "Vikhroli",
+"url": "/stations/vk.html",
+"letter": "V"
+},
+{
+"code": "VLP",
+"name": "Vile Parle",
+"url": "/stations/vlp.html",
+"letter": "V"
+},
+{
+"code": "VM",
+"name": "Viluppuram Junction",
+"url": "/stations/vm.html",
+"letter": "V"
+},
+{
+"code": "VG",
+"name": "Viramgam Junction",
+"url": "/stations/vg.html",
+"letter": "V"
+},
+{
+"code": "VGLJ",
+"name": "Virangana Lakshmibai Jhansi Junction",
+"url": "/stations/vglj.html",
+"letter": "V"
+},
+{
+"code": "VR",
+"name": "Virar",
+"url": "/stations/vr.html",
+"letter": "V"
+},
+{
+"code": "VPT",
+"name": "Virudhunagar Junction",
+"url": "/stations/vpt.html",
+"letter": "V"
+},
+{
+"code": "VSKP",
+"name": "Visakhapatnam",
+"url": "/stations/vskp.html",
+"letter": "V"
+},
+{
+"code": "VZM",
+"name": "Vizianagaram Junction",
+"url": "/stations/vzm.html",
+"letter": "V"
+},
+{
+"code": "VRI",
+"name": "Vriddhachalam Junction",
+"url": "/stations/vri.html",
+"letter": "V"
+},
+{
+"code": "WADI",
+"name": "Wadi Junction",
+"url": "/stations/wadi.html",
+"letter": "W"
+},
+{
+"code": "WL",
+"name": "Warangal",
+"url": "/stations/wl.html",
+"letter": "W"
+},
+{
+"code": "WR",
+"name": "Wardha Junction",
+"url": "/stations/wr.html",
+"letter": "W"
+},
+{
+"code": "WST",
+"name": "Washermanpet",
+"url": "/stations/wst.html",
+"letter": "W"
+},
+{
+"code": "WTR",
+"name": "Wathar",
+"url": "/stations/wtr.html",
+"letter": "W"
+},
+{
+"code": "WFD",
+"name": "Whitefield",
+"url": "/stations/wfd.html",
+"letter": "W"
+},
+{
+"code": "YG",
+"name": "Yadgir",
+"url": "/stations/yg.html",
+"letter": "Y"
+},
+{
+"code": "YNK",
+"name": "Yelahanka Junction",
+"url": "/stations/ynk.html",
+"letter": "Y"
+},
+{
+"code": "YPR",
+"name": "Yesvantpur Junction",
+"url": "/stations/ypr.html",
+"letter": "Y"
+}
+]
