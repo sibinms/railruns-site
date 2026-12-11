@@ -18,8 +18,10 @@ qualifies keeps its old page: the script lists those files at the end so a perso
 import json
 import math
 import re
+import subprocess
 import sys
 import urllib.request
+from datetime import date
 from pathlib import Path
 
 SITE = Path(__file__).resolve().parent.parent
@@ -99,6 +101,22 @@ def describe(name: str, code: str, facilities: list, nearby: list, contacts: lis
     return f"{name} ({code}) railway station: " + ", ".join(bits) + ". Helpline 139."
 
 
+def last_changed(path: Path, front: str) -> str:
+    """The day the page's content last changed, for the sitemap: kept while the content stays the same,
+    so search engines can trust it. A page made before this date was kept takes its last commit's day."""
+    if path.exists():
+        old = path.read_text(encoding="utf-8")
+        kept = re.search(r'^last_modified: "([0-9-]{10})"$', old, re.M)
+        if re.sub(r'^last_modified: .*\n', "", old, flags=re.M) == f"---\n{front}\n---\n":
+            if kept:
+                return kept.group(1)
+            committed = subprocess.run(["git", "log", "-1", "--format=%cs", "--", str(path)], cwd=SITE,
+                                       capture_output=True, text=True).stdout.strip()
+            if committed:
+                return committed
+    return date.today().isoformat()
+
+
 def main() -> None:
     source = sys.argv[1] if len(sys.argv) > 1 else str(DEFAULT_SOURCE)
     data = load(source)
@@ -157,7 +175,8 @@ def main() -> None:
         # JSON is valid YAML, so each value is written as JSON: no quoting surprises.
         front = "\n".join(f"{key}: {json.dumps(value, ensure_ascii=False)}" for key, value in page.items())
         path = out_dir / f"{code.lower()}.html"
-        path.write_text(f"---\n{front}\n---\n", encoding="utf-8")
+        changed = last_changed(path, front)
+        path.write_text(f"---\n{front}\nlast_modified: {json.dumps(changed)}\n---\n", encoding="utf-8")
         written.add(path.name)
         index.append({"code": code, "name": name, "url": f"/stations/{code.lower()}.html",
                       "letter": name[0].upper() if name[0].isalpha() else "#"})

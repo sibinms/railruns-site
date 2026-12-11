@@ -1,4 +1,5 @@
 ---
+last_modified: 2026-12-06
 title: Terms of use
 description: "The terms for using the RailRuns app."
 ---
