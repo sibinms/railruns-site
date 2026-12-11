@@ -6,6 +6,12 @@
 "letter": "A"
 },
 {
+"code": "ADST",
+"name": "Adisaptagram",
+"url": "/stations/adst.html",
+"letter": "A"
+},
+{
 "code": "AGTL",
 "name": "Agartala",
 "url": "/stations/agtl.html",
@@ -51,6 +57,12 @@
 "code": "ALJN",
 "name": "Aligarh Junction",
 "url": "/stations/aljn.html",
+"letter": "A"
+},
+{
+"code": "AUB",
+"name": "Aluabari Road Junction (Islampur)",
+"url": "/stations/aub.html",
 "letter": "A"
 },
 {
@@ -174,6 +186,12 @@
 "letter": "A"
 },
 {
+"code": "ASN",
+"name": "Asansol Junction",
+"url": "/stations/asn.html",
+"letter": "A"
+},
+{
 "code": "AVS",
 "name": "Auvaneeswaram",
 "url": "/stations/avs.html",
@@ -264,6 +282,12 @@
 "letter": "B"
 },
 {
+"code": "BQA",
+"name": "Bankura Jn.",
+"url": "/stations/bqa.html",
+"letter": "B"
+},
+{
 "code": "BPP",
 "name": "Bapatla",
 "url": "/stations/bpp.html",
@@ -285,6 +309,12 @@
 "code": "BNN",
 "name": "Barnala",
 "url": "/stations/bnn.html",
+"letter": "B"
+},
+{
+"code": "BP",
+"name": "Barrackpore",
+"url": "/stations/bp.html",
 "letter": "B"
 },
 {
@@ -339,6 +369,12 @@
 "code": "BNCE",
 "name": "Bengaluru East",
 "url": "/stations/bnce.html",
+"letter": "B"
+},
+{
+"code": "BTY",
+"name": "Bethuadahari",
+"url": "/stations/bty.html",
 "letter": "B"
 },
 {
@@ -456,6 +492,12 @@
 "letter": "B"
 },
 {
+"code": "BNXR",
+"name": "Bidhannagar Road",
+"url": "/stations/bnxr.html",
+"letter": "B"
+},
+{
 "code": "BJF",
 "name": "Bijni",
 "url": "/stations/bjf.html",
@@ -525,6 +567,12 @@
 "code": "BEPR",
 "name": "CBD Belapur",
 "url": "/stations/bepr.html",
+"letter": "C"
+},
+{
+"code": "CDH",
+"name": "Chakdaha",
+"url": "/stations/cdh.html",
 "letter": "C"
 },
 {
@@ -792,6 +840,12 @@
 "letter": "D"
 },
 {
+"code": "DJ",
+"name": "Darjeeling",
+"url": "/stations/dj.html",
+"letter": "D"
+},
+{
 "code": "DD",
 "name": "Daund Junction",
 "url": "/stations/dd.html",
@@ -876,6 +930,12 @@
 "letter": "D"
 },
 {
+"code": "DGHA",
+"name": "Digha",
+"url": "/stations/dgha.html",
+"letter": "D"
+},
+{
 "code": "DMV",
 "name": "Dimapur",
 "url": "/stations/dmv.html",
@@ -903,6 +963,18 @@
 "code": "DIG",
 "name": "Duggirala",
 "url": "/stations/dig.html",
+"letter": "D"
+},
+{
+"code": "DDC",
+"name": "Dum Dum Cantonment",
+"url": "/stations/ddc.html",
+"letter": "D"
+},
+{
+"code": "DDJ",
+"name": "Dum Dum Junction",
+"url": "/stations/ddj.html",
 "letter": "D"
 },
 {
@@ -1017,6 +1089,12 @@
 "code": "GZB",
 "name": "Ghaziabad Junction",
 "url": "/stations/gzb.html",
+"letter": "G"
+},
+{
+"code": "GHUM",
+"name": "Ghoom",
+"url": "/stations/ghum.html",
 "letter": "G"
 },
 {
@@ -1194,6 +1272,12 @@
 "letter": "H"
 },
 {
+"code": "HWH",
+"name": "Howrah Junction",
+"url": "/stations/hwh.html",
+"letter": "H"
+},
+{
 "code": "UBL",
 "name": "Hubballi",
 "url": "/stations/ubl.html",
@@ -1224,6 +1308,12 @@
 "letter": "I"
 },
 {
+"code": "JDP",
+"name": "Jadavpur",
+"url": "/stations/jdp.html",
+"letter": "J"
+},
+{
 "code": "JP",
 "name": "Jaipur Junction",
 "url": "/stations/jp.html",
@@ -1233,6 +1323,18 @@
 "code": "JL",
 "name": "Jalgaon Junction",
 "url": "/stations/jl.html",
+"letter": "J"
+},
+{
+"code": "JPG",
+"name": "Jalpaiguri",
+"url": "/stations/jpg.html",
+"letter": "J"
+},
+{
+"code": "JPE",
+"name": "Jalpaiguri Road",
+"url": "/stations/jpe.html",
 "letter": "J"
 },
 {
@@ -1263,6 +1365,12 @@
 "code": "JAM",
 "name": "Jamnagar",
 "url": "/stations/jam.html",
+"letter": "J"
+},
+{
+"code": "JNM",
+"name": "Jaynagar Majilpur",
+"url": "/stations/jnm.html",
 "letter": "J"
 },
 {
@@ -1383,6 +1491,18 @@
 "code": "KYN",
 "name": "Kalyan Junction",
 "url": "/stations/kyn.html",
+"letter": "K"
+},
+{
+"code": "KLYG",
+"name": "Kalyani Ghoshpara",
+"url": "/stations/klyg.html",
+"letter": "K"
+},
+{
+"code": "KYI",
+"name": "Kalyani Main",
+"url": "/stations/kyi.html",
 "letter": "K"
 },
 {
@@ -1788,6 +1908,12 @@
 "letter": "L"
 },
 {
+"code": "LKF",
+"name": "Lake Gardens",
+"url": "/stations/lkf.html",
+"letter": "L"
+},
+{
 "code": "LKU",
 "name": "Lalkuan Junction",
 "url": "/stations/lku.html",
@@ -1923,6 +2049,12 @@
 "code": "MLZ",
 "name": "Malarna",
 "url": "/stations/mlz.html",
+"letter": "M"
+},
+{
+"code": "MLDT",
+"name": "Malda Town",
+"url": "/stations/mldt.html",
 "letter": "M"
 },
 {
@@ -2136,6 +2268,12 @@
 "letter": "N"
 },
 {
+"code": "NH",
+"name": "Naihati Junction",
+"url": "/stations/nh.html",
+"letter": "N"
+},
+{
 "code": "NYN",
 "name": "Naini Junction",
 "url": "/stations/nyn.html",
@@ -2190,9 +2328,21 @@
 "letter": "N"
 },
 {
+"code": "NACC",
+"name": "New Alipore",
+"url": "/stations/nacc.html",
+"letter": "N"
+},
+{
 "code": "NDLS",
 "name": "New Delhi",
 "url": "/stations/ndls.html",
+"letter": "N"
+},
+{
+"code": "NJP",
+"name": "New Jalpaiguri Junction",
+"url": "/stations/njp.html",
 "letter": "N"
 },
 {
@@ -2424,6 +2574,12 @@
 "letter": "P"
 },
 {
+"code": "PNE",
+"name": "Prantik",
+"url": "/stations/pne.html",
+"letter": "P"
+},
+{
 "code": "PRG",
 "name": "Prayag Junction",
 "url": "/stations/prg.html",
@@ -2463,6 +2619,12 @@
 "code": "PURI",
 "name": "Puri",
 "url": "/stations/puri.html",
+"letter": "P"
+},
+{
+"code": "PRR",
+"name": "Purulia Junction",
+"url": "/stations/prr.html",
 "letter": "P"
 },
 {
@@ -2556,6 +2718,12 @@
 "letter": "R"
 },
 {
+"code": "RHA",
+"name": "Ranaghat Junction",
+"url": "/stations/rha.html",
+"letter": "R"
+},
+{
 "code": "RNC",
 "name": "Ranchi",
 "url": "/stations/rnc.html",
@@ -2613,6 +2781,12 @@
 "code": "RTN",
 "name": "Retang",
 "url": "/stations/rtn.html",
+"letter": "R"
+},
+{
+"code": "RIS",
+"name": "Rishra",
+"url": "/stations/ris.html",
 "letter": "R"
 },
 {
@@ -2760,6 +2934,12 @@
 "letter": "S"
 },
 {
+"code": "SDAH",
+"name": "Sealdah",
+"url": "/stations/sdah.html",
+"letter": "S"
+},
+{
 "code": "SWDV",
 "name": "Seawoods",
 "url": "/stations/swdv.html",
@@ -2850,6 +3030,18 @@
 "letter": "S"
 },
 {
+"code": "SGUJ",
+"name": "Siliguri Junction",
+"url": "/stations/sguj.html",
+"letter": "S"
+},
+{
+"code": "SGUT",
+"name": "Siliguri Town",
+"url": "/stations/sgut.html",
+"letter": "S"
+},
+{
 "code": "SCM",
 "name": "Simhachalam",
 "url": "/stations/scm.html",
@@ -2871,6 +3063,12 @@
 "code": "SUR",
 "name": "Solapur",
 "url": "/stations/sur.html",
+"letter": "S"
+},
+{
+"code": "SPR",
+"name": "Sonarpur Junction",
+"url": "/stations/spr.html",
 "letter": "S"
 },
 {
@@ -2973,6 +3171,12 @@
 "code": "TA",
 "name": "Tanur",
 "url": "/stations/ta.html",
+"letter": "T"
+},
+{
+"code": "TAK",
+"name": "Tarakeswar",
+"url": "/stations/tak.html",
 "letter": "T"
 },
 {
@@ -3162,6 +3366,12 @@
 "letter": "T"
 },
 {
+"code": "TLG",
+"name": "Tollygunge",
+"url": "/stations/tlg.html",
+"letter": "T"
+},
+{
 "code": "TKQ",
 "name": "Trikaripur",
 "url": "/stations/tkq.html",
@@ -3225,6 +3435,12 @@
 "code": "URI",
 "name": "Uruli",
 "url": "/stations/uri.html",
+"letter": "U"
+},
+{
+"code": "UPA",
+"name": "Uttarpara",
+"url": "/stations/upa.html",
 "letter": "U"
 },
 {
