@@ -10,7 +10,7 @@ Each page is a plain text file written in Markdown. GitHub turns them into web p
 |---|---|
 | `privacy.md` | **Privacy policy.** Explains what the app keeps on the phone, what it sends to our server, and who else sees it. The App Store and Google Play both require a link to this page. |
 | `support.md` | **Support page.** How people get help. The App Store requires a support link. |
-| `terms.md` | **Terms of use.** A short draft. Optional for the stores, but good to have. |
+| `terms.md` | **Terms of use.** Optional for the stores, but good to have. |
 | `index.html` | **Home page.** The app's landing page: what it does, how it works, screenshots, privacy summary, common questions and the store buttons. The words are plain HTML and can be edited like the other pages. |
 | `_data/faq.yml` | **The questions on the home page.** Search engines are given the same text, so edit questions here only. |
 | `_includes/store-buttons.html` | The App Store and Google Play buttons. |
@@ -63,7 +63,7 @@ The pages already carry titles, descriptions, link-preview pictures and app fact
 
 Nothing at the moment: the placeholders have been filled in.
 
-The terms start with a **"DRAFT. Not legal advice."** note. Leave it there until someone who can give legal advice has read the page, then check with the app owner before removing it. The privacy policy was rewritten and published without the note on 12 December 2026, at the owner's request.
+The privacy policy and the terms were rewritten and published without a draft note on 12 December 2026, at the owner's request. Neither has been read by a lawyer. Before changing what either page promises, check it against what the apps and server really do, and get the owner's approval.
 
 The contact address on the privacy policy, support page and terms is info@railruns.com. Mail to it only arrives once a mailbox or forwarder is set up for railruns.com at the domain host (Hostinger).
 
