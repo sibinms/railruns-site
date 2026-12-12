@@ -2,12 +2,14 @@
 last_modified: 2026-12-11
 title: Railway stations
 description: "Facilities, phone numbers and what's nearby at railway stations across India: Wi-Fi, lifts, wheelchair access, ATMs, food, parking and helplines."
+hero: stations
+hero_title: Railway stations
+hero_em: Know it before you get there.
+hero_lede: "What's at each station, what's a short walk away, and who to call. India has 7,400+ railway stations; COUNT have a page so far, from the open RailRuns station facts."
 ---
 {% comment %}
   The list of station pages, from _data/stations.json (written by tools/build_station_pages.py).
 {% endcomment %}
-<h1>Railway stations</h1>
-<p class="lede-sm">What's at each station, what's a short walk away, and who to call. India has 7,400+ railway stations; {{ site.data.stations.size }} have a page so far, from the open RailRuns station facts.</p>
 
 {% assign groups = site.data.stations | group_by: "letter" %}
 <nav class="letters" aria-label="Jump to a letter">

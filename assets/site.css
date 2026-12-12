@@ -19,7 +19,7 @@
   --shadow-phone: 0 2px 4px rgba(27, 26, 23, .08), 0 28px 50px -22px rgba(27, 26, 23, .45);
   --sans: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", Roboto, "Noto Sans", "Helvetica Neue", Arial, sans-serif;
   --serif: ui-serif, "New York", "Iowan Old Style", "Noto Serif", Georgia, "Times New Roman", serif;
-  --board: "Helvetica Neue", Arial, "Noto Sans", "Noto Sans Devanagari", "Noto Sans Malayalam", "Noto Sans Bengali", "Noto Sans Kannada", "Noto Sans Gujarati", "Noto Sans Tamil", sans-serif;
+  --board: "Helvetica Neue", Arial, "Noto Sans", "Noto Sans Devanagari", "Noto Sans Malayalam", "Noto Sans Bengali", "Noto Sans Kannada", "Noto Sans Gujarati", "Noto Sans Tamil", "Noto Sans Telugu", "Noto Sans Gurmukhi", sans-serif;
 }
 
 * { box-sizing: border-box; }
@@ -501,4 +501,99 @@ a.store-btn:hover { color: #fff; background: #222; transform: translateY(-1px); 
 @media (prefers-reduced-motion: reduce) {
   .fdot { animation: none; }
   .fcards a, .hub .phone { transition: none; }
+}
+
+/* ---------- Page heroes: Stations, Privacy, Support (_includes/page-hero.html) ---------- */
+.phero { position: relative; padding: 56px 0 0; background: linear-gradient(180deg, var(--paper) 0%, #f3eddf 100%); overflow: hidden; }
+.phero-inner { display: grid; grid-template-columns: 1.05fr .95fr; gap: 48px; align-items: end; }
+.phero-text { padding-bottom: 72px; }
+.phero h1 { font-family: var(--serif); font-weight: 500; font-size: clamp(40px, 5.4vw, 68px); line-height: 1.02; letter-spacing: -.025em; margin: 0 0 20px; }
+.phero h1 em { display: block; font-style: italic; color: var(--ink-2); margin-top: .1em; font-size: .78em; }
+.phero-lede { font-size: clamp(17px, 1.8vw, 20px); color: var(--ink-2); max-width: 32em; margin: 0; }
+.phero-art { position: relative; min-height: 360px; display: flex; align-items: flex-end; justify-content: center; gap: 28px; }
+.phero + .prose { padding-top: 48px; }
+
+/* Stations: the name board and a blue facilities sign */
+.pboard { width: min(330px, 58%); align-self: flex-end; }
+.pboard .board-posts i { height: 150px; }
+.facility-sign { margin-bottom: 110px; background: #1f4396; border-radius: 8px; padding: 14px 12px 10px; display: grid; grid-template-columns: repeat(2, 64px); gap: 12px 8px;
+  box-shadow: 0 0 0 3px #fff inset, 0 0 0 4px #1f4396, 0 18px 30px -18px rgba(27, 26, 23, .6); position: relative; align-self: flex-end; }
+.facility-sign::after { content: ""; position: absolute; left: 50%; top: 100%; width: 8px; margin-left: -4px; height: 110px; background: linear-gradient(90deg, #3a3833, #5b5850 45%, #2c2a26); }
+.fs-item { display: flex; flex-direction: column; align-items: center; gap: 4px; color: #fff; font: 600 12px/1 var(--sans); letter-spacing: .02em; }
+.fs-item svg { width: 30px; height: 30px; fill: none; stroke: #fff; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+.fs-item svg .fill { fill: #fff; stroke: none; }
+
+/* Privacy: a ticket that stays on the phone */
+.phero-privacy .phero-art { flex-direction: column; align-items: center; justify-content: flex-end; gap: 30px; padding-bottom: 40px; }
+.pticket { position: relative; width: min(380px, 100%); background: var(--card); border-radius: 18px; box-shadow: 0 1px 0 var(--line), 0 26px 44px -24px rgba(27, 26, 23, .5); overflow: visible; transform: rotate(-3deg); }
+.pt-head { background: var(--lime); border-radius: 18px 18px 0 0; padding: 12px 18px; font: 600 15px/1.2 var(--sans); color: var(--ink); display: flex; gap: 8px; align-items: center; }
+.pt-head span { margin-left: auto; background: #fff8; border-radius: 999px; padding: 3px 9px; font-size: 12px; }
+.pt-route { display: grid; grid-template-columns: auto 1fr auto; align-items: center; gap: 12px; padding: 16px 18px 14px; }
+.pt-route strong { display: block; font: 800 26px/1 var(--sans); letter-spacing: -.01em; color: var(--ink); }
+.pt-route small { color: var(--muted); font-size: 12px; }
+.pt-right { text-align: right; }
+.pt-line { border-top: 2px dotted #b9b09c; position: relative; }
+.pt-line i { position: absolute; left: 50%; top: -7px; width: 12px; height: 12px; margin-left: -6px; border-radius: 50%; background: var(--green); }
+.pt-cut { position: relative; border-top: 2px dashed var(--line); margin: 0 16px; }
+.pt-cut::before, .pt-cut::after { content: ""; position: absolute; top: -11px; width: 20px; height: 20px; border-radius: 50%; background: #f3eddf; }
+.pt-cut::before { left: -27px; } .pt-cut::after { right: -27px; }
+.pt-rows { display: flex; justify-content: space-between; padding: 14px 18px 18px; }
+.pt-rows small { display: block; color: var(--muted); font-size: 12px; margin-bottom: 2px; }
+.pt-rows b { font: 700 17px/1.2 var(--sans); color: var(--ink); }
+.pt-mask { letter-spacing: .08em; }
+.pt-stamp { position: absolute; right: -86px; bottom: -22px; width: 108px; height: 108px; border-radius: 50%; border: 3px solid var(--green); color: var(--green); background: rgba(247, 243, 234, .92);
+  display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 4px; transform: rotate(12deg); font: 800 11px/1.15 var(--sans); text-transform: uppercase; letter-spacing: .06em; text-align: center;
+  box-shadow: 0 0 0 5px rgba(247, 243, 234, .92), 0 0 0 6px rgba(47, 125, 18, .35); }
+.pt-stamp svg { width: 26px; height: 26px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; }
+.pchips { display: flex; gap: 8px; flex-wrap: wrap; justify-content: center; }
+.pchips span { background: var(--ink); color: var(--paper); border-radius: 999px; padding: 6px 12px; font: 600 13px/1 var(--sans); }
+
+/* Support: the station enquiry window */
+.enquiry { width: min(420px, 100%); display: flex; flex-direction: column; align-items: center; }
+.enq-sign { background: var(--yellow); border-radius: 6px; padding: 10px 26px; text-align: center; font-family: var(--board); font-weight: 700; color: var(--ink); line-height: 1.15;
+  box-shadow: 0 0 0 3px var(--ink) inset, 0 0 0 8px var(--yellow), 0 18px 30px -18px rgba(27, 26, 23, .5); margin-top: 8px; }
+.enq-sign span { display: block; font-size: 22px; }
+.enq-sign span:last-child { font-size: 28px; letter-spacing: .05em; }
+.enq-chains { display: flex; justify-content: space-between; width: 46%; }
+.enq-chains i { width: 3px; height: 22px; background: repeating-linear-gradient(180deg, #5b5850 0 5px, transparent 5px 7px); }
+.enq-window { width: 100%; background: var(--card); border: 10px solid #6b4e33; border-bottom-width: 18px; border-radius: 14px 14px 4px 4px; padding: 26px 22px 24px; display: flex; flex-direction: column; gap: 12px;
+  box-shadow: 0 24px 40px -24px rgba(27, 26, 23, .55); }
+.enq-window .bubble { margin: 0; max-width: 80%; padding: 11px 16px; border-radius: 18px; font: 500 17px/1.3 var(--sans); }
+.bubble-q { align-self: flex-start; background: var(--paper-2); color: var(--ink); border-bottom-left-radius: 4px; }
+.bubble-a { align-self: flex-end; background: var(--green); color: #fff; border-bottom-right-radius: 4px; }
+.bubble-a b { color: var(--lime); }
+@media (prefers-reduced-motion: no-preference) {
+  .bubble-q { animation: pop .5s ease both .3s; }
+  .bubble-a { animation: pop .5s ease both 1.1s; }
+}
+
+@media (max-width: 960px) {
+  .phero-inner { grid-template-columns: 1fr; gap: 8px; }
+  .phero-text { padding-bottom: 8px; }
+  .phero-art { min-height: 0; padding-top: 16px; }
+}
+@media (max-width: 640px) {
+  .phero { padding-top: 32px; }
+  .phero h1 { font-size: clamp(36px, 10.5vw, 48px); }
+  .pboard { width: 56%; }
+  .pboard .board-posts i { height: 90px; }
+  .facility-sign { grid-template-columns: repeat(2, 54px); padding: 12px 10px 8px; margin-bottom: 64px; }
+  .facility-sign::after { height: 64px; }
+  .fs-item svg { width: 26px; height: 26px; }
+  .pticket { width: 74%; margin-right: 60px; }
+  .pt-head { font-size: 13px; padding: 10px 14px; }
+  .pt-route { padding: 12px 14px 10px; gap: 8px; }
+  .pt-route strong { font-size: 21px; }
+  .pt-rows { padding: 12px 14px 14px; }
+  .pt-rows b { font-size: 15px; }
+  .pt-stamp { width: 78px; height: 78px; right: -72px; bottom: -6px; font-size: 8.5px; gap: 2px; }
+  .pt-stamp svg { width: 20px; height: 20px; }
+  .phero-privacy .phero-art { padding-bottom: 28px; }
+  .enquiry { width: 76%; }
+  .enq-sign { padding: 6px 16px; box-shadow: 0 0 0 2px var(--ink) inset, 0 0 0 6px var(--yellow), 0 14px 24px -16px rgba(27, 26, 23, .5); }
+  .enq-sign span { font-size: 15px; }
+  .enq-sign span:last-child { font-size: 19px; }
+  .enq-chains i { height: 14px; }
+  .enq-window { border-width: 7px; border-bottom-width: 12px; padding: 14px 12px 14px; gap: 8px; }
+  .enq-window .bubble { font-size: 14px; padding: 8px 12px; }
 }
