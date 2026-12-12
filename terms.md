@@ -1,4 +1,5 @@
 ---
+permalink: /terms
 last_modified: 2026-12-12
 title: Terms of use
 description: "The terms for using the RailRuns app and website: a free railway information service, provided as is, not affiliated with Indian Railways or IRCTC."
@@ -74,7 +75,7 @@ If you send us a problem report, idea, screenshot or station suggestion, you con
 
 You give us permission to use, copy and adapt it, without payment, to run and improve RailRuns. If you suggest a correction to station information, we may publish the corrected facts as part of our public station information. We do not publish your original message.
 
-Please do not include passenger names, phone numbers, PNRs or other personal information in feedback or screenshots. How we handle submissions is explained in our [Privacy Policy](privacy.html).
+Please do not include passenger names, phone numbers, PNRs or other personal information in feedback or screenshots. How we handle submissions is explained in our [Privacy Policy](/privacy).
 
 ## 8. Other services opened from RailRuns
 
@@ -121,7 +122,7 @@ RailRuns is a general travel information service and is not designed for childre
 
 ## 15. Privacy
 
-How we handle information is explained in our [Privacy Policy](privacy.html).
+How we handle information is explained in our [Privacy Policy](/privacy).
 
 ## 16. Changes to these terms
 

@@ -33,5 +33,5 @@ layout: default
   Sources, checked {{ page.checked | date: "%-d %b %Y" }}: {% for s in page.sources %}<a href="{{ s.url }}" rel="noopener nofollow">{{ s.label }}</a>{% unless forloop.last %} · {% endunless %}{% endfor %}.
   {{ page.other.name }} is made by {{ page.other.owner }}; its name is used only to say which app we mean.
   RailRuns is independent and not connected with {{ page.other.owner_short | default: page.other.owner }}, IRCTC or Indian Railways.
-  Out of date? <a href="{{ '/support.html' | relative_url }}">Tell us</a>.
+  Out of date? <a href="{{ '/support' | relative_url }}">Tell us</a>.
 </p>
