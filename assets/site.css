@@ -196,6 +196,22 @@ a.store-btn:hover { color: #fff; background: #222; transform: translateY(-1px); 
 .prose table { width: 100%; border-collapse: collapse; font-size: 15px; margin: 18px 0; display: block; overflow-x: auto; }
 .prose th, .prose td { text-align: left; vertical-align: top; padding: 12px 14px; border-bottom: 1px solid var(--line); min-width: 150px; }
 .prose th { background: var(--paper-2); font-weight: 600; }
+
+/* Policy tables: on phones each row becomes a small card with its labels */
+@media (max-width: 640px) {
+  .prose table.stack-table { display: block; overflow: visible; border-collapse: separate; }
+  .stack-table thead { display: none; }
+  .stack-table tbody, .stack-table tr, .stack-table td { display: block; }
+  .stack-table tr { background: var(--paper-2); border-radius: var(--radius); padding: 14px 16px; margin: 0 0 12px; }
+  .stack-table td { min-width: 0; padding: 0; border: 0; }
+  .stack-table td + td { margin-top: 10px; }
+  .stack-table td:first-child { font-weight: 600; color: var(--ink); }
+  .stack-table td + td::before { display: block; font-size: 13px; font-weight: 600; color: var(--muted); margin-bottom: 2px; }
+  .t-data td:nth-child(2)::before { content: "Why we process it"; }
+  .t-data td:nth-child(3)::before { content: "Retention"; }
+  .t-providers td:nth-child(2)::before { content: "Information or access"; }
+  .t-providers td:nth-child(3)::before { content: "Purpose"; }
+}
 .prose a[href="./"] { display: inline-block; margin-top: 28px; font-weight: 600; text-decoration: none; }
 .prose a[href="./"]::before { content: "← "; }
 

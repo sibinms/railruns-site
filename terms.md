@@ -1,5 +1,5 @@
 ---
-last_modified: 2026-12-06
+last_modified: 2026-12-12
 title: Terms of use
 description: "The terms for using the RailRuns app."
 ---
@@ -40,5 +40,9 @@ We may update these terms. When we do, we will change the effective date above.
 ## Law
 
 These terms are governed by the laws of India.
+
+## Contact
+
+Questions about these terms: [info@railruns.com](mailto:info@railruns.com).
 
 [Back to home](./)
