@@ -3,9 +3,11 @@ permalink: /privacy
 last_modified: 2026-12-12
 title: Privacy policy
 description: "How RailRuns handles your data: what stays on your phone, what is sent to answer your questions, who else sees it, how long it is kept and your rights. No accounts, no ads, no tracking."
+hero: privacy
+hero_title: Privacy policy
+hero_em: Your trips stay on your phone.
+hero_lede: "No account, no ads and no tracking. Here is what RailRuns sends, who sees it and how long it is kept."
 ---
-
-# RailRuns Privacy Policy
 
 **Effective date:** 12 December 2026  
 **Last updated:** 12 December 2026

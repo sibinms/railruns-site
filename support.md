@@ -3,9 +3,10 @@ permalink: /support
 last_modified: 2026-12-12
 title: Help and support
 description: "Get help with RailRuns: write to us, or find quick answers about train times, PNR status, tickets, wake-up alarms and your data."
+hero: support
+hero_title: How can we help?
+hero_em: Write to us, or find a quick answer.
 ---
-
-# How can we help?
 
 <section class="help-card" aria-labelledby="write-title">
   <h2 id="write-title">Write to us</h2>

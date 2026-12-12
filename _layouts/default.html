@@ -74,6 +74,7 @@
     {% if wide %}
     {{ content }}
     {% else %}
+    {% if page.hero %}{% include page-hero.html %}{% endif %}
     <article class="wrap prose">
       {{ content }}
     </article>
