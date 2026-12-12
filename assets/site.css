@@ -525,7 +525,7 @@ a.store-btn:hover { color: #fff; background: #222; transform: translateY(-1px); 
 
 /* Privacy: a ticket that stays on the phone */
 .phero-privacy .phero-art { flex-direction: column; align-items: center; justify-content: flex-end; gap: 30px; padding-bottom: 40px; }
-.pticket { position: relative; width: min(380px, 100%); background: var(--card); border-radius: 18px; box-shadow: 0 1px 0 var(--line), 0 26px 44px -24px rgba(27, 26, 23, .5); overflow: visible; transform: rotate(-3deg); }
+.pticket { position: relative; width: min(380px, calc(100% - 96px)); margin-right: 84px; background: var(--card); border-radius: 18px; box-shadow: 0 1px 0 var(--line), 0 26px 44px -24px rgba(27, 26, 23, .5); overflow: visible; transform: rotate(-3deg); }
 .pt-head { background: var(--lime); border-radius: 18px 18px 0 0; padding: 12px 18px; font: 600 15px/1.2 var(--sans); color: var(--ink); display: flex; gap: 8px; align-items: center; }
 .pt-head span { margin-left: auto; background: #fff8; border-radius: 999px; padding: 3px 9px; font-size: 12px; }
 .pt-route { display: grid; grid-template-columns: auto 1fr auto; align-items: center; gap: 12px; padding: 16px 18px 14px; }
