@@ -65,7 +65,7 @@ Nothing at the moment: the placeholders have been filled in.
 
 The privacy policy and the terms were rewritten and published without a draft note on 12 December 2026, at the owner's request. Neither has been read by a lawyer. Before changing what either page promises, check it against what the apps and server really do, and get the owner's approval.
 
-The contact address on the privacy policy, support page and terms is info@railruns.com. Mail to it only arrives once a mailbox or forwarder is set up for railruns.com at the domain host (Hostinger).
+The contact address on the privacy policy, support page and terms is info@railruns.com. It is a Hostinger mailbox, and the domain's mail records point to Hostinger, so mail sent to it arrives. Read it in Hostinger's webmail. If the address ever changes, change it on all three pages.
 
 ## How to edit a page on github.com
 
