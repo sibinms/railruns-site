@@ -63,7 +63,9 @@ The pages already carry titles, descriptions, link-preview pictures and app fact
 
 Nothing at the moment: the placeholders have been filled in.
 
-The privacy policy and terms start with a **"DRAFT. Not legal advice."** note. Leave it there until someone who can give legal advice has read the page, then check with the app owner before removing it.
+The terms start with a **"DRAFT. Not legal advice."** note. Leave it there until someone who can give legal advice has read the page, then check with the app owner before removing it. The privacy policy was rewritten and published without the note on 12 December 2026, at the owner's request.
+
+The contact address on the privacy policy, support page and terms is info@railruns.com. Mail to it only arrives once a mailbox or forwarder is set up for railruns.com at the domain host (Hostinger).
 
 ## How to edit a page on github.com
 
