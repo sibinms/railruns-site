@@ -163,6 +163,26 @@ a.store-btn:hover { color: #fff; background: #222; transform: translateY(-1px); 
 .faq details p { margin: 0 0 22px; color: var(--ink-2); max-width: 46em; }
 .more { margin: 0; color: var(--muted); }
 
+/* Support page */
+.help-card { background: var(--card); border: 1px solid var(--line); border-radius: 20px; padding: 26px 26px 22px; margin: 8px 0 8px; }
+.prose .help-card h2 { font-size: 24px; margin: 0 0 6px; }
+.help-card > p { margin: 0 0 18px; }
+.help-btn { display: inline-block; background: var(--ink); color: var(--paper); border-radius: 999px; padding: 14px 24px; font-weight: 600; font-size: 17px; text-decoration: none; }
+.help-btn:hover { background: #000; color: #fff; text-decoration: none; }
+.prose .help-alt { margin: 16px 0 0; color: var(--muted); font-size: 15px; }
+.help-tips { margin-top: 16px; border-top: 1px solid var(--line); padding-top: 12px; }
+.help-tips summary { cursor: pointer; font-weight: 600; color: var(--green); }
+.help-tips ul { margin: 10px 0 6px; }
+.prose .help-tips p { margin: 0; font-size: 15px; color: var(--muted); }
+.prose h3.help-group { font: 600 13px/1.4 var(--sans); text-transform: uppercase; letter-spacing: .06em; color: var(--muted); margin: 32px 0 0; }
+.prose .faq summary { font-size: 17px; padding: 16px 0; }
+.prose .faq details p { margin: 0 0 16px; }
+.help-card-end { margin-top: 48px; text-align: center; }
+@media (max-width: 640px) {
+  .help-card { padding: 20px 18px 18px; }
+  .help-btn { display: block; text-align: center; }
+}
+
 /* Download */
 .cta { background: var(--ink); color: var(--paper); padding: 112px 0; text-align: center; }
 .cta-inner { display: flex; flex-direction: column; align-items: center; }
