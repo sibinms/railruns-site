@@ -11,6 +11,13 @@ hero_lede: "What's at each station, what's a short walk away, and who to call. I
   The list of station pages, from _data/stations.json (written by tools/build_station_pages.py).
 {% endcomment %}
 
+<h2 id="by-state">By state</h2>
+<ul class="station-index">
+  {% for st in site.data.states %}<li><a href="{{ st.url | relative_url }}">{{ st.name }}</a> <span>{{ st.count }}</span></li>
+  {% endfor %}
+</ul>
+
+<h2 id="a-to-z">A to Z</h2>
 {% assign groups = site.data.stations | group_by: "letter" %}
 <nav class="letters" aria-label="Jump to a letter">
   {% for g in groups %}<a href="#{{ g.name }}">{{ g.name }}</a>{% endfor %}
