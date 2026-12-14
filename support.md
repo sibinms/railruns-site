@@ -76,7 +76,7 @@ hero_em: Write to us, or find a quick answer.
   </details>
   <details id="phones">
     <summary>Which phones does it work on?</summary>
-    <p>iPhone with iOS 17 or later, on the App Store now. Android 8.0 or later, coming soon to Google Play.</p>
+    <p>iPhone with iOS 17 or later, on the App Store now. Android 8.0 or later, on Google Play now.</p>
   </details>
   <details id="data">
     <summary>How do I delete my data?</summary>

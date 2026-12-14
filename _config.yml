@@ -11,12 +11,11 @@ baseurl: ""
 
 # Store links. While a link is empty, its button says "Coming soon". The App Store link names the
 # India store (/in/): the app is only sold there, and a link without it shows "not found" in a
-# browser outside India. When Android is live, paste its link, for example
-#   play_store_url: "https://play.google.com/store/apps/details?id=com.railruns.app"
+# browser outside India.
 app_store_url: "https://apps.apple.com/in/app/railruns/id6843686070"
 # The digits in the App Store link: Safari on iPhone then shows an "Open in App Store" banner.
 app_store_id: "6843686070"
-play_store_url: ""
+play_store_url: "https://play.google.com/store/apps/details?id=com.railruns.app"
 
 markdown: kramdown
 kramdown:
