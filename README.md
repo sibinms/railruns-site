@@ -30,7 +30,7 @@ The site lives at **https://railruns.com**. The `CNAME` file and `url` in `_conf
 
 ## Store links
 
-The App Store link is set (the India store, where the app is sold). When the Android app is live, open `_config.yml` and paste its link between the quotes after `play_store_url`. The Google Play button then changes from "Coming soon" to "Get it on Google Play", and search engines are told about the store page too. Also update the "When can I download it?" answer in `_data/faq.yml` and the last answer on `support.md`.
+Both store links are set in `_config.yml`: `app_store_url` (the India store, where the app is sold) and `play_store_url`. If a link is ever emptied, its button goes back to "Coming soon". Then also update the "When can I download it?" answer in `_data/faq.yml` and the last answer on `support.md`.
 
 ## Station pages
 

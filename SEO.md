@@ -71,6 +71,7 @@ Write one line for each SEO change: the date, what changed, and what Search Cons
 
 | Date | Change | Result |
 |---|---|---|
+| 2026-12-14 | Android app live: Google Play link set, "coming soon" removed, search engines told about the Play Store page | |
 | 2026-12-11 | 609 station pages (West Bengal added); stations page says India has 7,400+ stations | |
 | 2026-12-11 | Comparison with Where is my Train (from store listings, not yet tested by hand) | |
 | 2026-12-11 | Footer links the comparison; sitemap gives each page's real change date | |
