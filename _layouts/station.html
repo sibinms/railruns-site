@@ -8,10 +8,13 @@ layout: default
 <nav class="crumbs" aria-label="Breadcrumb">
   <a href="{{ '/' | relative_url }}">Home</a> <span aria-hidden="true">›</span>
   <a href="{{ '/stations/' | relative_url }}">Stations</a> <span aria-hidden="true">›</span>
-  <span aria-current="page">{{ page.station_name }}</span>
+  {% if page.state_url %}<a href="{{ page.state_url | relative_url }}">{{ page.state_name }}</a> <span aria-hidden="true">›</span>
+  {% endif %}<span aria-current="page">{{ page.station_name }}</span>
 </nav>
 
 <h1>{{ page.station_name }} railway station <span class="code-chip">{{ page.code }}</span></h1>
+{% if page.local_name %}<p class="local-name"><span lang="{{ page.local_language }}">{{ page.local_name }}</span> · in {{ page.local_language_name }}</p>{% endif %}
+{% if page.about %}<p class="lede-sm">{{ page.about }}</p>{% endif %}
 <p class="lede-sm">What's at {{ page.station_name }} station, what's a short walk away, and who to call.</p>
 
 {% if page.facilities.size > 0 %}
@@ -51,6 +54,14 @@ layout: default
   {% include store-buttons.html %}
 </section>
 
+{% if page.next_stations.size > 0 %}
+<h2>Next stations on the line</h2>
+<ul class="fact-list">
+  {% for s in page.next_stations %}<li>{% if s.url %}<a href="{{ s.url | relative_url }}"><strong>{{ s.name }}</strong></a>{% else %}<strong>{{ s.name }}</strong>{% endif %}<span>{{ s.code }}</span></li>
+  {% endfor %}
+</ul>
+{% endif %}
+
 {% if page.near_stations.size > 0 %}
 <h2>Stations nearby</h2>
 <ul class="fact-list">
@@ -60,7 +71,7 @@ layout: default
 {% endif %}
 
 <p class="source-note">
-  Checked {{ page.checked | date: "%-d %b %Y" }}. From OpenStreetMap contributors{% assign has_wifi = page.facilities | where: "label", "Free Wi-Fi (RailWire)" %}{% if has_wifi.size > 0 %}, RailTel's list of stations with Wi-Fi{% endif %} and RailRuns users, in the open
+  Checked {{ page.checked | date: "%-d %b %Y" }}. From OpenStreetMap contributors{% if page.wikidata %}, <a href="https://www.wikidata.org/wiki/{{ page.wikidata }}" rel="noopener">Wikidata</a>{% endif %}{% assign has_wifi = page.facilities | where: "label", "Free Wi-Fi (RailWire)" %}{% if has_wifi.size > 0 %}, RailTel's list of stations with Wi-Fi{% endif %} and RailRuns users, in the open
   <a href="https://railruns.org/">RailRuns station facts</a>
   (<a href="https://opendatacommons.org/licenses/odbl/1-0/" rel="noopener">ODbL</a>).
   A missing fact means nobody has added it yet, not that the station doesn't have it.
@@ -76,7 +87,9 @@ layout: default
       "@type": "TrainStation",
       "name": {{ page.station_name | append: " railway station" | jsonify }},
       "alternateName": {{ page.code | jsonify }},
-      "url": "{{ page.url | absolute_url }}",
+      "url": "{{ page.url | absolute_url }}",{% if page.state_name %}
+      "containedInPlace": { "@type": "State", "name": {{ page.state_name | jsonify }} },{% endif %}{% if page.wikidata %}
+      "sameAs": "https://www.wikidata.org/wiki/{{ page.wikidata }}",{% endif %}
       "geo": { "@type": "GeoCoordinates", "latitude": {{ page.latitude }}, "longitude": {{ page.longitude }} }{% if page.facilities.size > 0 %},
       "amenityFeature": [{% for f in page.facilities %}{ "@type": "LocationFeatureSpecification", "name": {{ f.label | jsonify }}, "value": true }{% unless forloop.last %}, {% endunless %}{% endfor %}]{% endif %}
     },
@@ -84,8 +97,10 @@ layout: default
       "@type": "BreadcrumbList",
       "itemListElement": [
         { "@type": "ListItem", "position": 1, "name": "Home", "item": "{{ '/' | absolute_url }}" },
-        { "@type": "ListItem", "position": 2, "name": "Stations", "item": "{{ '/stations/' | absolute_url }}" },
-        { "@type": "ListItem", "position": 3, "name": {{ page.station_name | jsonify }}, "item": "{{ page.url | absolute_url }}" }
+        { "@type": "ListItem", "position": 2, "name": "Stations", "item": "{{ '/stations/' | absolute_url }}" },{% if page.state_url %}
+        { "@type": "ListItem", "position": 3, "name": {{ page.state_name | jsonify }}, "item": "{{ page.state_url | absolute_url }}" },
+        { "@type": "ListItem", "position": 4, "name": {{ page.station_name | jsonify }}, "item": "{{ page.url | absolute_url }}" }{% else %}
+        { "@type": "ListItem", "position": 3, "name": {{ page.station_name | jsonify }}, "item": "{{ page.url | absolute_url }}" }{% endif %}
       ]
     }
   ]

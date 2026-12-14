@@ -43,7 +43,7 @@ These come from Google's own guidance and from this project's decisions. Every n
 | Every 3 months | Re-check every comparison against the current apps | Nothing out of date |
 | When the above is steady | Share the open station data with one community at a time: datameet, then the OpenStreetMap India forum, then GitHub lists of open datasets | Did anyone use or link it? |
 
-Ideas for later, one at a time: state pages listing every station; a short data story from the station facts
+Ideas for later, one at a time: a short data story from the station facts
 (for example, how many stations have free Wi-Fi, by state).
 
 ## Before publishing a new page
@@ -71,6 +71,7 @@ Write one line for each SEO change: the date, what changed, and what Search Cons
 
 | Date | Change | Result |
 |---|---|---|
+| 2026-12-14 | Station pages say where each station is (district, state, zone, division, lines, opening year), show its name in the local script and link its next stations; 27 state pages list stations by district. Done because Search Console marked 7 thin station pages "Crawled - currently not indexed" | Check that report again around 2027-01-15 |
 | 2026-12-14 | Android app live: Google Play link set, "coming soon" removed, search engines told about the Play Store page | |
 | 2026-12-11 | 609 station pages (West Bengal added); stations page says India has 7,400+ stations | |
 | 2026-12-11 | Comparison with Where is my Train (from store listings, not yet tested by hand) | |

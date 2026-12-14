@@ -251,6 +251,8 @@ a.store-btn:hover { color: #fff; background: #222; transform: translateY(-1px); 
 .station-cta .store-btn { background: var(--paper); color: var(--ink); }
 .station-cta .store-btn.is-soon { background: transparent; color: var(--paper); box-shadow: inset 0 0 0 1.5px #4a4740; }
 .source-note { font-size: .88rem; color: var(--muted); margin-top: 32px; }
+.local-name { color: var(--muted); margin: -6px 0 14px; }
+.local-name span { font-size: 1.2em; color: var(--ink-2); }
 .letters { display: flex; flex-wrap: wrap; gap: 6px; margin: 16px 0 8px; }
 .letters a { min-width: 2.3em; text-align: center; padding: 7px 8px; border-radius: 6px; background: var(--card); box-shadow: inset 0 0 0 1px var(--line); text-decoration: none; font-weight: 600; color: var(--ink); }
 .letters a:hover { background: var(--yellow); box-shadow: inset 0 0 0 2px var(--ink); }

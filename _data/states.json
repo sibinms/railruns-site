@@ -1,0 +1,137 @@
+[
+{
+"name": "Andhra Pradesh",
+"url": "/stations/andhra-pradesh/",
+"count": 36
+},
+{
+"name": "Assam",
+"url": "/stations/assam/",
+"count": 6
+},
+{
+"name": "Bihar",
+"url": "/stations/bihar/",
+"count": 23
+},
+{
+"name": "Chandigarh",
+"url": "/stations/chandigarh/",
+"count": 1
+},
+{
+"name": "Chhattisgarh",
+"url": "/stations/chhattisgarh/",
+"count": 5
+},
+{
+"name": "Delhi",
+"url": "/stations/delhi/",
+"count": 15
+},
+{
+"name": "Goa",
+"url": "/stations/goa/",
+"count": 5
+},
+{
+"name": "Gujarat",
+"url": "/stations/gujarat/",
+"count": 23
+},
+{
+"name": "Haryana",
+"url": "/stations/haryana/",
+"count": 5
+},
+{
+"name": "Himachal Pradesh",
+"url": "/stations/himachal-pradesh/",
+"count": 4
+},
+{
+"name": "Jammu and Kashmir",
+"url": "/stations/jammu-and-kashmir/",
+"count": 1
+},
+{
+"name": "Jharkhand",
+"url": "/stations/jharkhand/",
+"count": 7
+},
+{
+"name": "Karnataka",
+"url": "/stations/karnataka/",
+"count": 48
+},
+{
+"name": "Kerala",
+"url": "/stations/kerala/",
+"count": 71
+},
+{
+"name": "Madhya Pradesh",
+"url": "/stations/madhya-pradesh/",
+"count": 19
+},
+{
+"name": "Maharashtra",
+"url": "/stations/maharashtra/",
+"count": 87
+},
+{
+"name": "Nagaland",
+"url": "/stations/nagaland/",
+"count": 1
+},
+{
+"name": "Odisha",
+"url": "/stations/odisha/",
+"count": 13
+},
+{
+"name": "Puducherry",
+"url": "/stations/puducherry/",
+"count": 1
+},
+{
+"name": "Punjab",
+"url": "/stations/punjab/",
+"count": 15
+},
+{
+"name": "Rajasthan",
+"url": "/stations/rajasthan/",
+"count": 35
+},
+{
+"name": "Tamil Nadu",
+"url": "/stations/tamil-nadu/",
+"count": 82
+},
+{
+"name": "Telangana",
+"url": "/stations/telangana/",
+"count": 33
+},
+{
+"name": "Tripura",
+"url": "/stations/tripura/",
+"count": 1
+},
+{
+"name": "Uttar Pradesh",
+"url": "/stations/uttar-pradesh/",
+"count": 30
+},
+{
+"name": "Uttarakhand",
+"url": "/stations/uttarakhand/",
+"count": 6
+},
+{
+"name": "West Bengal",
+"url": "/stations/west-bengal/",
+"count": 36
+}
+]

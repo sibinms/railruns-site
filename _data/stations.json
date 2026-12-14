@@ -552,12 +552,6 @@
 "letter": "B"
 },
 {
-"code": "TCR",
-"name": "Canara Bank",
-"url": "/stations/tcr.html",
-"letter": "C"
-},
-{
 "code": "CSM",
 "name": "Cansaulim",
 "url": "/stations/csm.html",
@@ -3261,6 +3255,12 @@
 "code": "THVM",
 "name": "Thivim",
 "url": "/stations/thvm.html",
+"letter": "T"
+},
+{
+"code": "TCR",
+"name": "Thrissur",
+"url": "/stations/tcr.html",
 "letter": "T"
 },
 {

@@ -1,0 +1,57 @@
+---
+layout: default
+---
+{% comment %}
+  The railway stations of one state, grouped by district
+  (written by tools/build_station_pages.py from the open RailRuns station facts).
+{% endcomment %}
+<nav class="crumbs" aria-label="Breadcrumb">
+  <a href="{{ '/' | relative_url }}">Home</a> <span aria-hidden="true">›</span>
+  <a href="{{ '/stations/' | relative_url }}">Stations</a> <span aria-hidden="true">›</span>
+  <span aria-current="page">{{ page.state_name }}</span>
+</nav>
+
+<h1>Railway stations in {{ page.state_name }}</h1>
+<p class="lede-sm">
+  {{ page.station_count }} station{% if page.station_count != 1 %}s{% endif %} in {{ page.state_name }} have a page so far{% if page.zones.size > 0 %}, run by {{ page.zones | array_to_sentence_string }}{% endif %}{% if page.divisions.size > 0 %} ({{ page.divisions | array_to_sentence_string }} division{% if page.divisions.size > 1 %}s{% endif %}){% endif %}.
+  Each shows what's at the station, what's a short walk away, and who to call.
+</p>
+
+{% if page.districts.size > 1 %}
+<nav class="letters" aria-label="Jump to a district">
+  {% for d in page.districts %}<a href="#{{ d.name | slugify }}">{{ d.name | remove: " district" }}</a>{% endfor %}
+</nav>
+{% endif %}
+
+{% for d in page.districts %}
+<h2 id="{{ d.name | slugify }}">{{ d.name }}</h2>
+<ul class="station-index">
+  {% for s in d.stations %}<li><a href="{{ s.url | relative_url }}">{{ s.name }}</a> <span>{{ s.code }}</span></li>
+  {% endfor %}
+</ul>
+{% endfor %}
+
+<section class="station-cta" aria-labelledby="live-title">
+  <h2 id="live-title">Live trains in {{ page.state_name }}</h2>
+  <p>See where your train is right now, its platform number and coach position, in the RailRuns app.</p>
+  {% include store-buttons.html %}
+</section>
+
+<p class="source-note">
+  From OpenStreetMap contributors, Wikidata and RailRuns users, in the open
+  <a href="https://railruns.org/">RailRuns station facts</a>
+  (<a href="https://opendatacommons.org/licenses/odbl/1-0/" rel="noopener">ODbL</a>).
+  Stations get a page once at least three facts are known about them. Not an official Indian Railways source.
+</p>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    { "@type": "ListItem", "position": 1, "name": "Home", "item": "{{ '/' | absolute_url }}" },
+    { "@type": "ListItem", "position": 2, "name": "Stations", "item": "{{ '/stations/' | absolute_url }}" },
+    { "@type": "ListItem", "position": 3, "name": {{ page.state_name | jsonify }}, "item": "{{ page.url | absolute_url }}" }
+  ]
+}
+</script>
