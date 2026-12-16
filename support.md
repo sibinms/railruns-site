@@ -1,6 +1,6 @@
 ---
 permalink: /support
-last_modified: 2026-12-12
+last_modified: 2026-12-16
 title: Help and support
 description: "Get help with RailRuns: write to us, or find quick answers about train times, PNR status, tickets, wake-up alarms and your data."
 hero: support
@@ -80,7 +80,7 @@ hero_em: Write to us, or find a quick answer.
   </details>
   <details id="data">
     <summary>How do I delete my data?</summary>
-    <p>Your tickets, trips, alarms and settings stay on your phone. Archive or delete them in the app, or delete the app to remove everything.</p>
+    <p>Your tickets, trips, alarms and settings stay on your phone. Archive or delete them in the app, or delete the app to remove everything from your phone. On iPhone, your own iCloud backup may still hold a copy.</p>
     <p>To remove a message you sent us, email <a href="mailto:info@railruns.com">info@railruns.com</a> with its title and the day you sent it. More in the <a href="/privacy">privacy policy</a>.</p>
   </details>
 </div>

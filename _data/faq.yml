@@ -52,8 +52,8 @@
 
 - id: pnr
   q: Can I check my PNR status?
-  a: Not yet. You can add your ticket by pasting its booking SMS, and the app can open the official railway enquiry page for the latest PNR status.
+  a: Yes. Type your 10-digit PNR in the PNR tab and tap Check status. If it can't be checked right now, the app opens the official railway enquiry page for you.
 
 - id: data
   q: What happens to my data?
-  a: Your saved tickets, trips, searches and alarms are stored only on your phone, and deleting the app deletes them. The trains and stations you look up are sent to our server to get the answer, and are not linked to you.
+  a: Your saved tickets, trips, searches and alarms are stored only on your phone, and deleting the app deletes them there. Your own iCloud backup may still hold a copy. The trains, stations and PNRs you look up go to our server and our railway data provider to get the answer, and we don't store your PNR. Crash reports, and any feedback you choose to send, also come to us.
