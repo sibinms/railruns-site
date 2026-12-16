@@ -9,8 +9,8 @@ hero_em: Your trips stay on your phone.
 hero_lede: "No account, no ads and no tracking. Here is what RailRuns sends, who sees it and how long it is kept."
 ---
 
-**Effective date:** 12 December 2026  
-**Last updated:** 12 December 2026
+**Effective date:** 16 December 2026  
+**Last updated:** 16 December 2026
 
 ## 1. Who we are
 
@@ -64,6 +64,19 @@ If you choose to paste a railway ticket SMS into RailRuns, the app reads the mes
 The extraction takes place on your device.
 
 RailRuns does not retain the original SMS or passenger names as part of this extraction process. The extracted ticket information is stored locally on your device.
+
+### Your location: "I'm on this train"
+
+From version 1.4, you can tap "I'm on this train" while you travel. The app then uses your phone's location to show the next station, how far it is and how late the train is, and to move your wake-up alarm. It works without internet.
+
+- It starts only when you tap the button. The app explains it before your phone asks for permission.
+- It continues while your phone is locked or RailRuns is not on screen, so the alarm can follow the train. Your phone shows that location is in use, and a card or notification with a Stop button stays visible (on Android, if you allow notifications).
+- It stops when you reach your station, when you tap Stop, or by itself if the trip has clearly ended.
+- Your location is processed only on your phone. It is not sent to us or to anyone else, and it is not saved, not even on your phone.
+
+To work without internet, the app keeps the routes and timetables of trains you looked up recently on your phone.
+
+You can refuse this permission, or turn it off later in your phone's settings. Everything else in RailRuns works without it.
 
 ### Device backups
 
@@ -171,7 +184,7 @@ RailRuns does not intentionally collect the following information through its no
 - Your name.
 - Your email address or phone number.
 - Your contacts.
-- Your precise GPS location.
+- Your location. "I'm on this train" uses it only on your phone, and we never receive it.
 - Your advertising identifier.
 - Your browsing history outside RailRuns.
 - Your camera or microphone recordings.
@@ -246,6 +259,12 @@ If you configure a wake-up alarm, the app may request:
 These permissions allow alarms to function on your device.
 
 RailRuns does not use push notification services to send promotional or advertising notifications.
+
+On Android, "I'm on this train" also uses a notification, to show the next station and the Stop button.
+
+### Location
+
+Requested only when you use "I'm on this train", and used only while it is on. See section 3.
 
 ### Start after device restart (Android)
 

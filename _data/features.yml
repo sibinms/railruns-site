@@ -205,13 +205,13 @@
     - { t: "Your choice of time", d: "10, 20 or 30 minutes, or an hour before you arrive." }
     - { t: "Follows delays", d: "When the train runs late, the alarm moves to match." }
     - { t: "Every station ahead", d: "Pick from the stations still to come, each with its expected time." }
-    - { t: "No location needed", d: "It works from the train's running status, so RailRuns never asks where you are." }
+    - { t: "No location needed", d: "The alarm works from the train's running status. If you turn on \"I'm on this train\", GPS moves it instead, even without internet." }
   note: Keep the app open so the alarm can follow delays, and allow notifications for RailRuns.
   faq:
     - q: Will the alarm still be right if the train is late?
       a: Yes, while RailRuns is open. The alarm follows the train's delay and moves to match. Keep the app open on the journey.
     - q: Does the alarm use my location?
-      a: No. It works from the train's running status, so RailRuns never asks where you are.
+      a: "Not by itself. It works from the train's running status. From version 1.4 you can tap \"I'm on this train\", and the alarm then follows the train by your phone's GPS, even without internet. Your location stays on your phone."
     - q: How early can it wake me?
       a: Choose 10, 20 or 30 minutes, or an hour before your station.
 
