@@ -236,10 +236,10 @@
     - { t: "Chart prepared?", d: "Paste the newer SMS for the same PNR and the ticket updates." }
     - { t: "Private", d: "Passenger names and the message itself are never stored." }
     - { t: "Kept, not deleted", d: "Old tickets are archived and can be restored." }
-  note: RailRuns can't check PNR status yet. The app opens the official railway enquiry page for the latest status.
+  note: Only have the PNR? Type it in the PNR tab and tap Check status.
   faq:
     - q: Can RailRuns check my PNR status?
-      a: Not yet. Add your ticket from its booking SMS, and the app can open the official railway enquiry page for the latest PNR status.
+      a: Yes. Type your 10-digit PNR in the PNR tab and tap Check status. If it can't be checked right now, the app opens the official railway enquiry page for you.
     - q: Is my ticket SMS stored?
       a: No. RailRuns reads the details it needs and never stores passenger names or the message itself.
     - q: What if my seat changes when the chart is prepared?

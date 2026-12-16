@@ -1,6 +1,6 @@
 ---
 permalink: /privacy
-last_modified: 2026-12-12
+last_modified: 2026-12-16
 title: Privacy policy
 description: "How RailRuns handles your data: what stays on your phone, what is sent to answer your questions, who else sees it, how long it is kept and your rights. No accounts, no ads, no tracking."
 hero: privacy
@@ -99,7 +99,7 @@ The following information may be processed:
 | Train numbers, station codes and journey dates | To retrieve train information and answer your search | Temporarily cached in server memory, generally for a few minutes to a few days |
 | PNR numbers | To retrieve the status of a railway reservation | Processed as part of the request and not intentionally stored, cached or written to our application logs |
 | Train number and journey date associated with an alarm | To keep an alarm updated when a train is delayed | Temporarily processed using the same caching arrangements as train information requests |
-| IP address | To establish network connections, protect the service and prevent abuse | Processed in server memory for up to approximately one hour; Google Cloud infrastructure logs may retain IP information for approximately 30 days |
+| IP address | To establish network connections, protect the service and prevent abuse | Processed in server memory, usually for about a day or until the server restarts; Google Cloud infrastructure logs may retain IP information for approximately 30 days |
 | Technical crash and error reports | To identify and resolve application problems | Approximately 30 days in our server logs |
 | App platform (iOS or Android) | To identify the appropriate app version and provide the relevant app store link | Not intentionally retained |
 {: .stack-table .t-data}
@@ -153,10 +153,17 @@ When you suggest a correction or improvement to station information, we receive:
 
 - The station concerned.
 - The suggestion or information you provide.
+- Whether you use the iPhone or Android app.
+
+This applies to suggestions sent from the app. The "Suggest a change" link on our website's station pages opens a public GitHub project instead. Anything you post there, including your GitHub username, is public.
+
+### Email us
+
+When you write to info@railruns.com, we receive your email address, your message and anything you attach. Our email provider, Hostinger, handles these emails for us. We keep them only for as long as reasonably necessary to answer you and resolve the matter.
 
 ### Where these submissions are stored
 
-Feedback and station suggestions are stored in a private GitHub repository accessible only to authorised RailRuns maintainers.
+Feedback and station suggestions sent from the app are stored in a private GitHub repository accessible only to authorised RailRuns maintainers.
 
 GitHub may process or store this information on infrastructure located outside India, including in the United States.
 
@@ -182,7 +189,7 @@ We may not be able to prevent personal information from being included in a scre
 RailRuns does not intentionally collect the following information through its normal app functionality:
 
 - Your name.
-- Your email address or phone number.
+- Your email address or phone number, unless you write to us.
 - Your contacts.
 - Your location. "I'm on this train" uses it only on your phone, and we never receive it.
 - Your advertising identifier.
@@ -209,6 +216,7 @@ These services may process information necessary to provide their respective fun
 | Google Cloud | Requests sent to our backend and associated technical metadata | Hosting and operating our servers |
 | Licensed Indian railway data provider | Train numbers, station codes, dates and PNRs where applicable | Retrieving railway information |
 | GitHub | Feedback, station suggestions and associated screenshots; website content | Private submission storage and website hosting |
+| Hostinger | Emails you send to info@railruns.com | Email hosting |
 | Apple Maps / relevant map service | IP address and the map area requested by your device | Displaying maps on iPhone |
 | OpenStreetMap-based map service | IP address and the map area requested by your device | Displaying maps on Android |
 | Apple and Google app stores | Download statistics and eligible diagnostic information | App distribution and developer reporting |
