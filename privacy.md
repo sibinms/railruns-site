@@ -9,8 +9,8 @@ hero_em: Your trips stay on your phone.
 hero_lede: "No account, no ads and no tracking. Here is what RailRuns sends, who sees it and how long it is kept."
 ---
 
-**Effective date:** 12 December 2026  
-**Last updated:** 12 December 2026
+**Effective date:** 16 December 2026  
+**Last updated:** 16 December 2026
 
 ## 1. Who we are
 
