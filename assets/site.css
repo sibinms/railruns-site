@@ -85,7 +85,8 @@ a.store-btn:hover { color: #fff; background: #222; transform: translateY(-1px); 
 .fine { font-size: 14px; color: var(--muted); margin: 18px 0 0; }
 
 .hero-art { position: relative; min-height: 560px; }
-.board { position: absolute; left: 0; width: 56%; top: 40px; }
+/* The board stands on the platform: its posts run down to the platform edge at every screen size. */
+.board { position: absolute; left: 0; width: 56%; top: 40px; bottom: 0; display: flex; flex-direction: column; }
 .board-face {
   position: relative; display: grid; aspect-ratio: 2.05 / 1;
   background: var(--yellow); border-radius: 6px; padding: 10px; container-type: inline-size;
@@ -105,11 +106,12 @@ a.store-btn:hover { color: #fff; background: #222; transform: translateY(-1px); 
 .board-name:nth-child(4) { animation-delay: 12s; }
 .board-name:nth-child(5) { animation-delay: 16s; }
 @keyframes board-cycle { 0% { opacity: 0; } 2.5%, 18% { opacity: 1; } 20.5%, 100% { opacity: 0; } }
-.board-posts { display: flex; justify-content: space-between; padding: 0 16%; }
-.board-posts i { width: 10px; height: 240px; background: linear-gradient(90deg, #3a3833, #5b5850 45%, #2c2a26); }
+.board-posts { flex: 1; display: flex; justify-content: space-between; padding: 0 16%; }
+.board-posts i { width: 10px; background: linear-gradient(90deg, #3a3833, #5b5850 45%, #2c2a26); }
 
 .phone { margin: 0; border-radius: 44px; padding: 8px; background: #161616; box-shadow: var(--shadow-phone); }
-.phone img { border-radius: 36px; }
+/* Paper-coloured until the picture arrives, not a black slab. */
+.phone img { display: block; border-radius: 36px; background: var(--paper-2); }
 .hero-phone { position: absolute; right: 0; bottom: -40px; width: 280px; z-index: 2; }
 
 .platform-edge { position: relative; z-index: 1; height: 36px; background: var(--paper-2); border-top: 1px solid var(--line); }
@@ -290,9 +292,10 @@ a.store-btn:hover { color: #fff; background: #222; transform: translateY(-1px); 
   .store-buttons { flex-direction: column; align-items: stretch; max-width: 300px; }
   .store-btn { justify-content: center; }
   .hero-art { height: 128vw; max-height: 520px; }
-  .board { width: 62%; top: 8px; }
-  .board-posts i { height: 52vw; width: 8px; }
-  .hero-phone { width: 44vw; border-radius: 30px; padding: 6px; bottom: -28px; }
+  /* Narrower board and phone, so the phone stands clear of the board's right post. */
+  .board { width: 52%; top: 8px; }
+  .board-posts i { width: 8px; }
+  .hero-phone { width: 42vw; border-radius: 30px; padding: 6px; bottom: -28px; }
   .hero-phone img { border-radius: 25px; }
   .moments { padding-top: 88px; }
   .section-title { margin-bottom: 40px; }
