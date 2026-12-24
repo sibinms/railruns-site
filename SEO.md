@@ -37,11 +37,13 @@ These come from Google's own guidance and from this project's decisions. Every n
 | When | Do | Before the next step, check |
 |---|---|---|
 | Now to end of Dec 2026 | Nothing new. Watch Search Console. | Most of the ~624 pages are indexed; no errors under Pages or Sitemaps |
+| From 26 Dec 2026 | Look at Performance again, a week after Google's December core update finished (18 Dec). Add no new station pages. | Is the average position still near 56, or moving back towards 12? |
+| January 2027 | Improve about 10 busy station pages first: enquiry phone numbers checked against a source, and more useful detail. Leave the other station pages as they are. | Those 10 do better than the rest after a few weeks. Only then improve more. |
+| After that | Share the open station data with one community at a time: datameet, then the OpenStreetMap India forum, then GitHub lists of open datasets. Moved up because only railruns.org links to us. | Did anyone use or link it? |
 | Then, every 2–3 weeks | One new comparison, tested by hand. Order: ixigo Trains, RailYatri, ConfirmTkt, NTES, IRCTC Rail Connect | The previous comparison is indexed and shows impressions |
 | After 3 comparisons | A `/compare/` page listing them | It links to each one and they link back |
 | Monthly | Refresh the station facts and run `tools/build_station_pages.py https://railruns.org/stations.json` | New pages have 3+ facts; no near-empty pages |
 | Every 3 months | Re-check every comparison against the current apps | Nothing out of date |
-| When the above is steady | Share the open station data with one community at a time: datameet, then the OpenStreetMap India forum, then GitHub lists of open datasets | Did anyone use or link it? |
 
 Ideas for later, one at a time: a short data story from the station facts
 (for example, how many stations have free Wi-Fi, by state).
@@ -71,6 +73,7 @@ Write one line for each SEO change: the date, what changed, and what Search Cons
 
 | Date | Change | Result |
 |---|---|---|
+| 2026-12-18 | No change of ours. Google's December core update finished this day; the likely cause, not proven. A new site's early boost fading may be part of it | Average position fell from 12 (17 Dec) to 55–57 (19–22 Dec); impressions from 4,673 a day to 56–77. No manual action or security issue. 627 pages indexed, 27 waiting. 28 clicks in total since 10 Dec; Search Console names the search for only 6, and 5 of those were for a station's phone or enquiry number. One outside site links to us: railruns.org. Check again from 2026-12-26 |
 | 2026-12-14 | Station pages say where each station is (district, state, zone, division, lines, opening year), show its name in the local script and link its next stations; 27 state pages list stations by district. Done because Search Console marked 7 thin station pages "Crawled - currently not indexed" | Check that report again around 2027-01-15 |
 | 2026-12-14 | Android app live: Google Play link set, "coming soon" removed, search engines told about the Play Store page | |
 | 2026-12-11 | 609 station pages (West Bengal added); stations page says India has 7,400+ stations | |
